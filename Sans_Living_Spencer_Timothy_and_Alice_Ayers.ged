@@ -1,0 +1,2694 @@
+﻿0 HEAD
+1 SOUR CLAUDE-GEDCOM-CLEANUP
+2 NAME Claude AI genealogy clean-up
+2 VERS 1.0
+1 DEST ANY
+1 DATE 10 DEC 2026
+2 TIME 13:30:00
+1 SUBM @SUBM@
+1 FILE Sans_Living_Spencer_Timothy_and_Alice_Ayers.ged
+1 NOTE Privacy version: individuals in the generation of the tree's two root individuals' parents and all younger generations (plus anyone born 1935 or later) have been removed.
+1 NOTE Excerpt of the privacy version of the Spencer-Taylor family tree: Timothy James Joseph Spencer and Alice Alberta Ayers, their ancestors, the siblings of those ancestors, and the spouses and children of those siblings.
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG English
+1 NOTE Consolidated from Spencer_Taylor_Family.GED (FTW export, 11 Nov 2007) and Spencer_Taylor_Family_24Nov2014.ged (Gramps export). Base = 2014 file. Corrections and additions made 14 Nov 2026 carry a source citation and a note beginning 
+2 CONC "[Claude AI research 14 Nov 2026]".
+0 @SUBM@ SUBM
+1 NAME Withheld
+0 @I00002@ INDI
+1 NAME Richard Edward /Spencer/
+2 GIVN Richard Edward
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 25 OCT 1875
+2 PLAC Droxford, Hampshire, England
+1 DEAT
+2 DATE 1942
+2 PLAC Omaha, Douglas, Nebraska, USA
+1 FAMC @F00860@
+1 FAMS @F00002@
+1 NOTE @N00002@
+1 NOTE [Claude AI research 14 Nov 2026] Research note: Droxford, Hampshire, England (confirmed by 1881 census: Richard, son, age 5, b. Droxford) (file currently has: Droxford, Hampshire, England) Basis: Age 5 in April 1881 fits birth 25 Oct
+2 CONC  1875 and place Droxford; household includes the siblings listed in the file. Sources: 1881 England census, William Spencer household, Droxford (Findmypast transcription) <https://findmypast.ie/1881-census/william-spencer-00059417
+2 CONC 79>
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1881 census, Droxford: Richard, son, age 5, born Droxford.
+2 SOUR @S09028@
+3 PAGE William 41 b. Droxford; Ann 39 b. Easton; children Harry J 14, Mary A 11, Sarah 9, Richard 5, William 3, Joseph 0
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:43
+1 NOTE [Claude AI research 15 Nov 2026] Age conflict: the 1908 Nebraska birth record of his son Timothy gives Richard Spencer's age as 39 (implying birth about 1869), whereas this record has 25 OCT 1875. Unresolved - check 1900/1910 census 
+2 CONC and naturalization records.
+0 @I00113@ INDI
+1 NAME Mary Ellen /Richardson/
+2 GIVN Mary Ellen
+2 SURN Richardson
+1 SEX F
+1 BIRT
+2 DATE 4 MAR 1882
+2 PLAC [address removed], Dublin, Ireland
+1 DEAT
+2 DATE 29 MAR 1967
+2 PLAC Omaha, Douglas, Nebraska, USA
+1 FAMC @F03649@
+1 FAMS @F00002@
+1 NOTE @N00007@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:40
+0 @I00224@ INDI
+1 NAME Albert /Ayers/
+2 GIVN Albert
+2 SURN Ayers
+1 SEX M
+1 BIRT
+2 DATE 14 JUN 1876
+2 PLAC Nova Scotia, Canada
+2 ADDR
+3 CTRY Canada
+1 DEAT
+2 DATE AFT 1920
+1 FAMC @F4881@
+1 FAMS @F00093@
+1 NOTE @N28427@
+1 NOTE @N28428@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: Birthplace and date are uncertain: 1910 census (as Albert Ayer, Omaha Ward 1, age 35, wife Bessie; father Jared B. Ayer b. New York, mother b. Ohio) gives Nebraska; 1920 census (Albert 
+2 CONC Ayers, 44, divorced, lodger, Omaha Ward 3) gives Nova Scotia; the exact date 14 JUN 1876 is not supported by any record seen.
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 22:13:06
+0 @I00299@ INDI
+1 NAME Bessy Elisabeth /Perry/
+2 GIVN Bessy Elisabeth
+2 SURN Perry
+1 SEX F
+1 BIRT
+2 DATE 3 APR 1892
+2 PLAC Montana, USA
+1 DEAT
+2 DATE MAY 1961
+2 PLAC Omaha, Douglas, Nebraska, USA
+1 FAMC @F00892@
+1 FAMS @F00093@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:46
+0 @I01041@ INDI
+1 NAME Timothy James Joseph /Spencer/
+2 GIVN Timothy James Joseph
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 SOUR @S09036@
+2 DATE 15 NOV 1908
+2 PLAC Omaha, Douglas, Nebraska, USA
+1 DEAT
+2 DATE 6 DEC 1974
+2 PLAC Omaha, Douglas, Nebraska, USA
+2 CAUS emphysema
+2 SOUR @S09051@
+3 PAGE Spencer, Tim J., age 66, 9324 Cuming Plaza, Dec. 6, 1974. Survived by wife, Mildred... died Friday in a local hospital of a respiratory illness.
+2 NOTE [Claude AI research 16 Nov 2026] Previously: 5 DEC 1974. Death notice states Dec. 6, 1974 (a Friday); the obituary says he died Friday. File had 5 Dec.
+1 EVEN
+2 TYPE Health
+2 NOTE Description: emphysema
+1 SSN Ssn# XXX-XX-XXXX
+1 FAMC @F00002@
+1 FAMS @F00438@
+1 FAMS @F00439@
+1 NOTE @N00071@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: [Claude AI research 16 Nov 2026] Obituary (Omaha newspaper, Dec 1974): Timothy J. Spencer, 66, of 9324 Cuming Plaza; born in Omaha; joined Packers National Bank as a messenger in 1926, 
+2 CONC president 1965, board chairman 1968, retired 1969 and moved to Tucson, returned to Omaha June 1974. Died Friday 6 Dec 1974 of a respiratory illness. Survivors: wife Mildred; son James J.; daughter Mary Alice (Mrs. Robert) Schriefe
+2 CONC r of Bremerton, Wash.; brothers Judge Harry A. (Lincoln), William R. and Victor L. (Omaha), George E. (Portland, Ore.), Bernard J. (San Diego); 5 grandchildren. Member American Legion Post 331 and F.O.E. 154. Services at St. Joan 
+2 CONC of Arc Church, burial Calvary Cemetery, Larkin Funeral Home. Basis: Obituary scan. Sources: Omaha newspaper obituary and death notice, Tim J. Spencer (Drive scan)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:44
+1 NOTE [Claude AI research 15 Nov 2026] Nebraska birth certificate (scanned copy on Drive): Timothy Spencer, male, born 15 Nov 1908, Omaha, Douglas Co., Nebraska; father Richard Spencer, born England, day laborer; mother Mary Ellen Richards
+2 CONC on, born Ireland, housewife. Marriage certificate: 14 Oct 1933 at Papillion, Sarpy Co.
+0 @I01152@ INDI
+1 NAME Alice Alberta /Ayers/
+2 GIVN Alice Alberta
+2 SURN Ayers
+1 SEX F
+1 BIRT
+2 DATE 6 FEB 1912
+2 PLAC Omaha, Douglas, Nebraska, USA
+1 DEAT
+2 DATE 7 MAY 1954
+2 PLAC Omaha, Douglas, Nebraska, USA
+2 CAUS periarteritis nodosa
+1 EVEN
+2 TYPE Health
+2 PLAC Polyarteritis Nodosa
+1 EVEN
+2 TYPE
+2 NOTE Description: periarteritis nodosa
+1 FAMC @F00093@
+1 FAMS @F00438@
+1 FAMS @F00494@
+1 NOTE @N00099@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:10
+0 @I02030@ INDI
+1 NAME Sarah Jane /Spencer/
+2 GIVN Sarah Jane
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE 6 MAR 1872
+2 PLAC Droxford, Hampshire, England
+1 DEAT
+2 DATE 1964
+2 PLAC Colorado, USA
+1 FAMC @F00860@
+1 FAMS @F00820@
+1 NOTE @N00164@
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1881 census, Droxford: Sarah, daughter, age 9, born Droxford.
+2 SOUR @S09028@
+3 PAGE William 41 b. Droxford; Ann 39 b. Easton; children Harry J 14, Mary A 11, Sarah 9, Richard 5, William 3, Joseph 0
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:44
+0 @I02037@ INDI
+1 NAME William /Spencer/
+2 GIVN William
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 12 MAR 1878
+2 PLAC Droxford, Hampshire, England
+1 DEAT
+2 DATE FEB 1940
+2 PLAC Shedfield, Hampshire, England
+1 FAMC @F00860@
+1 NOTE @N00169@
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1881 census, Droxford: William, son, age 3, born Droxford.
+2 SOUR @S09028@
+3 PAGE William 41 b. Droxford; Ann 39 b. Easton; children Harry J 14, Mary A 11, Sarah 9, Richard 5, William 3, Joseph 0
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @I02150@ INDI
+1 NAME William /Spencer/
+2 GIVN William
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 SOUR @S09034@
+2 DATE 19 APR 1839
+2 PLAC Droxford, Hampshire, England
+1 DEAT
+2 DATE OCT 1923
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Sandy Lane, Droxford, HAM, ENG
+1 OCCU Agricultural Labourer
+2 DATE 3 APR 1881
+1 FAMC @F04374@
+1 FAMS @F00860@
+1 NOTE @N00213@
+1 NOTE [Claude AI research 14 Nov 2026] Research note: 1881 census: b. Droxford (age 41). 1911 census (age 71, Droxford, wife Sarah Ann 53 b. Bishops Waltham): birthplace Shedfield, Hampshire. Date 19 Apr 1839 is consistent with age 41 on 3
+2 CONC  Apr 1881. Birthplace may be Droxford or neighbouring Shedfield; baptism not seen. (file currently has: BIRT.PLAC Droxford) Basis: Two censuses disagree on birthplace; also confirms he was alive in 1911 and still married to second
+2 CONC  wife Sarah Ann (m.1885 in file). Sources: 1881 England census, William Spencer household, Droxford (Findmypast transcription) <https://findmypast.ie/1881-census/william-spencer-0005941779>; 1911 England census, William Spencer, D
+2 CONC roxford (Findmypast transcription) <https://findmypast.co.uk/1911-census/william-spencer-rg14/06161/0217/1-834b9d94-8a01-40f6-a807-d94da07f9695>
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1881 census, Droxford: William Spencer, head, married, age 41, born Droxford; with wife Ann and children Harry J, Mary A, Sarah, Richard, William and Joseph.
+2 SOUR @S09028@
+3 PAGE William 41 b. Droxford; Ann 39 b. Easton; children Harry J 14, Mary A 11, Sarah 9, Richard 5, William 3, Joseph 0
+1 CENS
+2 DATE 2 APR 1911
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1911 census, Droxford: William Spencer, head, married, age 71, born Shedfield, Hampshire; with wife Sarah Ann (53). Note: 1881 census gives his birthplace as Droxford; Shedfield is an adjoining parish.
+2 SOUR @S09029@
+3 PAGE William Spencer 71 b. Shedfield; Sarah Ann 53 b. Bishops Waltham
+1 CHR
+2 DATE 12 MAY 1839
+2 PLAC Shedfield, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+1 NOTE [Claude AI research 15 Nov 2026] Birth certificate (GRO certified copy, issued Nov 1986): William, born 19 Apr 1839 at Droxford; registration district Droxford, sub-district Hambledon, Co. Southampton; father Richard Spencer, laboure
+2 CONC r; mother Mary Spencer formerly Emmet. Marriage certificate: 3 Oct 1863, St Peter's Church, Curdridge; bachelor, labourer, of Shedfield, full age; father Richard Spencer, labourer.
+0 @I02151@ INDI
+1 NAME Alexander /Richardson/
+2 GIVN Alexander
+2 SURN Richardson
+1 SEX M
+1 BIRT
+2 DATE 8 JUN 1905
+2 PLAC Townsend St., Belfast, Ireland
+1 DEAT
+2 PLAC Milwaukee, Wisconsin, USA
+1 FAMC @F03649@
+1 FAMS @F00862@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:38
+0 @I02152@ INDI
+1 NAME James Patrick /Richardson/
+2 GIVN James Patrick
+2 SURN Richardson
+1 SEX M
+1 BIRT
+2 DATE 7 JAN 1892
+2 PLAC Mary St., Mullingan, Ireland
+1 DEAT
+2 DATE 7 MAR 1892
+2 PLAC Mary St., Mullingan, Ireland
+1 FAMC @F03649@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:39
+0 @I02153@ INDI
+1 NAME Harry A. /Spencer/
+2 GIVN Harry A.
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 16 SEP 1903
+2 PLAC Bishops Waltham, England
+1 DEAT
+2 DATE 9 AUG 2007
+2 PLAC Nebraska Masonic Home, Plattsmouth, Nebraska, USA
+1 BURI
+2 DATE 15 AUG 2007
+2 PLAC Wyuka Cemetery, Lincoln, Nebraska, USA
+1 FAMC @F00002@
+1 FAMS @F00863@
+1 NOTE @N00214@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:39
+0 @I02154@ INDI
+1 NAME William R. /Spencer/
+2 GIVN William R.
+2 SURN Spencer
+1 SEX M
+1 FAMC @F00002@
+1 FAMS @F00864@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @I02155@ INDI
+1 NAME George E. /Spencer/
+2 GIVN George E.
+2 SURN Spencer
+1 SEX M
+1 FAMC @F00002@
+1 FAMS @F00865@
+1 FAMS @F00866@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:39
+0 @I02156@ INDI
+1 NAME Katherine /Spencer/
+2 GIVN Katherine
+2 SURN Spencer
+1 SEX F
+1 FAMC @F00002@
+1 FAMS @F00867@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:42
+0 @I02157@ INDI
+1 NAME Victor L. /Spencer/
+2 GIVN Victor L.
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 23 NOV 1914
+2 PLAC Omaha, Douglas, Nebraska, USA
+1 DEAT
+2 DATE 10 DEC 2003
+2 PLAC Omaha, Douglas, Nebraska, USA
+1 FAMC @F00002@
+1 FAMS @F00868@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @I02158@ INDI
+1 NAME Bernard J. /Spencer/
+2 GIVN Bernard J.
+2 SURN Spencer
+1 SEX M
+1 FAMC @F00002@
+1 FAMS @F00869@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:37
+0 @I02161@ INDI
+1 NAME Leone M /Eggenberg/
+2 GIVN Leone M
+2 SURN Eggenberg
+1 SEX F
+1 BURI
+2 PLAC Wyuka Cemetery, Lincoln, Nebraska, USA
+1 EVEN
+2 TYPE Burial Plot
+2 PLAC Sec-13 Lot-246 Gr-5
+1 FAMS @F00863@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:32
+0 @I02167@ INDI
+1 NAME Agnes //
+2 GIVN Agnes
+1 SEX F
+1 FAMS @F00864@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:16:59
+0 @I02168@ INDI
+1 NAME Bea //
+2 GIVN Bea
+1 SEX F
+1 FAMS @F00865@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:17:06
+0 @I02171@ INDI
+1 NAME Joseph /McCloud/
+2 GIVN Joseph
+2 SURN McCloud
+1 SEX M
+1 FAMS @F00867@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:35:02
+0 @I02174@ INDI
+1 NAME Liz //
+2 GIVN Liz
+1 SEX F
+1 FAMS @F00868@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:19:52
+0 @I02178@ INDI
+1 NAME Mary Jane //
+2 GIVN Mary Jane
+1 SEX F
+1 FAMS @F00869@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:20:47
+0 @I02245@ INDI
+1 NAME Mildred /Hoffman/
+2 GIVN Mildred
+2 SURN Hoffman
+1 SEX F
+1 BIRT
+2 DATE 2 JUL 1914
+2 PLAC Saunders County, Nebraska, USA
+1 DEAT
+2 DATE 3 NOV 2008
+2 PLAC Fremont, Nebraska, USA
+1 FAMS @F00439@
+1 NOTE @N00745@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:21
+0 @I02250@ INDI
+1 NAME Frank /Perry/
+2 GIVN Frank
+2 SURN Perry
+1 SEX M
+1 FAMS @F00892@
+1 NOTE @N00221@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:47
+0 @I02251@ INDI
+1 NAME Mary /Hubby/
+2 GIVN Mary
+2 SURN Hubby
+1 SEX F
+1 FAMS @F00892@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:38
+0 @I02252@ INDI
+1 NAME Grace /Perry/
+2 GIVN Grace
+2 SURN Perry
+1 SEX F
+1 FAMC @F00892@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:47
+0 @I07989@ INDI
+1 NAME Frank /Momaw/
+2 GIVN Frank
+2 SURN Momaw
+1 SEX M
+1 FAMS @F00494@
+1 NOTE @N00375@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:06
+0 @I08820@ INDI
+1 NAME Arthur Joseph /Richardson/
+2 GIVN Arthur Joseph
+2 SURN Richardson
+1 SEX M
+1 BIRT
+2 DATE 22 DEC 1860
+2 PLAC Aldershot Barracks, Aldershot, Hampshire, England
+1 DEAT
+2 DATE 14 DEC 1932
+2 PLAC Milwaukee, Wisconsin, USA
+1 FAMC @F04831@
+1 FAMS @F03649@
+1 NOTE @N00743@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:38
+0 @I11211@ INDI
+1 NAME Ellen /Curley/
+2 GIVN Ellen
+2 SURN Curley
+1 SEX F
+1 BIRT
+2 DATE 28 OCT 1864
+2 PLAC Walsall, Staffordshire, England
+1 DEAT
+2 DATE 26 DEC 1932
+2 PLAC Milwaukee, Wisconsin, USA
+1 FAMS @F03649@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:44
+0 @I11212@ INDI
+1 NAME Alice /Richardson/
+2 GIVN Alice
+2 SURN Richardson
+1 SEX F
+1 BIRT
+2 DATE 21 SEP 1896
+2 PLAC Married Ln, Mandona Bks, Aldershot, Hampshire, England
+1 DEAT
+2 DATE 20 OCT 1899
+2 PLAC Married Ln, Cambridge Bks, Portsmouth, Hampshire, England
+1 FAMC @F03649@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:38
+0 @I11213@ INDI
+1 NAME Henry /Richardson/
+2 GIVN Henry
+2 SURN Richardson
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1893
+2 PLAC Married Ln, Town Range, Gibraltar, Wicklow, Ireland
+1 DEAT
+2 DATE 11 APR 1900
+2 PLAC Married Ln, Green St, Jersey C.I. (?)
+1 FAMC @F03649@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:39
+0 @I11214@ INDI
+1 NAME Ethel May /Richardson/
+2 GIVN Ethel May
+2 SURN Richardson
+1 SEX F
+1 BIRT
+2 DATE 25 JUN 1899
+2 PLAC Stamshaw, Portsmouth, Hampshire, England
+1 FAMC @F03649@
+1 FAMS @F04363@
+1 NOTE @N00742@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:39
+0 @I11215@ INDI
+1 NAME Albert /Richardson/
+2 GIVN Albert
+2 SURN Richardson
+1 SEX M
+1 BIRT
+2 DATE 10 APR 1895
+2 PLAC Married Ln, South BKs, Gibraltar, Wicklow, Ireland
+1 DEAT
+2 DATE 26 APR 1895
+2 PLAC Married Ln, South BKs, Gibraltar, Wicklow, Ireland
+1 FAMC @F03649@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:38
+0 @I11216@ INDI
+1 NAME Matilda /Richardson/
+2 GIVN Matilda
+2 SURN Richardson
+1 SEX F
+1 BIRT
+2 DATE 26 OCT 1880
+2 PLAC [address removed], Dublin, Ireland
+1 FAMC @F03649@
+1 FAMS @F04364@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:40
+0 @I11217@ INDI
+1 NAME Elizabeth /Richardson/
+2 GIVN Elizabeth
+2 SURN Richardson
+1 SEX F
+1 BIRT
+2 DATE 26 JUL 1885
+1 FAMC @F03649@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:39
+0 @I11218@ INDI
+1 NAME Thomas William /Richardson/
+2 GIVN Thomas William
+2 SURN Richardson
+1 SEX M
+1 BIRT
+2 DATE 10 JUL 1884
+2 PLAC [address removed], Dublin, Ireland
+1 FAMC @F03649@
+1 FAMS @F04365@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:41
+0 @I11219@ INDI
+1 NAME Margeret Josephine /Richardson/
+2 GIVN Margeret Josephine
+2 SURN Richardson
+1 SEX F
+1 BIRT
+2 DATE 20 NOV 1883
+2 PLAC [address removed], Dublin, Ireland
+1 DEAT
+2 DATE 6 JUN 1993
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 FAMC @F03649@
+1 FAMS @F04366@
+1 NOTE [Claude AI research 17 Nov 2026] Research note: Per the family report, born 20 Nov 1883 in Dublin and died 6 Jun 1993 in Gilfach Goch, Wales, age 109. Exceptional longevity is common in the family (several relatives lived past 100), 
+2 CONC so the dates are kept as recorded; a death record would confirm.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:39
+0 @I11220@ INDI
+1 NAME Arthur Joseph /Richardson/
+2 GIVN Arthur Joseph
+2 SURN Richardson
+1 SEX M
+1 BIRT
+2 DATE 7 OCT 1889
+2 PLAC [address removed], Dublin, Ireland
+1 FAMC @F03649@
+1 FAMS @F04367@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:39
+0 @I11222@ INDI
+1 NAME Ann /Knight/
+2 GIVN Ann
+2 SURN Knight
+1 SEX F
+1 BIRT
+2 DATE ABT 1842
+2 PLAC Easton Hampshire, England
+2 SOUR @S09028@
+3 PAGE William 41 b. Droxford; Ann 39 b. Easton; children Harry J 14, Mary A 11, Sarah 9, Richard 5, William 3, Joseph 0
+2 NOTE [Claude AI research 14 Nov 2026] Previously: 18 OCT 1849. 1881 census gives age 39 (born about 1842). The file date of 18 Oct 1849 would make her 14 at her marriage to William Spencer on 3 Oct 1863 and 17 at the birth of Harry J (abo
+3 CONC ut 1867 - 1866 at the earliest). Original exact date kept in this note; verify against her baptism register at Easton.
+1 DEAT
+2 DATE 8 APR 1884
+1 FAMS @F00860@
+1 NOTE @N00531@
+1 NOTE [Claude AI research 14 Nov 2026] Research flag (BIRT.DATE): ABT 1842 (file currently has: 18 OCT 1849) Basis: 1881 census gives wife Ann aged 39 born Easton, Hampshire (b. c.1841-42). A birth in 1849 is impossible given the 3 Oct 186
+2 CONC 3 marriage and a first child b. c.1867 (age 14 in 1863); the 1849 date looks like an error and the exact day is unverified. Sources: 1881 England census, William Spencer household, Droxford (Findmypast transcription) <https://find
+2 CONC mypast.ie/1881-census/william-spencer-0005941779>
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1881 census, Droxford: Ann Spencer, wife, age 39, born Easton, Hampshire (implies birth about 1842).
+2 SOUR @S09028@
+3 PAGE William 41 b. Droxford; Ann 39 b. Easton; children Harry J 14, Mary A 11, Sarah 9, Richard 5, William 3, Joseph 0
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:10
+1 NOTE [Claude AI research 15 Nov 2026] Marriage certificate 3 Oct 1863, St Peter's Church, Curdridge, Hampshire: Ann Knight, spinster, of Curdridge, full age, father James Knight, labourer. Witnesses William Gregory and Elizabeth Eland.
+1 FAMC @F04882@
+0 @I11224@ INDI
+1 NAME Harry James /Spencer/
+2 GIVN Harry James
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE ABT 1867
+2 PLAC Bishops Waltham Hampshire, England
+1 DEAT
+2 DATE ABT 1906
+2 PLAC Malta
+1 FAMC @F00860@
+1 NOTE @N00532@
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1881 census, Droxford: Harry J, son, age 14, born Bishops Waltham, Hampshire.
+2 SOUR @S09028@
+3 PAGE William 41 b. Droxford; Ann 39 b. Easton; children Harry J 14, Mary A 11, Sarah 9, Richard 5, William 3, Joseph 0
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:40
+0 @I11225@ INDI
+1 NAME Mary Ann /Spencer/
+2 GIVN Mary Ann
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE ABT 1870
+2 PLAC Droxford, Hampshire, England
+1 FAMC @F00860@
+1 NOTE @N00533@
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1881 census, Droxford: Mary A, daughter, age 11, born Droxford.
+2 SOUR @S09028@
+3 PAGE William 41 b. Droxford; Ann 39 b. Easton; children Harry J 14, Mary A 11, Sarah 9, Richard 5, William 3, Joseph 0
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:42
+0 @I11226@ INDI
+1 NAME Alfred Thomas /Spencer/
+2 GIVN Alfred Thomas
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE AFT 3 APR 1881
+1 FAMC @F00860@
+1 FAMS @F04369@
+1 NOTE @N00534@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:36
+0 @I11227@ INDI
+1 NAME Ellen Gamblen /Spencer/
+2 GIVN Ellen Gamblen
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1884
+2 PLAC Droxford, Hampshire, England
+1 FAMC @F00860@
+1 FAMS @F04370@
+1 FAMS @F04371@
+1 NOTE @N00535@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:39
+0 @I11228@ INDI
+1 NAME Rosa May /Spencer/
+2 GIVN Rosa May
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE AFT 3 APR 1881
+1 FAMC @F00860@
+1 FAMS @F04372@
+1 NOTE @N00536@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:43
+0 @I11229@ INDI
+1 NAME George W /Spencer/
+2 GIVN George W
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 1830
+2 PLAC Stepney, Hampshire, England
+1 DEAT
+2 DATE 1866
+1 BAPM
+2 DATE 24 OCT 1830
+2 PLAC Saint Dunstan, Stepney, London, England
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Leigham Court Rd (Tower House Stables), Streatham
+1 OCCU Coachman (Dom)
+2 DATE 3 APR 1881
+1 FAMC @F04374@
+1 FAMS @F04373@
+1 NOTE @N00537@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:39
+0 @I11230@ INDI
+1 NAME Daniel /Spencer/
+2 GIVN Daniel
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 1833
+1 FAMC @F04374@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:37
+0 @I11231@ INDI
+1 NAME Elizabeth /Spencer/
+2 GIVN Elizabeth
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE 1836
+1 FAMC @F04374@
+1 CHR
+2 DATE 13 MAR 1836
+2 PLAC Shedfield, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:38
+0 @I11232@ INDI
+1 NAME Richard /Spencer/
+2 GIVN Richard
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE ABT 1796
+2 PLAC Droxford, Hampshire, England
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+2 NOTE [Claude AI research 14 Nov 2026] Previously: ABT 12 FEB 1797. Christened 14 Feb 1796 at Droxford, so a birth of 12 Feb 1797 is impossible; 1851 census (age 55) agrees with about 1796. Original date kept in this note.
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+2 NOTE [Claude AI research 14 Nov 2026] Previously: Millbrook Hampshire, England. 1851 census gives birthplace Droxford and the christening was at Droxford; the earlier Millbrook entry is unsourced. Original kept in this note.
+1 DEAT
+2 DATE SEP 1876
+2 PLAC Fareham, Hampshire, England
+2 ADDR
+3 CITY Fareham
+3 CTRY England
+1 FAMC @F04378@
+1 FAMS @F04374@
+1 NOTE @N00744@
+1 CHR
+2 DATE 14 FEB 1796
+2 PLAC Droxford, Hampshire, England
+2 NOTE Christened 14 Feb 1796, Droxford (FamilySearch IGI), per Kent Spencer's 2005 report.
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+1 CENS
+2 DATE 30 MAR 1851
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1851 census, Droxford: Richard Spencer, aged 55, born Droxford (PRO HO107 piece 1676/268, via Hampshire Family History).
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:54:03
+1 NOTE [Claude AI research 15 Nov 2026] Named as father (labourer) on the 1839 birth certificate of William Spencer, Droxford, and on William's 1863 marriage certificate.
+0 @I11233@ INDI
+1 NAME Mary /Emmitt/
+2 GIVN Mary
+2 SURN Emmitt
+1 SEX F
+1 BIRT
+2 PLAC Durley, Hampshire, England
+2 DATE 1803
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+2 NOTE [Claude AI research 14 Nov 2026] Added. Born about 1804 at Durley per the 2005 report (1851/1871 censuses).
+1 DEAT
+2 PLAC Droxford, Hampshire, England
+2 DATE 1880
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+2 NOTE [Claude AI research 14 Nov 2026] Added. Death registered Oct-Dec 1880, Droxford district, vol 2c p86 (aged 79), per the 2005 report.
+1 FAMS @F04374@
+1 CENS
+2 DATE 2 APR 1871
+2 PLAC Shedfield, Hampshire, England
+2 NOTE 1871 census, Sandy Lane, Shedfield: Mary Spencer, widow, aged 67 (RG10/1218).
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:51
+0 @I11234@ INDI
+1 NAME James /Spencer/
+2 GIVN James
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE ABT 1826
+2 PLAC Droxford, Hampshire, England
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Forest Road, Bishops Waltham, HAM, ENG
+1 FAMC @F04374@
+1 FAMS @F04375@
+1 NOTE @N00538@
+1 CHR
+2 DATE 25 FEB 1827
+2 PLAC Droxford, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:40
+0 @I11235@ INDI
+1 NAME Mary /Cook/
+2 GIVN Mary
+2 SURN Cook
+1 SEX F
+1 BIRT
+2 DATE ABT 1836
+2 PLAC Bishops Waltham, Hampshire, England
+1 FAMS @F04375@
+1 NOTE @N00539@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:23
+0 @I11236@ INDI
+1 NAME James /Spencer/
+2 GIVN James
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE ABT 1859
+2 PLAC Bishops Waltham, Hampshire, England
+1 FAMC @F04375@
+1 NOTE @N00540@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:40
+0 @I11237@ INDI
+1 NAME Harriet /Spencer/
+2 GIVN Harriet
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE ABT 1861
+2 PLAC Droxford, Hampshire, England
+1 FAMC @F04375@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:39
+0 @I11238@ INDI
+1 NAME Elizabeth /Spencer/
+2 GIVN Elizabeth
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE AUG 1857
+2 PLAC Bishops Waltham, Hampshire, England
+2 SOUR @S09050@
+3 PAGE Joseph SPENCER was born on 23 Jul 1820
+2 NOTE [Claude AI research 16 Nov 2026] Previously: 1857. Month recorded in report (likely GRO birth index).
+1 FAMC @F04375@
+1 NOTE @N00541@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:38
+0 @I11239@ INDI
+1 NAME Sarah Ann /Spencer/
+2 GIVN Sarah Ann
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE ABT 1861
+2 PLAC Curdridge, Hampshire, England
+1 FAMC @F04375@
+1 NOTE @N00542@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:44
+0 @I11240@ INDI
+1 NAME Martha /Spencer/
+2 GIVN Martha
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE 1875
+1 FAMC @F04375@
+1 NOTE @N00543@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:42
+0 @I11243@ INDI
+1 NAME Robert /Spencer/
+2 GIVN Robert
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE ABT 1791
+1 DEAT
+2 DATE BEF 1871
+1 FAMC @F04378@
+1 FAMS @F4870@
+1 NOTE @N00545@
+1 CHR
+2 DATE 28 AUG 1791
+2 PLAC Droxford, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:01:48
+0 @I11244@ INDI
+1 NAME Robert /Spencer/
+2 GIVN Robert
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 1761
+1 EVEN
+2 TYPE Source
+2 PLAC Parish registers, 1685-1876  Church of England. Parish Church of Yateley
+1 FAMC @F04379@
+1 FAMS @F04378@
+1 CHR
+2 DATE 14 JUN 1761
+2 PLAC Bishops Waltham, Hampshire, England
+2 NOTE Christened 14 Jun 1761, Bishops Waltham (FamilySearch IGI).
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:31:20
+0 @I11245@ INDI
+1 NAME Ann /Singleton/
+2 GIVN Ann
+2 SURN Singleton
+1 SEX F
+1 EVEN
+2 TYPE Source
+2 PLAC Parish registers, 1633-1876  Church of England. Parish Church of Droxford
+1 FAMS @F04378@
+1 CHR
+2 DATE 8 JAN 1767
+2 PLAC Botley, Hampshire, England
+2 NOTE Christened 8 Jan 1767 at Botley (father Eli Singleton) per the 2005 report; the report also lists a Singleton christening of 27 Jan 1770 at Fareham (father John), so the identification needs checking against the parish register.
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+1 NOTE [Claude AI research 16 Nov 2026] Research note: 2005 Legacy report: christened 8 Jan 1767 Botley, Hampshire, father Eli Singleton (the same notes also list an Ann Singleton christened 27 Jan 1770 at Fareham, father John, mother Jane,
+2 CONC  so the identification is not certain); m. Robert Spencer 6 Dec 1789 Droxford; eight children. Sources: Spencer Family Legacy Report, 29 Mar 2005 (owner's research, citing Bishops Waltham and Droxford parish registers via FamilySe
+2 CONC arch IGI and Hampshire burial index)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:13
+0 @I11246@ INDI
+1 NAME Robert /Spencer/
+2 GIVN Robert
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE MAY 1734
+1 DEAT
+2 DATE 30 APR 1814
+2 PLAC Bishops Waltham, Hampshire, England
+2 ADDR
+3 CITY Bishops Waltham
+3 CTRY England
+1 EVEN
+2 TYPE Source
+2 PLAC Probate records, 1546-1799  Church of England. Diocese of Winchester. Consistory Court
+1 FAMS @F04379@
+1 NOTE @N00546@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: 2005 Legacy report (burial index, probate records 1546-[address removed]): b. May 1734, d. 30 Apr 1814 Bishops Waltham, aged 79; m. 5 May 1760 Bishops Waltham. Parents un
+2 CONC known. Also recorded under the spelling Spenser. Sources: Spencer Family Legacy Report, 29 Mar 2005 (owner's research, citing Bishops Waltham and Droxford parish registers via FamilySearch IGI and Hampshire burial index)
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:21:40
+0 @I11247@ INDI
+1 NAME Mary /Westcomb/
+2 GIVN Mary
+2 SURN Westcomb
+1 SEX F
+1 EVEN
+2 TYPE Source
+2 PLAC Parish registers, 1612-1904  Church of England. Parish Church of Bishops-Waltham
+1 FAMC @F04838@
+1 FAMS @F04379@
+1 CHR
+2 DATE 18 MAY 1738
+2 PLAC Bishops Waltham, Hampshire, England
+2 NOTE Christened 18 May 1738, Bishops Waltham; parents John Westcomb and Mary Quick (query) per the 2005 report.
+2 SOUR @S09030@
+3 PAGE Richard Spencer b. about 1796 Droxford, christened 14 Feb 1796 Droxford; 1851 census aged 55 born Droxford; died Sep 1876 Fareham (GRO Fareham 2b p346)
+1 NOTE [Claude AI research 16 Nov 2026] Research note: 2005 Legacy report: christened 18 May 1738 Bishops Waltham; daughter of John Westcomb and Mary Quick (query mark in source); m. Robert Spencer 5 May 1760 Bishops Waltham; four children.
+2 CONC  Sources: Spencer Family Legacy Report, 29 Mar 2005 (owner's research, citing Bishops Waltham and Droxford parish registers via FamilySearch IGI and Hampshire burial index)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:12
+0 @I11248@ INDI
+1 NAME John /Spencer/
+2 GIVN John
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 1793
+1 FAMC @F04378@
+1 FAMS @F4871@
+1 CHR
+2 DATE 4 MAY 1794
+2 PLAC Bishops Waltham, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 NOTE [Claude AI research 16 Nov 2026] Research note: 2005 Legacy report gives birth as about 1793 and christening 4 May 1794 (Bishops Waltham), i.e. the file's 1793 is an estimate. Sources: Spencer Family Legacy Report, 29 Mar 2005 (owner
+2 CONC 's research, citing Parish Registers of Bishops Waltham, Droxford and Shedfield via FamilySearch IGI)
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:03:34
+0 @I11249@ INDI
+1 NAME Jasper Joseph /Spencer/
+2 GIVN Jasper Joseph
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE ABT 1880
+1 DEAT
+2 DATE 1 AUG 1959
+2 PLAC Shedfield, Hampshire, England
+1 FAMC @F00860@
+1 FAMS @F04380@
+1 FAMS @F04381@
+1 NOTE @N00547@
+1 CENS
+2 DATE 3 APR 1881
+2 PLAC Droxford, Hampshire, England
+2 NOTE 1881 census, Droxford: Joseph, son, age 0 (infant), born Droxford.
+2 SOUR @S09028@
+3 PAGE William 41 b. Droxford; Ann 39 b. Easton; children Harry J 14, Mary A 11, Sarah 9, Richard 5, William 3, Joseph 0
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:41
+0 @I11250@ INDI
+1 NAME Elisabeth Jane /Cave/
+2 GIVN Elisabeth Jane
+2 SURN Cave
+1 SEX F
+1 BIRT
+2 DATE 17 NOV 1884
+1 DEAT
+2 DATE 7 FEB 1924
+2 PLAC Lyons Cottage, Sandy Lane, England
+1 FAMS @F04380@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:50
+0 @I11251@ INDI
+1 NAME Hilda Amy /Tier/
+2 GIVN Hilda Amy
+2 SURN Tier
+1 SEX F
+1 BIRT
+2 DATE 12 JUL 1899
+1 DEAT
+2 DATE 3 SEP 1943
+2 PLAC County Hospital, Royal Hampshire, England
+1 FAMS @F04381@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:04
+0 @I11317@ INDI
+1 NAME Robert /Woods/
+2 GIVN Robert
+2 SURN Woods
+1 SEX M
+1 FAMS @F04363@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I11318@ INDI
+1 NAME Frieda /Wenzler/
+2 GIVN Frieda
+2 SURN Wenzler
+1 SEX F
+1 FAMS @F00862@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:11
+0 @I11319@ INDI
+1 NAME William /Loveland/
+2 GIVN William
+2 SURN Loveland
+1 SEX M
+1 FAMS @F04364@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:33:15
+0 @I11320@ INDI
+1 NAME Jane Maria /Kirby/
+2 GIVN Jane Maria
+2 SURN Kirby
+1 SEX F
+1 FAMS @F04365@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:04
+0 @I11322@ INDI
+1 NAME Florence /Kirby/
+2 GIVN Florence
+2 SURN Kirby
+1 SEX F
+1 FAMS @F04367@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:04
+0 @I11323@ INDI
+1 NAME David /Doel/
+2 GIVN David
+2 SURN Doel
+1 SEX M
+1 BIRT
+2 DATE ABT 1873
+2 PLAC Wycombe, Buckinghamshire, England
+1 FAMS @F04372@
+1 NOTE @N00558@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:14
+1 NOTE Alternate BIRT date from merged duplicate record: 1873
+1 NOTE Merged duplicate record @@I12474@@ into this one (clean-up, Nov 2026).
+0 @I11324@ INDI
+1 NAME Emily Maude /Tea/
+2 GIVN Emily Maude
+2 SURN Tea
+1 SEX F
+1 FAMS @F04369@
+1 NOTE @N00559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:39
+0 @I11325@ INDI
+1 NAME Henry Edward /Shepherd/
+2 GIVN Henry Edward
+2 SURN Shepherd
+1 SEX M
+1 BIRT
+2 DATE ABT 1877
+2 PLAC Wickham, HRT, ENG
+1 OCCU postman
+1 FAMS @F04370@
+1 NOTE @N00560@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:01
+0 @I11326@ INDI
+1 NAME Elizabeth /Edmonds/
+2 GIVN Elizabeth
+2 SURN Edmonds
+1 NAME Eliza Edmonds //
+2 GIVN Eliza Edmonds
+1 SEX F
+1 BIRT
+2 DATE 1838
+2 PLAC Lyndhurst, Hampshire, England
+1 FAMS @F04373@
+1 NOTE @N00561@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:28
+0 @I12120@ INDI
+1 NAME William /Spencer/
+2 GIVN William
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE ABT 1871
+2 PLAC Streatham, London
+1 OCCU Smith and Hot Water Fitter
+2 DATE 1901
+1 FAMC @F04373@
+1 NOTE @N00641@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @I12461@ INDI
+1 NAME Richard /Spencer/
+2 GIVN Richard
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE ABT 5 NOV 1865
+2 PLAC Shedfield, Hampshire, England
+1 DEAT
+2 DATE APR 1866
+1 FAMC @F04373@
+1 CHR
+2 DATE 5 NOV 1865
+2 PLAC Shedfield, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:43
+0 @I12462@ INDI
+1 NAME Martha /Spencer/
+2 GIVN Martha
+2 SURN Spencer
+1 SEX F
+1 BIRT
+2 DATE ABT 6 NOV 1859
+2 PLAC Shedfield, Hampshire, England
+1 DEAT
+2 DATE 1866
+1 FAMC @F04373@
+1 CHR
+2 DATE 6 NOV 1859
+2 PLAC Shedfield, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:42
+0 @I12463@ INDI
+1 NAME George /Mann/
+2 GIVN George
+2 SURN Mann
+1 SEX M
+1 FAMS @F00820@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:33:44
+0 @I12464@ INDI
+1 NAME Ivy Kathleen /Mann/
+2 GIVN Ivy Kathleen
+2 SURN Mann
+1 SEX F
+1 BIRT
+2 DATE 1 DEC 1906
+2 PLAC England
+1 FAMC @F00820@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:33:44
+0 @I12469@ INDI
+1 NAME Harry Gordon /Spencer/
+2 GIVN Harry Gordon
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 11 OCT 1910
+1 FAMC @F04380@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:40
+0 @I12480@ INDI
+1 NAME James /Spencer/
+2 GIVN James
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE AUG 1807
+2 PLAC Droxford, Hampshire, England
+2 SOUR @S09050@
+3 PAGE Joseph SPENCER was born on 23 Jul 1820
+2 NOTE [Claude AI research 16 Nov 2026] Previously: 1807. Christened 10 Apr 1808; month from report.
+1 DEAT
+2 DATE 1898
+1 FAMC @F04378@
+1 FAMS @F04738@
+1 CHR
+2 DATE 10 APR 1808
+2 PLAC Droxford, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 NOTE [Claude AI research 16 Nov 2026] Research note: 2005 Legacy report gives birth Aug 1807, christened 10 Apr 1808 Droxford, died 1894; this file has death 1898 - unresolved. Sources: Spencer Family Legacy Report, 29 Mar 2005 (owner's r
+2 CONC esearch, citing Bishops Waltham and Droxford parish registers via FamilySearch IGI and Hampshire burial index)
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:40:10
+0 @I12481@ INDI
+1 NAME Sarah Ann //
+2 GIVN Sarah Ann
+1 SEX F
+1 BIRT
+2 DATE 1817
+2 PLAC Bursledon Hampshire, England
+1 DEAT
+2 DATE 1894
+1 FAMS @F04738@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:21:28
+0 @I12482@ INDI
+1 NAME Cathleen /Shepherd/
+2 GIVN Cathleen
+2 SURN Shepherd
+1 SEX F
+1 FAMC @F04370@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:39:59
+0 @I12483@ INDI
+1 NAME Albert Edward George /Hewitt-Bean/
+2 GIVN Albert Edward George
+2 SURN Hewitt-Bean
+1 SEX M
+1 FAMS @F04371@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:14
+0 @I12484@ INDI
+1 NAME Dorothy /Bean/
+2 GIVN Dorothy
+2 SURN Bean
+1 SEX F
+1 FAMC @F04371@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:32
+0 @I12740@ INDI
+1 NAME Thomas /Richardson/
+2 GIVN Thomas
+2 SURN Richardson
+1 SEX M
+1 BIRT
+2 DATE 1836
+2 PLAC Ireland
+1 FAMS @F04831@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:41
+0 @I12741@ INDI
+1 NAME Matilda /Bailey/
+2 GIVN Matilda
+2 SURN Bailey
+1 SEX F
+1 BIRT
+2 DATE 1842
+2 PLAC Dover, Kent, England
+1 FAMS @F04831@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:15
+0 @I12742@ INDI
+1 NAME John /Cox/
+2 GIVN John
+2 SURN Cox
+1 SEX M
+1 BIRT
+2 DATE 1884
+2 PLAC Tetbury, Gloucestershire, England
+1 DEAT
+2 DATE 1961
+2 PLAC Cirencester, Gloucestershire, England
+1 FAMS @F04366@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:26
+0 @I12743@ INDI
+1 NAME Margaret Elizabeth /Cox/
+2 GIVN Margaret Elizabeth
+2 SURN Cox
+1 SEX F
+1 BIRT
+2 DATE 1906
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 DEAT
+2 DATE 1975
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 FAMC @F04366@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:26
+0 @I12744@ INDI
+1 NAME William John /Cox/
+2 GIVN William John
+2 SURN Cox
+1 SEX M
+1 BIRT
+2 DATE 1907
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 DEAT
+2 DATE 1967
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 FAMC @F04366@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:27
+0 @I12745@ INDI
+1 NAME Ellen Matilda /Cox/
+2 GIVN Ellen Matilda
+2 SURN Cox
+1 SEX F
+1 BIRT
+2 DATE 17 JAN 1910
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 DEAT
+2 DATE 16 MAR 1984
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 FAMC @F04366@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:26
+0 @I12746@ INDI
+1 NAME Margaret /Cox/
+2 GIVN Margaret
+2 SURN Cox
+1 SEX F
+1 BIRT
+2 DATE 1915
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 DEAT
+2 DATE 2005
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 FAMC @F04366@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:26
+0 @I12747@ INDI
+1 NAME Doris /Cox/
+2 GIVN Doris
+2 SURN Cox
+1 SEX F
+1 BIRT
+2 DATE 1916
+2 PLAC Gilfach Goch, Rhondda Cynon Taff, Wales, UK
+1 DEAT
+2 PLAC Cirencester, Gloucestershire, England
+1 FAMC @F04366@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:26
+0 @I12761@ INDI
+1 NAME Frieda /Woods/
+2 GIVN Frieda
+2 SURN Woods
+1 SEX F
+1 FAMC @F04363@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I12762@ INDI
+1 NAME Ellen /Woods/
+2 GIVN Ellen
+2 SURN Woods
+1 SEX F
+1 FAMC @F04363@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I12763@ INDI
+1 NAME Donald /Richardson/
+2 GIVN Donald
+2 SURN Richardson
+1 SEX M
+1 FAMC @F00862@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:39
+0 @I12764@ INDI
+1 NAME John /Westcomb/
+2 GIVN John
+2 SURN Westcomb
+1 SEX M
+1 FAMS @F04838@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:12
+0 @I12765@ INDI
+1 NAME Mary /Quick/
+2 GIVN Mary
+2 SURN Quick
+1 SEX F
+1 FAMS @F04838@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:18
+0 @I12766@ INDI
+1 NAME Isabel /Hewitt-Bean/
+2 GIVN Isabel
+2 SURN Hewitt-Bean
+1 SEX F
+1 BIRT
+2 DATE 1906
+2 PLAC Shedfield, Hampshire, England
+1 FAMC @F04371@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:14
+0 @I12842@ INDI
+1 NAME Ellen /Shepherd/
+2 GIVN Ellen
+2 SURN Shepherd
+1 SEX F
+1 BIRT
+2 DATE 1908
+1 FAMC @F04370@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:00
+0 @I12843@ INDI
+1 NAME Dorothy /Shepherd/
+2 GIVN Dorothy
+2 SURN Shepherd
+1 SEX F
+1 BIRT
+2 DATE 1910
+2 PLAC Wickham, HRT, ENG
+1 FAMC @F04370@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:00
+0 @I12870@ INDI
+1 NAME Ann /Spencer/
+2 GIVN Ann
+2 SURN Spencer
+1 SEX F
+1 FAMC @F04379@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:31:20
+0 @I12871@ INDI
+1 NAME John /Spencer/
+2 GIVN John
+2 SURN Spencer
+1 SEX M
+1 FAMC @F04379@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:31:20
+0 @I12872@ INDI
+1 NAME Mary /Spencer/
+2 GIVN Mary
+2 SURN Spencer
+1 SEX F
+1 FAMC @F04379@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:31:20
+0 @I12873@ INDI
+1 NAME Elizabeth /Spencer/
+2 GIVN Elizabeth
+2 SURN Spencer
+1 SEX F
+1 FAMC @F04378@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:40:10
+0 @I12874@ INDI
+1 NAME Samuel /Spencer/
+2 GIVN Samuel
+2 SURN Spencer
+1 SEX M
+1 FAMC @F04378@
+1 FAMS @F4874@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:11:24
+0 @I12875@ INDI
+1 NAME Mary /Spencer/
+2 GIVN Mary
+2 SURN Spencer
+1 SEX F
+1 FAMC @F04378@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:40:10
+0 @I12876@ INDI
+1 NAME Sarah /Spencer/
+2 GIVN Sarah
+2 SURN Spencer
+1 SEX F
+1 FAMC @F04378@
+1 FAMS @F4869@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:59:46
+0 @I12877@ INDI
+1 NAME William /Marsh/
+2 GIVN William
+2 SURN Marsh
+1 SEX M
+1 FAMS @F4869@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:58:47
+0 @I12878@ INDI
+1 NAME Elizabeth /Marsh/
+2 GIVN Elizabeth
+2 SURN Marsh
+1 SEX F
+1 FAMS @F4870@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:01:48
+0 @I12879@ INDI
+1 NAME Olive /Marsh/
+2 GIVN Olive
+2 SURN Marsh
+1 SEX F
+1 FAMS @F4871@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:03:34
+0 @I12880@ INDI
+1 NAME Eliza /Spencer/
+2 GIVN Eliza
+2 SURN Spencer
+1 SEX F
+1 FAMC @F4871@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:06:26
+0 @I12881@ INDI
+1 NAME Harriett /Spencer/
+2 GIVN Harriett
+2 SURN Spencer
+1 SEX F
+1 FAMC @F4871@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:08:18
+0 @I12882@ INDI
+1 NAME John /Spencer/
+2 GIVN John
+2 SURN Spencer
+1 SEX M
+1 FAMC @F4871@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:06:26
+0 @I12883@ INDI
+1 NAME Mary /Spencer/
+2 GIVN Mary
+2 SURN Spencer
+1 SEX F
+1 FAMC @F4871@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:06:26
+0 @I12886@ INDI
+1 NAME Ann /Cousens/
+2 GIVN Ann
+2 SURN Cousens
+1 SEX F
+1 FAMS @F4874@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:11:24
+0 @I12887@ INDI
+1 NAME William Henry /Spencer/
+2 GIVN William Henry
+2 SURN Spencer
+1 SEX M
+1 FAMC @F4874@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:11:24
+0 @I12888@ INDI
+1 NAME James /Spencer/
+2 GIVN James
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 1817
+2 PLAC Bishops Waltham, Hampshire, England
+2 ADDR
+3 CITY Bishops Waltham
+3 CTRY England
+1 FAMC @F4870@
+1 CHR
+2 DATE 9 NOV 1817
+2 PLAC Bishops Waltham, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:23:43
+0 @I12889@ INDI
+1 NAME John /Spencer/
+2 GIVN John
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE FEB 1819
+1 FAMC @F4870@
+1 CHR
+2 DATE 23 DEC 1820
+2 PLAC Bishops Waltham, Hampshire, England
+2 NOTE Christening recorded in the 2005 Spencer Legacy report from parish registers (FamilySearch IGI).
+2 SOUR @S09049@
+3 PAGE christening dates with parish and IGI batch references
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:22:40
+0 @I12890@ INDI
+1 NAME Joseph /Spencer/
+2 GIVN Joseph
+2 SURN Spencer
+1 SEX M
+1 BIRT
+2 DATE 23 JUL 1820
+2 PLAC Bishops Waltham, Hampshire, England
+2 ADDR
+3 CITY Bishops Waltham
+3 CTRY England
+2 SOUR @S09050@
+3 PAGE Joseph SPENCER was born on 23 Jul 1820
+2 NOTE [Claude AI research 16 Nov 2026] Previously: ABT 1820. Exact date in owner's report.
+1 FAMC @F4870@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:22:40
+0 @I12891@ INDI
+1 NAME Elizabeth /Spencer/
+2 GIVN Elizabeth
+2 SURN Spencer
+1 SEX F
+1 FAMC @F4870@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:22:40
+0 @I12906@ INDI
+1 NAME Jared B /Ayer/
+2 GIVN Jared B
+2 SURN Ayer
+1 SEX M
+1 BIRT
+2 DATE ABT 1831
+2 PLAC New York, USA
+2 ADDR
+3 STAE NY
+3 CTRY USA
+1 FAMS @F4881@
+1 NOTE @N28426@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 22:08:43
+0 @F00002@ FAM
+1 HUSB @I00002@
+1 WIFE @I00113@
+1 MARR
+2 DATE 5 JUL 1902
+2 PLAC Bishop Walton, Hampshire, England
+1 CHIL @I02158@
+1 CHIL @I02155@
+1 CHIL @I02153@
+1 CHIL @I02156@
+1 CHIL @I01041@
+1 CHIL @I02157@
+1 CHIL @I02154@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @F00093@ FAM
+1 HUSB @I00224@
+1 WIFE @I00299@
+1 CHIL @I01152@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:10
+0 @F00438@ FAM
+1 HUSB @I01041@
+1 WIFE @I01152@
+1 MARR
+2 DATE 14 OCT 1933
+2 PLAC Papillion, Sarpy, Nebraska, USA
+2 SOUR @S09037@
+2 NOTE [Claude AI research 15 Nov 2026] Previously: 12 OCT 1933, Omaha, Douglas, Nebraska, USA. Certificate of marriage names Tim J. Spencer and Alice A. Ayer of Omaha, married at Papillion, Sarpy Co., Nebraska, 14 Oct 1933 by the county ju
+3 CONC dge; witnesses John Swatek and Mildred Brown.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:42
+0 @F00439@ FAM
+1 HUSB @I01041@
+1 WIFE @I02245@
+1 MARR
+2 DATE 1960
+2 PLAC Omaha, Douglas, Nebraska, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:52
+0 @F00494@ FAM
+1 HUSB @I07989@
+1 WIFE @I01152@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:33
+0 @F00820@ FAM
+1 HUSB @I12463@
+1 WIFE @I02030@
+1 CHIL @I12464@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:33:44
+0 @F00860@ FAM
+1 HUSB @I02150@
+1 WIFE @I11222@
+1 MARR
+2 DATE 3 OCT 1863
+2 PLAC St Peter's Church, Curdridge, Hampshire, England
+2 SOUR @S09035@
+2 NOTE Both full age; William a labourer of Shedfield (Shidfield), Ann of Curdridge. Married by banns by Henry Howell; witnesses William Gregory and Elizabeth Eland. Certified copy GRO application Y107069.
+1 CHIL @I11226@
+1 CHIL @I11227@
+1 CHIL @I11224@
+1 CHIL @I11249@
+1 CHIL @I11225@
+1 CHIL @I00002@
+1 CHIL @I11228@
+1 CHIL @I02030@
+1 CHIL @I02037@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @F00862@ FAM
+1 HUSB @I02151@
+1 WIFE @I11318@
+1 MARR
+2 DATE 14 MAY 1925
+1 CHIL @I12763@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:39
+0 @F00863@ FAM
+1 HUSB @I02153@
+1 WIFE @I02161@
+1 MARR
+2 DATE 28 JUN 1924
+2 PLAC Sioux City, Nebraska, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @F00864@ FAM
+1 HUSB @I02154@
+1 WIFE @I02167@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:51
+0 @F00865@ FAM
+1 HUSB @I02155@
+1 WIFE @I02168@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:37
+0 @F00866@ FAM
+1 HUSB @I02155@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:44
+0 @F00867@ FAM
+1 HUSB @I02171@
+1 WIFE @I02156@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:35:02
+0 @F00868@ FAM
+1 HUSB @I02157@
+1 WIFE @I02174@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @F00869@ FAM
+1 HUSB @I02158@
+1 WIFE @I02178@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:44
+0 @F00892@ FAM
+1 HUSB @I02250@
+1 WIFE @I02251@
+1 CHIL @I00299@
+1 CHIL @I02252@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:47
+0 @F03649@ FAM
+1 HUSB @I08820@
+1 WIFE @I11211@
+1 MARR
+2 DATE 25 JAN 1880
+2 PLAC St. Kevin's Church, Dublin, Ireland
+1 EVEN
+2 TYPE Renewed Vows
+2 DATE 25 JAN 1930
+2 PLAC St. John's Cathedral, Milwaukee, USA
+1 CHIL @I11215@
+1 CHIL @I02151@
+1 CHIL @I11212@
+1 CHIL @I11220@
+1 CHIL @I11217@
+1 CHIL @I11214@
+1 CHIL @I11213@
+1 CHIL @I02152@
+1 CHIL @I11219@
+1 CHIL @I00113@
+1 CHIL @I11216@
+1 CHIL @I11218@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:41
+0 @F04363@ FAM
+1 HUSB @I11317@
+1 WIFE @I11214@
+1 MARR
+2 DATE FEB 1927
+1 CHIL @I12762@
+1 CHIL @I12761@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @F04364@ FAM
+1 HUSB @I11319@
+1 WIFE @I11216@
+1 MARR
+2 DATE 5 FEB 1906
+2 PLAC St. Thomas, Elson, Gosport (?)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:18
+0 @F04365@ FAM
+1 HUSB @I11218@
+1 WIFE @I11320@
+1 MARR
+2 DATE 25 JUN 1910
+2 PLAC Abby Church, Dorchester, Orfordshire
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:20
+0 @F04366@ FAM
+1 HUSB @I12742@
+1 WIFE @I11219@
+1 MARR
+2 DATE 19 OCT 1905
+2 PLAC Town Church, St Helier Jersey Channel Islands
+1 CHIL @I12747@
+1 CHIL @I12745@
+1 CHIL @I12746@
+1 CHIL @I12743@
+1 CHIL @I12744@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:27
+0 @F04367@ FAM
+1 HUSB @I11220@
+1 WIFE @I11322@
+1 MARR
+2 DATE 3 APR 1920
+2 PLAC The Abby, Dorchester, England
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:21
+0 @F04369@ FAM
+1 HUSB @I11226@
+1 WIFE @I11324@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:21
+0 @F04370@ FAM
+1 HUSB @I11325@
+1 WIFE @I11227@
+1 MARR
+2 DATE 1904
+2 PLAC Droxford, Hampshire, England
+1 CHIL @I12482@
+1 CHIL @I12843@
+1 CHIL @I12842@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:00
+0 @F04371@ FAM
+1 HUSB @I12483@
+1 WIFE @I11227@
+1 CHIL @I12484@
+1 CHIL @I12766@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:14
+0 @F04372@ FAM
+1 HUSB @I11323@
+1 WIFE @I11228@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:19
+0 @F04373@ FAM
+1 HUSB @I11229@
+1 WIFE @I11326@
+1 CHIL @I12462@
+1 CHIL @I12461@
+1 CHIL @I12120@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @F04374@ FAM
+1 HUSB @I11232@
+1 WIFE @I11233@
+1 MARR
+2 DATE 25 MAY 1826
+2 PLAC Droxford, Hampshire, England
+1 CHIL @I11230@
+1 CHIL @I11231@
+1 CHIL @I11229@
+1 CHIL @I11234@
+1 CHIL @I02150@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:45
+0 @F04375@ FAM
+1 HUSB @I11234@
+1 WIFE @I11235@
+1 CHIL @I11238@
+1 CHIL @I11237@
+1 CHIL @I11236@
+1 CHIL @I11240@
+1 CHIL @I11239@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:44
+0 @F04378@ FAM
+1 HUSB @I11244@
+1 WIFE @I11245@
+1 MARR
+2 DATE 6 DEC 1789
+2 PLAC Droxford, Hampshire, England
+1 CHIL @I12480@
+1 CHIL @I11248@
+1 CHIL @I11232@
+1 CHIL @I11243@
+1 CHIL @I12873@
+1 CHIL @I12874@
+1 CHIL @I12875@
+1 CHIL @I12876@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:40:10
+0 @F04379@ FAM
+1 HUSB @I11246@
+1 WIFE @I11247@
+1 MARR
+2 DATE 5 MAY 1760
+2 PLAC Bishops Waltham, Hampshire, England
+1 CHIL @I11244@
+1 CHIL @I12870@
+1 CHIL @I12871@
+1 CHIL @I12872@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:31:20
+0 @F04380@ FAM
+1 HUSB @I11249@
+1 WIFE @I11250@
+1 MARR
+2 DATE 27 NOV 1909
+1 CHIL @I12469@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:40
+0 @F04381@ FAM
+1 HUSB @I11249@
+1 WIFE @I11251@
+1 MARR
+2 DATE ABT 1925
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:19
+0 @F04738@ FAM
+1 HUSB @I12480@
+1 WIFE @I12481@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:37
+0 @F04831@ FAM
+1 HUSB @I12740@
+1 WIFE @I12741@
+1 CHIL @I08820@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:38
+0 @F04838@ FAM
+1 HUSB @I12764@
+1 WIFE @I12765@
+1 CHIL @I11247@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:12
+0 @F4869@ FAM
+1 HUSB @I12877@
+1 WIFE @I12876@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 21:59:46
+0 @F4870@ FAM
+1 HUSB @I11243@
+1 WIFE @I12878@
+1 CHIL @I12888@
+1 CHIL @I12889@
+1 CHIL @I12890@
+1 CHIL @I12891@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:22:40
+0 @F4871@ FAM
+1 HUSB @I11248@
+1 WIFE @I12879@
+1 CHIL @I12880@
+1 CHIL @I12881@
+1 CHIL @I12882@
+1 CHIL @I12883@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:06:26
+0 @F4874@ FAM
+1 HUSB @I12874@
+1 WIFE @I12886@
+1 CHIL @I12887@
+1 CHAN
+2 DATE 5 JAN 2013
+3 TIME 22:11:24
+0 @F4881@ FAM
+1 HUSB @I12906@
+1 CHIL @I00224@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 22:08:43
+0 @N00002@ NOTE Census: April 03, 1881, Sandy Lane, Droxford, HAM, ENG24
+1 CONT Scholar
+1 CONT Rel: = Son  Marr: =   Handicap: =
+1 CONT ----------------------------------
+1 CONT Mary Schriefer:
+1 CONT
+1 CONT Grandpa Richard Spencer died in the early 1940's...probably in 42 or 43 of stomach cancer.  He died in Omaha.  He had to have been born long before 1899 because Tim was born in 1908 and he had 3 older siblings...I'd think Richard was
+2 CONC  born in 1880 or thereabouts in Sheffield, England or Statfordshire, England.
+0 @N00007@ NOTE Mary Schriefer:
+1 CONT
+1 CONT I knew no one from Tim's mother's side of the family...just that her maiden name was Richardson and that her father was in the Royal Navy...he was from England and her mom from Ireland (mom a Catholic, dad a Protestant).
+1 CONT
+1 CONT Mary Spencer died in Omaha between 1963 and 1967.  She died the day before Easter of heart problems...COPD they call it now.  She was old, overweight and had an overworked heart.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	James J. Spencer [SMTP:[email removed]]
+1 CONT Sent:	Saturday, October 14, 2000 8:46 PM
+1 CONT Subject:	Re: just got this in the mail today...
+1 CONT
+1 CONT Very Interesting:::  I did not know Richard's birthday was Oct. 25th. Mine is Oct. 26th...
+1 CONT
+1 CONT He died in 1942.  I don't remember if "Dad" was in the service then and got a leave home for the funeral or if it was before he went to service.  We lived with Grandma Spencer for a little while before we got an apartment in the Sout
+2 CONC h Omaha projects (low income housing in 1940's.).  Mary may be able to fill in some of the details about this.....
+1 CONT
+1 CONT JIM
+0 @N00071@ NOTE -----Original Message-----
+1 CONT From:	[submitter] [SMTP:[email removed]]
+1 CONT Sent:	Friday, January 08, 1999 9:33 AM
+1 CONT Subject:	T. Spencer Obit from Omaha World-Herald
+1 CONT
+1 CONT T. Spencer, Banker, Dies
+1 CONT
+1 CONT Funeral services for Timothy J. Spencer, retired board chairman of Packers National Bank, will be Monday in St. Joan of Arc Church. Spencer, 66, of 9324 Cuming Plaza, died Friday in a local hospital of respiratory illness.
+1 CONT
+1 CONT He was born in Omaha and went to work at Packers National Bank as a messenger in 1926. He was named president of the bank in 1965 and became chairman in 1968. He retired in 1969 and moved to Tucson, Ariz., but retained the board chai
+2 CONC rmanship until 1970. He moved back to Omaha last June.
+1 CONT
+1 CONT Survivors are his widow, Mildred; son, James J., of Omaha; daughter, Mrs. Robert (Mary Alice) Schriefer, of Bemerton, Wash.; and brothers, Nebraska Supreme Court Judge Harry A. Spencer, of Lincoln; William R. and Victor L., of Omaha;
+2 CONC  George E., of Portland, Ore.; Bernard J., of Dan Diego, Calif.; and five grandchildren.
+1 CONT
+1 CONT Time of services has not been set.  Larkin Funeral Home is in charge of arrangements.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	[submitter] [SMTP:[email removed]]
+1 CONT Sent:	Friday, January 08, 1999 9:45 AM
+1 CONT Subject:	T. Spencer Obit from Omaha World-Herald 2
+1 CONT
+1 CONT SPENCER - Tim J., age 66, 9324 Cuming Plaza. Dec. 6, 1974. Survived by wife, Mildred. Son, James J., Omaha. Daughter, Mrs. Robert (Mary Alice) Schriefer, of Bemerton, Wash. Brothers, Harry A., of Lincoln, Nebr.; William R. and Victor
+2 CONC  L., of Omaha; George E., of Portland, Ore.; Bernard J., of Dan Diego, Calif. Five grandchildren.
+1 CONT
+1 CONT Member of American Legion Post No. 331: F.O.E., 154.
+1 CONT
+1 CONT Services Mon. from the Larkin Chapel at 9:15 AM. to St. Joan of Arc Church at 10 AM. Interment Calvary Cemetery. Rosary recitation Sun., 7 PM. Visitation from Sat. at 5 PM.
+1 CONT
+1 CONT Larkin Funeral Home, 24th and J St. 733-0493.
+0 @N00099@ NOTE So that Alice would not spend time in Purgatory, Tim paid for and received special dispensation from the Catholic Church in Rome.  This was necessary because Alice had divorced and married again.  Part of the terms of the di
+1 CONC spensation is that he and Alice sleep in separate beds.  Due to Alice's protracted illness, the beds had to be in the same room so that Tim could care for her.
+1 CONT
+1 CONT -------------------------------------
+1 CONT From: "Mary Schriefer" [email removed]
+1 CONT Subject: Re: Alice Ayers
+1 CONT Date: Mon, 04 Sep 2000 18:32:10 GMT
+1 CONT
+1 CONT She stayed in the Good Shepherd's Home...which was a convent just off of Leavenworth Street in Omaha.  That is the only orphanage (girls' home, actually) that I know of.  She was about 4 when Bessie and Albert broke up.  Bessie lost 
+2 CONC custody because of her affair with Johnnie (a scarlet woman our grandmother!!) and Albert took her.  It is my understanding he kept her for a time and at some point she ended up in Good Sheps's because his health was failing and h
+2 CONC e could no longer care for her.  She graduated high school from a public school,  I believe. At some time her relationship with Bessie was renewed.  I suspect that once Albert vanished, Bessie was given custody because there was n
+2 CONC o one else around to pay her expenses. I do know Alice was rather wild by the time she was 18...a steady drinker (she was drunk the night she married Frank Mumaw at 19 years of age) and played in a band (trombone).  That suggests 
+2 CONC some freedom in her teen years to me.  All of that is so vague and there is now no one left to clear the picture up...it might be worth a try to contact Good Shepherds and ask about the time she lived there...they must have record
+2 CONC s.  I think she once said she went in there in 1917 when she was 5...but the length of time is not clear.  Hope this helps some.
+1 CONT
+1 CONT Mary
+0 @N00164@ NOTE Census: April 03, 1881, Sandy Lane, Droxford, HAM, ENG
+1 CONT Scholar
+1 CONT Rel: = Daut  Marr: =   Handicap: =
+0 @N00169@ NOTE Census: April 03, 1881, Sandy Lane, Droxford, HAM, ENG24
+1 CONT Rel: = Son  Marr: =   Handicap: =
+0 @N00213@ NOTE Census: April 03, 1881, Sandy Lane, Droxford, HAM, ENG
+1 CONT Agricultural Labourer
+1 CONT Rel: = Head  Marr: = M  Handicap: =
+0 @N00214@ NOTE *************************
+1 CONT From JournalStar.com
+1 CONT Recalling impact of lives at year's end
+1 CONT Tuesday, Jan 01, 2008 - 12:24:13 am CST
+1 CONT
+1 CONT Harry A. Spencer, 103, earned wide respect for his firm and understated handling of the Charles Starkweather trial as a district judge. Spencer later spent 18 years on the Nebraska Supreme Court. Spencer refused to become part of lat
+2 CONC er Hollywood productions on the Starkweather case. ?To him, that was just his job,? said son Terry.
+1 CONT
+1 CONT *************************
+1 CONT From JournalStar.com
+1 CONT Kiwanis Club celebrates 50 years of flipping flapjacks
+1 CONT BY KENDRA WALTKE/Lincoln Journal Star
+1 CONT Sunday, Nov 04, 2007 - 12:15:02 am CDT
+1 CONT
+1 CONT Other members remember Kiwanians from the past, such as the late Nebraska Supreme Court Justice Harry Spencer, who worked at the feed for decades and collected tickets at the door even in his later years.
+1 CONT
+1 CONT *************************
+1 CONT From http://www.politicalgraveyard.com/
+1 CONT
+1 CONT Harry A. Spencer (b. 1903) ? of Lincoln, Lancaster County, Neb. Born in Bishops, Walton, England, September 16, 1903. Republican. Lawyer; delegate to Republican National Convention from Nebraska, 1936, 1940; vice-chair of Nebraska Re
+2 CONC publican Party, 1936-38; justice of Nebraska state supreme court. Methodist. Member, Order of the Coif; Freemasons; Order of the Eastern Star; Acacia; Elks; Lions; Odd Fellows. Still living as of 2002.
+1 CONT
+1 CONT *************************
+1 CONT From http://www.supremecourt.ne.gov/
+1 CONT
+1 CONT In Memoriam
+1 CONT Hon. Harry A Spencer, Retired Supreme Court and District Court Judge died at age 103. The Nebraska Supreme Court will hold a ceremonial memorial session in honor of former Judge Spencer on October 16 at 3:00 p.m. in the Supreme Court
+2 CONC  Courtroom at the Nebraska State Capitol in Lincoln.
+1 CONT
+1 CONT *************************
+1 CONT From The Nebraska Lawyer, October 2007
+1 CONT
+1 CONT HON. HARRY A. SPENCER, 103, Plattsmouth, formerly of Lincoln, died August 9, 2007. Born 9/16/03 in Bishops Waltham, England, to Richard and Mary (Richardson) Spencer. Retired Justice of the Nebraska Supreme Court. A true statesman, h
+2 CONC e served as County, District and State Supreme Court Judge. He developed and chaired a National Appellate Judges Education Program for the American Bar Association, which is now named in his honor. He lectured at the Nebraska Law 
+2 CONC School, where he graduated magna cum laude. He assumed leadership roles in many civic and fraternal organizations, including the Lincoln Council of Churches, the Boy Scouts, Kiwanis,YMCA, the Lincoln Traffic Commission, and the Ne
+2 CONC braska State Retirement Board. A Mason, he served as Lodge 227 Master, Grand Master of the Nebraska Grand Lodge, Potentate of Sesostris Shrine, Worthy Patron of Eastern Star, Scottish Rite 33rd Degree, York Rite KCCH, Jobs Daughte
+2 CONC rs Guardian and Demolay Dad. For over 60 years, he served on the Nebraska Masonic Home Board, many of those as president. A major addition to the home was completed under his leadership and was named the ?Spencer Wing? in his hono
+2 CONC r. He is survived by daughters, son-in-law, Pagean Carter, Lee Harlan, Marlene and Ken Mansfield; sons, daughters-in-law, Henry Jr. and Betty, Terry and Pat, Victor and Sandy; 13 grandchildren, 27 great-grandchildren; one great-gr
+2 CONC eat grandchild. Preceded in death by his beloved wife Leone, sons-in-law, Hugh Carter and Neal Harlan; great-grandson, Keenan Mansfield.
+1 CONT
+1 CONT *************************
+1 CONT NEGenWeb Project - Lancaster County
+1 CONT Who's Who in Nebraska, 1940
+1 CONT
+1 CONT SPENCER, HARRY A: Attorney; b Bishops, Walton, England Sept 16, 1903; s of Richard Spencer-Mary E Richardson; ed South Omaha HS 1924; U of N, BA 1929, LLB cum laude 1930; Square & Compass Club; Acacia; Order of Coif; m Leone M Eggenb
+2 CONC erg June 28, 1924 Sioux City Ia; s Harry A Jr, Terry L; d Pagean, Marlene D, Leone; 1930- prac law, Lincoln; gen counsel Neb Assn of Optometrists; Lincoln Barristers Club; Lincoln & Neb St Bar Assns; C of C; Amer Interprofessional
+2 CONC  Inst; pres University Place Businessmens Assn; YMCA, mbr membership com; Uni Club; Lions; AF&AM, past master; RAM; OES, past patron; assoc guardian Jobs Daughters, NE Lincoln Bethel; IOOF, noble grand; BPOE; First Meth Ch, stewar
+2 CONC d; Rep, 1934-38 chmn Lancaster Co Central Com, 1936-38 vice-chmn State Central Com; 1936 del to natl conv; Y R Club, 1936-37 Neb pres, 1938-40 natl VP; secy Neb delegation to Springfield Grass Roots Conf; dist pres Founders Day Co
+2 CONC m; off 857 Stuart Bldg; res 6934 Aylesworth, Lincoln.
+1 CONT
+1 CONT *************************
+1 CONT THE GRAND LODGE A:. F:. & A:. M:. OF NEBRASKA
+1 CONT http://www.minerland.net/grandlodge.htm
+1 CONT
+1 CONT This from Bruce Anderson on Sunday, August 12th, 2007
+1 CONT
+1 CONT Comapnions and Sir Knights, it again my  sad duty to inform you of the death of one of our Masonic Brothers. Harry A. Spencer 103, Plattsmouth, formerly of Lincoln, died Thursday (8/9/07). Born 9/16/03 in Bishops Waltham, England, to
+2 CONC  Richard and Mary (Richardson) Spencer. Retired Justice of the Nebraska Supreme Court. He assumed leadership roles in many fraternal organizations. His unwavering commitment to masonry since 1925 is evident, as he served as Lodge 
+2 CONC 227 Master, Grand Master of the Nebraska Grand Lodge, Potentate of Sesostris Shrine, Worthy Patron of Eastern Star, Scottish Rite 33rd Degree, KCCH. Past Grand High Priest in 1955 , Jobs Daughter Guardian and Demolay Dad. For over
+2 CONC  60 years, he served on the Nebraska Masonic Home Board, many of those as president.
+1 CONT
+1 CONT Funeral service will be 10 a.m. Wednesday (8/15/07), First United Methodist Church, 2723 N. 50th Street, Pastor Jamie Norwich McLennan officiating. Burial in Wyuka Cemetery. There will be luncheon held at the Scottish Rite Building, 
+2 CONC 332 Centennial Mall South following burial. Roper & Sons, 4300 "O" St. Memorials to the Nebraska Masonic Home, Alzheimers Wing, [address removed]; First United Methodist Church, 2723 N. 50th St., Lincoln, NE (04
+2 CONC ), or donor's choice. Condolences or personal reflections may be sent to the Masonic Home listed above.
+1 CONT
+1 CONT Bruce T. Anderson, PGHP
+1 CONT Grand Secretary/Recorder
+1 CONT Grand York Rite of Nebraska
+1 CONT
+1 CONT From Michelle Fulmer on Friday, August 10th, 2007
+1 CONT I am very sorry to report that Past Grand Master Judge Harry A. Spencer passed away on Thursday, August 9th at the Nebraska Masonic Home. As the longest standing Mason in the state, he was the Gold Jordan Medal holder for the Grand L
+2 CONC odge of Nebraska, and a beloved member of the Masonic family.
+1 CONT
+1 CONT Services for M.W. Spencer have been scheduled for Wednesday, August 15th at 10:00 am at the First United Methodist Church, 2723 N. 50th Street in Lincoln. A graveside Masonic service will be held at Wyuka cemetary, [address removed], fol
+2 CONC lowing the church service, and then a luncheon will be held at the Scottish Rite Building downtown at 332 Centennial Mall South.
+1 CONT
+1 CONT Visitation will be held Tuesday evening from 6-8 pm, with the family greeting guests, at Roper & Sons Mortuary, [address removed]
+1 CONT
+1 CONT Memorials can be made to The Nebraska Masonic Home Alzheimer's Wing, [address removed], or First United Methodist Church, 2723 N. 50th Street, Lincoln, [address removed].
+1 CONT
+1 CONT From Michelle Fulmer on Thursday, August 9th, 2007
+1 CONT Hello everyone,
+1 CONT
+1 CONT It is with a very heavy heart that I must let you know that Most Worshipful Judge Harry Spencer passed away about an hour ago at the Plattsmouth Home. Mary Stapp told me that he went very peacefully and dignified. Services are pendin
+2 CONC g, but will most likely be held in Lincoln. I will keep everyone posted as I hear more.
+1 CONT
+1 CONT Michelle
+0 @N00221@ NOTE -----Original Message-----
+1 CONT From:	K DORNEMAN [SMTP:[email removed]]
+1 CONT Sent:	Thursday, August 24, 2000 11:35 PM
+1 CONT To:	[email removed]; [email removed]
+1 CONT Subject:	Perry's of MT
+1 CONT
+1 CONT D.Brookshier and [submitter] Spencer,
+1 CONT
+1 CONT Perhaps you already are aware that Confederate Gulch, a Montana gold strike in 1860's, was discovered by some men from Lexington, LaFayette County, MO, including WASHINGTON PERRY.
+1 CONT
+1 CONT I don't know what happened to him.  There were some Ewing's in the same county (some ended up in MT same time) and one was name Washington Perry Ewing born long before this Washington Perry.  I suspect it was a family name and Rev. F
+2 CONC inis Ewing admired the man with it originally.
+1 CONT
+1 CONT Any clues to these Washington Perry's that you may have dug up would be appreciated.  Thanks.
+1 CONT
+1 CONT Katrina
+1 CONT -----Original Message-----
+1 CONT From:	K DORNEMAN [SMTP:[email removed]]
+1 CONT Sent:	Friday, August 25, 2000 1:18 AM
+1 CONT To:	[email removed]
+1 CONT Subject:	Re: Perry's of MT
+1 CONT
+1 CONT I found this information out in a WPA (Depression era government writers project) on Montana- travel and history, in a library. Check with the Historical library in Helena, MT.  it stood out in my mind, and had always bugged me, beca
+2 CONC use Washington Perry Ewing's brother, Robert C. Ewing, of Lexington, Lafayette County, Missouri,  had hs home burned in Civil War so ended up going up the river (Lexington is a 'port' on the Missouri River) and helped lay out the 
+2 CONC city of Helena.  I have never understood who this older Washington Perry was, and why the father, Rev. Finis Ewing, so admired him.  All  the other names can be accounted for as family names, but his.   Rev. Finis Ewing helped con
+2 CONC vert Rachel, Andrew Jackson, was a very good friend of Senator Benton, Fremont's
+1 CONT father-in-law,   etc... etc.   So with all these exciting famous friends, why-- Washington Perry???
+1 CONT
+1 CONT Well, when you learn more, let me know. i wish I had already learned this so I could help you.
+1 CONT
+1 CONT Lexington, MO was once the jumping off place for the Santa Fe trail and the end of the riverboats line until Westport- which grew to become Kansas City.  The Pony Express founders, Russell, Waddell and ?  had homes and their headquar
+2 CONC ters there. During the civil War, the Missouri State Guard fought the Union soldiers there and the town went back and forth under the two armies. For a brief time it was the Missouri State Guard's headquarters where the Governor a
+2 CONC nd General Price decided to stay.  The Missouri State Guard was not part of the Confederate Army since MO never got enough votes to join, but it was their version.  In Montana, where so many of the defeated MO boys ended up (conve
+2 CONC niently the gold strikes were just beginning to be discovered) they would joke that they were the far left wing of General Prices army... and that they never surrendered.  But because they were defeated, the next generation didn't
+2 CONC  usually talk too much about it, finding the etiquette of the West was best-- don't ask a man about his past.
+1 CONT
+1 CONT Because MO was indeed a split state, the civil war was with immediate neighbors and family and many did not return afterwards because of the strained relationships.  But Confederate Gulch is a ghost town, so what ever happened to Was
+2 CONC hington Perry is a BIG mystery for both of us.
+1 CONT
+1 CONT Katrina Dorneman
+1 CONT Laguna Niguel, CA
+1 CONT -----Original Message-----
+1 CONT From:	Deborah Brookshier [SMTP:[email removed]]
+1 CONT Sent:	Friday, August 25, 2000 9:27 AM
+1 CONT To:	[submitter]
+1 CONT Subject:	Re: RE: Perry's of MT
+1 CONT
+1 CONT Kent
+1 CONT i don't have much Ihis is for my son in law who didn't know that side of the family. He is James Patrick b 1972  ( Kirkland King County Washington )his father is James Richard b 1948 his father Richard Ray b 1923  his father Jess b 1
+2 CONC 896 all born in Choteau township Teton county Montana. Have been told this family came from New York orginally
+1 CONT
+1 CONT D Brookshier
+0 @N00375@ NOTE Frank and Alice were married for only a year.  When Alice died, Tim, while sitting at the table with Mary and Jim, commented, 'I guess I'd better call Frank.'  Mary asked who Frank was, and Tim said that Frank was Alice's hu
+1 CONC sband.  Mary response was, 'You're not my father?'  Tim assured Mary that he was her father, and Mary learned for the first time that Tim was Alice's second husband.  Frank had not re-married following the divorce from Alice, in d
+1 CONC eference to the Catholic Church.
+0 @N00531@ NOTE Census: April 03, 1881, Sandy Lane, Droxford, HAM, ENG
+1 CONT Rel: = Wife  Marr: = M  Handicap: =
+0 @N00532@ NOTE Census: April 03, 1881, Sandy Lane, Droxford, HAM, ENG
+1 CONT Dairyman (Ag)
+1 CONT Rel: = Son  Marr: =   Handicap: =
+0 @N00533@ NOTE Census: April 03, 1881, Sandy Lane, Droxford, HAM, ENG
+1 CONT Scholar
+1 CONT Rel: = Daut  Marr: =   Handicap: =
+0 @N00534@ NOTE Not found on 1881 Census. Born after 3 April 1881?
+0 @N00535@ NOTE --------------------------------------------------------------------------------
+1 CONT From: RICHARD SPENCER [mailto:[email removed]]
+1 CONT Sent: Wednesday, April 06, 2005 6:03 PM
+1 CONT To: [submitter] Spencer
+1 CONT Subject: Index
+1 CONT
+1 CONT Ellen Gamlin Spencer - o.k. forget the Silvertown Explosion.   Having told my father that I had a copy of the book and could not find her husband in the list of the dead. "I never said that he was killed, they were living in that are
+2 CONC a at the time he later ran off an left her and died years later."  This does not surprise me and is probably not ture either. Several things that were told as gospel-truth recently have proved to be wild-goose chases, I think it a
+2 CONC muses him.
+1 CONT --------------------------------------------------------------------------------
+1 CONT From: John Pearman
+1 CONT Sent: 25/06/2008 16:00:43
+1 CONT Subject:	Re: Re: Re: Re: Ellen ellen 1884)
+1 CONT
+1 CONT [submitter], Ellen Gamblen Spencer my grandmother born 1884 her mother dying in childbirth.She was adopted by the Gamlens almost immediately as her baptism certificate gives her name as Ellen Gamlen Spencer dated 27 April 1884. I should be 
+2 CONC able to find her on the 1891 and the 1901 census but I can't. She married Albert Edward Hewitt where and when I don't know. my mother was born on July 2 1906 in Eastry in the county of Kent her sister my aunt also in Eastry 2 year
+2 CONC s later I have a photo of them taken at deal in Kent in 1911. My grandfather was in the army and it was about this time he deserted the army and his family he is supposed to have re-enlisted in about 1915 under the name of Bean he
+2 CONC nce the Hewitt-Bean on my mothers birth certificate he is just Hewitt however on my mothers marriage certificate he is listed as Albert Edward George Hewitt-Bean whilst my grandmother signed as a witness Ellen Gamlen Bean he howev
+2 CONC er had long since left my gran. My grandmother lived with us for a while after being bombed out during a daylight raid on the super marine aircraft factory where the spitfire was designed and built. She also stayed with my mother'
+2 CONC s uncle Jess Jasper. To find out more I am going to try the county records in Winchester which is about 12 miles north of where I live.
+1 CONT kind regards john
+0 @N00536@ NOTE Not in 1881 Census so probably born after 3 April 1881
+0 @N00537@ NOTE Census: April 03, 1881, Leigham Court Rd (Tower House Stables), Streatham, SRY, ENG
+1 CONT Coachman (Dom)
+1 CONT Rel: = Head  Marr: = M  Handicap: =
+0 @N00538@ NOTE Census: April 03, 1881, Forest Road, Bishops Waltham, HAM, ENG
+1 CONT Labourer
+1 CONT Rel: = Head  Marr: = M  Handicap: =
+0 @N00539@ NOTE Census: April 03, 1881, Forest Road, Bishops Waltham, HAM, ENG4
+1 CONT Rel: = Wife  Marr: = M  Handicap: =
+0 @N00540@ NOTE Census: April 03, 1881, Forest Road, Bishops Waltham, HAM, ENG
+1 CONT Rel: = Son  Marr: = U  Handicap: =
+0 @N00541@ NOTE Census: April 03, 1881, Forest Road, Bishops Waltham, HAM, ENG
+1 CONT Rel: = Daur  Marr: = U  Handicap: =
+0 @N00542@ NOTE Census: April 03, 1881, High Street, Bishops Waltham, HAM, ENG
+1 CONT Rel: = Serv  Marr: = U  Handicap: =
+1 CONT At time of 1881 Census was working as a Domestic Servant for Edmund Nutt at High Street, Bishops Waltham, HAM, ENG
+0 @N00543@ NOTE Did not appear on 1881 Census. Did she die young?
+0 @N00545@ NOTE -----Original Message-----
+1 CONT From:	Bernard Gately [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, June 13, 2000 8:28 PM
+1 CONT To:	[submitter]
+1 CONT Subject:	Re: Robert Spencer, b. 1730's?, England
+1 CONT
+1 CONT Hi [submitter],
+1 CONT I saw your message to the Spencer List and for the first time since I've been following this stuff on line, I see a glimmer of hope.
+1 CONT Your third generation of Spencers could possibly be a link to my Spencer line.
+1 CONT
+1 CONT >I am looking for more information on the below Robert Spencer line.
+1 CONT >
+1 CONT >Children of ROBERT SPENCER and ANN SINGLETON are:
+1 CONT >3.      i.      RICHARD3 SPENCER, b. 1796; d. 1880.
+1 CONT >        ii.     ROBERT SPENCER, b. 1791.
+1 CONT >        iii.    JOHN SPENCER, b. 1793.
+1 CONT
+1 CONT My story:
+1 CONT
+1 CONT My 89 year old mother, Katherine Spencer, is from Castletownbere, Co Cork, Ireland. I have traced that Spencer line back to the early 1800s when my gggrandfather, Robert Spencer, and a brother Thomas, show up as landowners of small f
+2 CONC arms about the time the large estates were being broken up after the repeal of the Penal laws. Family lore has it that the brothers were English mariners who sailed into Castletownbere harbor, liked what they saw there, and decide
+2 CONC d to settle there.  But there are no Irish records surviving to verify this tale. But somehow they managed to acquire their own farms.
+1 CONT
+1 CONT They may have come from elsewhere in Ireland since there were Spencers already established in other parts of the country well before the 1800s. They may have jumped ship in the harbor, they may have been British Naval officers or eve
+2 CONC n merchant marine.  I really don't know at this point, but the one sure thing is they, or their forebears, must have come from
+1 CONT England at some point in time.
+1 CONT
+1 CONT To this day, all the Spencers in SW Cork, on the Beara Peninsula, descend from these two brothers.  And virtually all the Spencer children produced there for two centuries have been named Robert, John, Richard, Thomas, Elizabeth, Wil
+2 CONC liam, James , etc. - hardly native Irish names, and the same patterns found in your Spencer line. So when I saw your Robert Spencer, b. 1791, I thought there might be a connection. Do you have any more details on this Robert? Were
+2 CONC  the three, Richard, Robert, and John, the only siblings?
+1 CONT
+1 CONT Any thoughts? Is this worth pursuing?
+1 CONT Thanks in advance,
+1 CONT
+1 CONT Bernie Gately in Virginia
+1 CONT [email removed]
+1 CONT Researching BEIRNE, COYLE, GATELY, KELLY, TORPEY, BRENNAN from Roscommon;
+1 CONT O'SULLIVAN, SPENCER from Cork;
+1 CONT SMULLEN - from Dublin and Liverpool; and
+1 CONT WALE from Belfast and Liverpool.
+0 @N00546@ NOTE from [email removed]
+1 CONT date Fri, Aug 28, 2009 at 4:59 AM
+1 CONT subject RE: the spencer family
+1 CONT
+1 CONT Back to the Family....The Spencer name as you said appeared around 1760 when on May 5th Robert married Ann Westcombe, her family had a farm in Sedfield Waltham Chase, in Sandy Lane. then it was a farmhouse and a cottage and the title
+2 CONC  to the property was taken over by the Spencers in 1780, this was rebuilt  between 1890 and 1905 by the Phillmore family who had taken over the Spencer land and the market garden business, why we dont know. The refurbished build
+2 CONC ing still stands today in Sandy Lane now called Spencer Place. Its also an historical building and listed. Most of this I gained from a short visit in 1993. Among the information copied from the owner, was the record of Harry A S
+2 CONC pencers visit in 1971, I managed to contact him in 1994 when he wrote me a letter explaining his visit and telling me he was in bad health, he was born on the 16th September 1903, and was a judge at the supreme court of Nebraska,
+2 CONC  he lived at [address removed] Lincoln Nebraska 68506.
+1 CONT
+1 CONT During this period I encountered Grace Emery who was the historian for Shedfield Parish Southampton, she then introduced me to Patricia Ann Gibbon, who is related to Lucy Spencer who became Codd, this is where the Spencer name in Wal
+2 CONC tham Chase Ended as far as we know, an address I have for her is Clayton. Chase Grove, Waltham Chase, Southampton Hants SO32 2LF. I have not been in contact with her since 1996. Pat had also researched the family and passed on mos
+2 CONC t of her findings to me. With my wife passing away last year, and the fact Ive taken early retirement I intend to revisit the area for a longer time, to have another look around.
+1 CONT
+1 CONT ***********************************
+1 CONT
+1 CONT Date: Wed, 29 Sep 1999 00:14:28 -0500
+1 CONT From: "Linda Cowan Baker" [email removed]
+1 CONT To: [email removed]
+1 CONT Subject: Meaning of the name Spencer
+1 CONT
+1 CONT I found this and thought it was interesting. The meaning of the name Spence/Spencer:
+1 CONT
+1 CONT Spence/Spencer : English Occupational name for the person at the manor who dispensed the lord's provisions to those who lived on his land and worked at his estate.
+0 @N00547@ NOTE Census: April 03, 1881, Sandy Lane, Droxford, HAM, ENG26
+1 CONT Rel: = Son  Marr: =   Handicap: =
+0 @N00558@ NOTE Census: April 03, 1881, 7 Newland St, Wycombe, BKM, ENG
+1 CONT Scholar
+1 CONT Rel: = Son  Marr: =   Handicap: =
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Nikola Clark [SMTP:[email removed]]
+1 CONT Sent:	Friday, November 09, 2001 7:35 PM
+1 CONT Subject:	david doel
+1 CONT
+1 CONT I am intersted in information about david doel. my great granddads name was david doel / lived in england. unfortunatly that is the only information that I have. was your david doel born in  England? did he have any children? If you 
+2 CONC could please send me information on him! Thank You
+0 @N00559@ NOTE Not found on 1881 Census. Born after 3 April 1881?
+0 @N00560@ NOTE Census: April 03, 1881, Mill Lane, Wickham, HAM, ENG
+1 CONT Rel: = Son  Marr: =   Handicap: =
+0 @N00561@ NOTE Census: April 03, 1881, Leigham Court Rd (Tower House Stables), Streatham, SRY, ENG
+1 CONT Rel: = Wife  Marr: = M  Handicap: =
+0 @N00641@ NOTE Census: April 03, 1881, Leigham Court Rd (Tower House Stables), Streatham, SRY, ENG
+1 CONT Rel: = Son  Marr: =   Handicap: =
+0 @N00742@ NOTE ---------- Forwarded message ----------
+1 CONT From: "[email removed]" [email removed]
+1 CONT Sent: Sunday, May 18, 2008 12:38:53 PM
+1 CONT Subject: Pittsburgh Plate Glass Co.
+1 CONT
+1 CONT Hello [submitter]
+1 CONT
+1 CONT Ethel May and Alexander must have had a connection with this company since they seem to both have made wills dated 19.12.1925 leaving shares in this company to five of their siblings.  Both documents are the same leaving the shares t
+2 CONC o Matilda Loveland (England), Mary Ellen Spencer (Omaha, Nebraska), Margaret Cox (South Wales), Thomas W Richardson (England), and Arthur Richardson (Milwaukee).  The documents were witnessed and they were registered in the County
+2 CONC  of Milwaukee in the State of Wisconsin.  It is almost certain that these documents were not valid at the time of either of their deaths.  I am certain of that for sure.
+1 CONT
+1 CONT I had no knoweledge of these untill in 2005 whilst on a visit to Cirencester I was shown them.  When my grandfather remarried he must have taken them with him and now the family of his 2nd wife have them.  I have asked for copies of 
+2 CONC them, as they are worthless, but would like to put them in the file of the Richardsons.
+1 CONT
+1 CONT I was wondering of you knew what conection they would have had with that company to be in a position to have shares in those days.
+1 CONT
+1 CONT Mona
+0 @N00743@ NOTE ---------- Forwarded message ----------
+1 CONT From: [email removed]
+1 CONT Date: Sun, May 18, 2008 at 8:08 AM
+1 CONT Subject: Photo
+1 CONT
+1 CONT The Richardson family before going to America.  Arthur and Ellen with left to right. Back row. Mary Ellen, Mathilda and Margaret.  Below them is Arthur and Tom.  Below Tom is either Albert or Patrick.  The baby is Ethel.  Alexander w
+2 CONC as not born at this time.  We know the date of the photograph since Ethel was born 25.06.1899.
+1 CONT
+1 CONT I will speak to your later as I'm off to my Chapel now.
+1 CONT
+1 CONT Mona
+0 @N00744@ NOTE Parish Registers & Other Records
+1 CONT Copyright © 2006 Linda & Tony Knight
+1 CONT All Rights Reserved
+1 CONT MARRIAGES
+1 CONT MARRIAGES  DROXFORD 66M67   1813-1837
+1 CONT page 33 no 99 Richard SPENCER of this Parish bachelor & Mary EMMETT of this Parish spinster were married in this church by banns 25 May 1826 X made their mark in the presence of James WESTBROOK X the mark of James FLAKE
+0 @N00745@ NOTE Mildred H. Spencer Bell, 94, of Fremont died Monday, Nov. 3, 2008, at her home at Shalimar Gardens in Fremont. She was born July 2, 1914, in Saunders County to Frank and Frances (Stejskal) Hoffman. She grew up near Linwood a
+1 CONC nd attended rural District 80 School in Saunders County. She graduated from Linwood High School in 1930. She previously lived in Omaha, California and Phoenix. She moved to Fremont in 2003. While living in Omaha, she worked as a b
+1 CONC eautician for several years and then was employed as a secretary for John Deere at Omaha for a few years. She attended California School of Beauty Culture in Omaha. She was a former member of the Fountain of Life Lutheran Church i
+1 CONC n Tucson, Ariz. Survivors include: a stepson, James (and wife, Joyce) Spencer of Shawnee, Okla.; a stepdaughter, Mary (and husband, Robert) Schriefer of North Platte; a sister-in-law, Lee Hoffman of Lincoln; five stepgrandchildren
+1 CONC , six stepgreat-grandchildren and two stepgreat-great-grandchildren. She was preceded in death by three husbands, C. William Hiner, Timothy J.  Spencer and Robert Bell; two sisters, Clara Janovec and Blanche Zeller; and two brothe
+1 CONC rs, Albin A.J. and Robert F. Hoffman. The funeral will be 10:30 a.m. Saturday at Moser Memorial Chapel in Fremont with the Rev. Timothy P. Anderson of Good Shepherd Lutheran Church in Fremont officiating. Visitation will be from
+1 CONC  9-10:30 a.m. Saturday at Moser Memorial Chapel in Fremont. Burial will be in Calvary Cemetery in Omaha. Memorials have been established to the American Cancer Society and Shalimar Gardens.
+0 @N28426@ NOTE 1910 United States Federal Census about Albert Ayer		
+1 CONT Name:	Albert Ayer	
+1 CONT Age in 1910:	35	
+1 CONT Birth Year:	abt 1875	
+1 CONT Birthplace:	Nebraska	
+1 CONT Home in 1910:	Omaha Ward 1, Douglas, Nebraska	
+1 CONT Race:	White	
+1 CONT Gender:	Male	
+1 CONT Relation to Head of House:	Head	
+1 CONT Marital Status:	Married	
+1 CONT Spouse's Name:	Bessie Ayer	
+1 CONT Father's Name:	Jared B Ayer	
+1 CONT Father's Birthplace:	New York	
+1 CONT Mother's Birthplace:	Ohio	
+1 CONT Neighbors:	View others on page	
+1 CONT Household Members:	Name	Age
+1 CONT 	Albert Ayer	35
+1 CONT 	Bessie Ayer	18
+1 CONT 	Jared B Ayer	80
+1 CONT
+0 @N28427@ NOTE 1910 United States Federal Census about Albert Ayer		
+1 CONT Name:	Albert Ayer	
+1 CONT Age in 1910:	35	
+1 CONT Birth Year:	abt 1875	
+1 CONT Birthplace:	Nebraska	
+1 CONT Home in 1910:	Omaha Ward 1, Douglas, Nebraska	
+1 CONT Race:	White	
+1 CONT Gender:	Male	
+1 CONT Relation to Head of House:	Head	
+1 CONT Marital Status:	Married	
+1 CONT Spouse's Name:	Bessie Ayer	
+1 CONT Father's Name:	Jared B Ayer	
+1 CONT Father's Birthplace:	New York	
+1 CONT Mother's Birthplace:	Ohio	
+1 CONT Neighbors:	View others on page	
+1 CONT Household Members:	Name	Age
+1 CONT 	Albert Ayer	35
+1 CONT 	Bessie Ayer	18
+1 CONT 	Jared B Ayer	80
+1 CONT
+0 @N28428@ NOTE 1920 United States Federal Census about Albert Ayers		
+1 CONT Name:	Albert Ayers	
+1 CONT 	[Albert Ayer] 	
+1 CONT Age:	44	
+1 CONT Birth Year:	abt 1876	
+1 CONT Birthplace:	Nova Scotia	
+1 CONT 	[United States of America] 	
+1 CONT Home in 1920:	Omaha Ward 3, Douglas, Nebraska	
+1 CONT Race:	White	
+1 CONT Gender:	Male	
+1 CONT Relation to Head of House:	Lodger	
+1 CONT Marital Status:	Divorced	
+1 CONT Father's Birthplace:	United States of America	
+1 CONT Mother's Birthplace:	United States of America	
+1 CONT Able to Read:	Yes	
+1 CONT Able to Write:	Yes	
+1 CONT Neighbors:	View others on page	
+1 CONT Household Members:	Name	Age
+1 CONT 	Johannah Boyle	70
+1 CONT 	Albert Ayers	44
+1 CONT 	Alice Ayers	7
+1 CONT
+0 @S09028@ SOUR
+1 TITL 1881 England, Wales & Scotland Census transcription, household of William Spencer, Droxford, Hampshire (Findmypast; original: The National Archives RG11)
+1 PUBL Online: https://findmypast.ie/1881-census/william-spencer-0005941779
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 @S09029@ SOUR
+1 TITL 1911 England & Wales Census transcription, household of William Spencer, Droxford, Hampshire (Findmypast; original: The National Archives RG14)
+1 PUBL Online: https://findmypast.co.uk/1911-census/william-spencer-rg14/06161/0217/1-834b9d94-8a01-40f6-a807-d94da07f9695
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 @S09030@ SOUR
+1 TITL Spencer family Legacy report (descendants of Unknown Spencer), compiled by [submitter], 29 Mar 2005, citing FamilySearch IGI Hampshire parish records, GRO index and 1851 census
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 @I12916@ INDI
+1 NAME James /Knight/
+2 GIVN James
+2 SURN Knight
+1 SEX M
+1 OCCU Labourer
+2 SOUR @S09035@
+1 NOTE [Claude AI research 15 Nov 2026] Named as father of Ann Knight on her 3 Oct 1863 marriage certificate (St Peter's Church, Curdridge). No other details known; not yet identified in other records.
+1 FAMS @F04882@
+0 @F04882@ FAM
+1 HUSB @I12916@
+1 CHIL @I11222@
+0 @S09034@ SOUR
+1 TITL Certified copy of an entry of birth, William Spencer, Droxford, 19 Apr 1839 (GRO, issued Nov 1986)
+1 NOTE Scanned copy in Kent Spencer Google Drive: William_Spencer_English_Birth_Record_19Apr1839.pdf
+0 @S09035@ SOUR
+1 TITL Certified copy of an entry of marriage, William Spencer and Ann Knight, St Peter's Church, Curdridge, 3 Oct 1863 (GRO application Y107069, issued 11 Mar 1987)
+1 NOTE Scanned copy in Kent Spencer Google Drive: William_Spencer_Ann_Knight_English_Marriage_Record_03Oct1863.pdf
+0 @S09036@ SOUR
+1 TITL State of Nebraska birth record, Timothy Spencer, born 15 Nov 1908, Omaha, Douglas Co.
+1 NOTE Scanned copy in Kent Spencer Google Drive: Tim_Spencer_Birth_Certificate_15Nov1908.pdf
+0 @S09037@ SOUR
+1 TITL Certificate of Marriage, Tim J. Spencer and Alice A. Ayer, Papillion, Sarpy Co., Nebraska, 14 Oct 1933
+1 NOTE Scanned copy in Kent Spencer Google Drive: Tim_Spencer_Alice_Ayers_Marriage_Certificate_14Oct1933.pdf
+0 @S09049@ SOUR
+1 TITL Spencer Family Legacy Report, 29 Mar 2005 (owner's research, citing Parish Registers of Bishops Waltham, Droxford and Shedfield via FamilySearch IGI)
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 @S09050@ SOUR
+1 TITL Spencer Family Legacy Report, 29 Mar 2005 (owner's research from Hampshire parish registers and GRO indexes)
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 @S09051@ SOUR
+1 TITL Omaha newspaper obituary and death notice, Tim J. Spencer (Drive scan)
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 TRLR

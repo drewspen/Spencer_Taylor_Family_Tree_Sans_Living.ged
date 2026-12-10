@@ -1,0 +1,7131 @@
+﻿0 HEAD
+1 SOUR CLAUDE-GEDCOM-CLEANUP
+2 NAME Claude AI genealogy clean-up
+2 VERS 1.0
+1 DEST ANY
+1 DATE 10 DEC 2026
+2 TIME 13:30:00
+1 SUBM @SUBM@
+1 FILE Sans_Living_Fullilove_Hazel_Frances.ged
+1 NOTE Privacy version: individuals in the generation of the tree's two root individuals' parents and all younger generations (plus anyone born 1935 or later) have been removed.
+1 NOTE Excerpt of the privacy version of the Spencer-Taylor family tree: Hazel Frances Fullilove Wall, their ancestors, the siblings of those ancestors, and the spouses and children of those siblings.
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG English
+1 NOTE Consolidated from Spencer_Taylor_Family.GED (FTW export, 11 Nov 2007) and Spencer_Taylor_Family_24Nov2014.ged (Gramps export). Base = 2014 file. Corrections and additions made 14 Nov 2026 carry a source citation and a note beginning 
+2 CONC "[Claude AI research 14 Nov 2026]".
+0 @SUBM@ SUBM
+1 NAME Withheld
+0 @I00003@ INDI
+1 NAME Margaret A. //
+2 GIVN Margaret A.
+1 SEX F
+1 BIRT
+2 DATE 25 DEC 1834
+1 DEAT
+2 DATE 13 JUN 1895
+1 FAMS @F00003@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:20:21
+0 @I00014@ INDI
+1 NAME Nancy /Arendell/
+2 GIVN Nancy
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE 15 APR 1832
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 24 FEB 1909
+2 PLAC Muhlenberg, Kentucky, USA
+1 BURI
+2 PLAC Oak Grove Cemetery, Butler, Kentucky, USA
+1 FAMC @F02536@
+1 FAMS @F00010@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @I00025@ INDI
+1 NAME Jacob /Abbott/
+2 GIVN Jacob
+2 SURN Abbott
+1 SEX M
+1 BIRT
+2 DATE 10 JUN 1826
+1 DEAT
+2 DATE 24 MAR 1890
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Oak Grove Cemetery, Butler, Kentucky, USA
+1 FAMC @F02538@
+1 FAMS @F00010@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:13
+0 @I00036@ INDI
+1 NAME Johnathan Lee /Fullilove/
+2 GIVN Johnathan Lee
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 7 AUG 1854
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE 2 FEB 1884
+2 PLAC Grayson County, Texas, USA
+1 BURI
+2 PLAC Sherman, Grayson, Texas, USA
+1 FAMC @F00044@
+1 FAMS @F00022@
+1 NOTE @N00003@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: 1999 Woods/Fullilove descendant report (informants Hazel Wall, Nancy Trotter) agrees with these dates and with the 25 Dec 1871 marriage to Mary Ellen Hunt (note: that report places the 
+2 CONC marriage in "Grayson Co., Kentucky"). Sources: Woods/Fullilove Family Tree Genealogy Notes, compiled descendant report, 1 Nov 1999 (in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:15
+0 @I00047@ INDI
+1 NAME Mary Ellen /Hunt/
+2 GIVN Mary Ellen
+2 SURN Hunt
+1 SEX F
+1 BIRT
+2 DATE 15 AUG 1854
+2 PLAC Grayson, Kentucky, USA
+1 DEAT
+2 DATE 25 MAY 1944
+2 PLAC Wichita Falls, Wichita, Texas, USA
+1 BURI
+2 PLAC Sherman, Grayson, Texas, USA
+1 FAMC @F00034@
+1 FAMS @F00022@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: 1999 Woods/Fullilove report: b. 15 Aug 1854 Grayson Co., KY; d. 25 May 1944 Wichita Falls, Wichita Co., TX; daughter of Shevences (?) Hunt and Sophire Shirley. Agrees with file. Sources
+2 CONC : Woods/Fullilove Family Tree Genealogy Notes, compiled descendant report, 1 Nov 1999 (in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:41
+0 @I00058@ INDI
+1 NAME Shevences William /Hunt/
+2 GIVN Shevences William
+2 SURN Hunt
+1 NAME Sylvanus William Hunt //
+2 GIVN Sylvanus William Hunt
+1 SEX M
+1 BIRT
+2 DATE 3 NOV 1832
+1 FAMS @F00034@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:41
+0 @I00069@ INDI
+1 NAME Sofhire Ann /Shirley/
+2 GIVN Sofhire Ann
+2 SURN Shirley
+1 NAME Sophie Shively //
+2 GIVN Sophie Shively
+1 SEX F
+1 BIRT
+2 DATE 19 MAR 1834
+1 DEAT
+2 DATE 6 AUG 1904
+2 PLAC Duncan, Oklahoma, USA
+1 FAMS @F00034@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:06
+0 @I00080@ INDI
+1 NAME James Lawrence /Fullilove/
+2 GIVN James Lawrence
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 5 JUN 1799
+2 PLAC Lunenburg County, Virginia, USA
+1 DEAT
+2 DATE 27 DEC 1882
+2 PLAC Hardin County, Kentucky, USA
+1 BURI
+2 PLAC Duncan Family Cemetery, Stephenburg KY
+1 OCCU Baptist Minister
+1 FAMC @F00545@
+1 FAMS @F00044@
+1 NOTE @N00004@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Marriage-date conflict: Fullilove Family Papers (1988) lists the marriage of James L. Fullilove and Mary C. Montgomery as 5 Jan 1830, Washington Co., Kentucky; the family record here ha
+2 CONC s 30 JUN 1830. Verify against the Washington Co. marriage bond/register. Sources: R. W. Fullilove, Fullilove Family Papers (1988), Kentucky marriage index extracts
+1 NOTE [Claude AI research 15 Nov 2026] Research note: 1999 Woods/Fullilove report agrees with the file: b. 5 Jun 1799 Lunenburg Co., VA; d. 27 Dec 1882 Hardin Co., KY; m. (1) Mary C. Montgomery 30 Jun 1830 Washington Co., KY; m. (2) Margar
+2 CONC et Elisa Gore 3 Nov 1834 Nelson Co., KY. The 5 Jan 1830 date from the 1988 Fullilove papers marriage index remains an unresolved conflict. Sources: Woods/Fullilove Family Tree Genealogy Notes, compiled descendant report, 1 Nov 199
+2 CONC 9 (in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:12
+0 @I00091@ INDI
+1 NAME Margaret Elisa /Gore/
+2 GIVN Margaret Elisa
+2 SURN Gore
+1 SEX F
+1 BIRT
+2 DATE 12 JUN 1816
+2 PLAC Nelson County, Kentucky, USA
+1 DEAT
+2 DATE 17 APR 1878
+2 PLAC Hardin County, Kentucky, USA
+1 BURI
+2 PLAC Stephenburg Co., Duncan Family Cemetery, on Hwy 62
+1 BURI
+2 PLAC Duncan Family Cemetery, Stephenburg KY
+1 FAMC @F03611@
+1 FAMS @F00044@
+1 NOTE @N00005@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: 1999 Woods/Fullilove report: b. 12 Jun 1816 Nelson Co., KY; d. 17 Apr 1878 Hardin Co., KY; daughter of Henry Gore and Ann Glasscock (one researcher gives the mother as Glasscock, anothe
+2 CONC r as Trotter-reported Gore). Agrees with file. Sources: Woods/Fullilove Family Tree Genealogy Notes, compiled descendant report, 1 Nov 1999 (in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:57
+0 @I01132@ INDI
+1 NAME Robert Lee /Fullilove/
+2 GIVN Robert Lee
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1 SEP 1884
+2 PLAC Sherman, Grayson, Texas, USA
+1 DEAT
+2 DATE 7 OCT 1959
+2 PLAC Turlock, Stanislaus, California, USA
+1 BURI
+2 PLAC Turlock Cemetery, Turlock, Stanislaus, California, USA
+1 OCCU Farmer
+1 FAMC @F00022@
+1 FAMS @F00483@
+1 NOTE @N00094@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:20
+0 @I01138@ INDI
+1 NAME Minnie Ann /Fullilove/
+2 GIVN Minnie Ann
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 10 FEB 1873
+2 PLAC Big Chiefly, Grayson Co. Kentucky
+1 DEAT
+2 DATE 16 APR 1959
+2 PLAC Jacksonville, Jack, Texas, USA
+1 BURI
+2 PLAC Myrtile Cemetery, Ennis, Texas, USA
+1 RELI
+2 PLAC Catholic
+1 FAMC @F00022@
+1 FAMS @F00485@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:18
+0 @I01139@ INDI
+1 NAME Mary Addie /Fullilove/
+2 GIVN Mary Addie
+2 SURN Fullilove
+1 NAME Mary //
+2 GIVN Mary
+1 SEX F
+1 BIRT
+2 DATE 20 AUG 1877
+2 PLAC Nolynn, Grayson Co. Kentucky
+1 DEAT
+2 DATE 22 JUN 1971
+2 PLAC Lubbock, Lubbock, Texas, USA
+1 BURI
+2 PLAC Resthaven Cemetery, Lubbock, Texas, USA
+1 FAMC @F00022@
+1 FAMS @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:17
+0 @I01140@ INDI
+1 NAME Vernie Lorence /Fullilove/
+2 GIVN Vernie Lorence
+2 SURN Fullilove
+1 NAME Veanie Laurence Fullilove //
+2 GIVN Veanie Laurence Fullilove
+1 SEX M
+1 BIRT
+2 DATE 4 APR 1875
+2 PLAC Grayson County, Kentucky, USA
+1 DEAT
+2 DATE 16 NOV 1878
+2 PLAC Grayson, Kentucky, USA
+1 BURI
+2 PLAC St. Benedict Catholic Cemetery, Grayson, Kentucky, USA
+1 FAMC @F00022@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:23
+0 @I01142@ INDI
+1 NAME Eugene Emery /Fullilove/
+2 GIVN Eugene Emery
+2 SURN Fullilove
+1 NAME Engime Emry Fullilove //
+2 GIVN Engime Emry Fullilove
+1 SEX M
+1 BIRT
+2 DATE 7 FEB 1882
+2 PLAC Grayson County, Texas, USA
+1 DEAT
+2 DATE 14 NOV 1883
+2 PLAC Grayson County, Texas, USA
+1 FAMC @F00022@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:09
+0 @I01143@ INDI
+1 NAME Clara /Abbott/
+2 GIVN Clara
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 26 NOV 1888
+1 DEAT
+2 DATE 21 MAY 1972
+2 PLAC Ada, Oklahoma, USA
+1 FAMC @F00527@
+1 FAMS @F00488@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:12
+0 @I01144@ INDI
+1 NAME U. C. /Dixon/
+2 GIVN U. C.
+2 SURN Dixon
+1 SEX M
+1 FAMS @F00488@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:13
+0 @I01145@ INDI
+1 NAME Nellie /Abbott/
+2 GIVN Nellie
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 11 FEB 1890
+1 DEAT
+2 DATE 8 MAR 1922
+1 BURI
+2 PLAC West Hill Cemetery, Sherman, Texas, USA
+1 FAMC @F00527@
+1 FAMS @F00489@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:14
+0 @I01146@ INDI
+1 NAME Mark /Barlow/
+2 GIVN Mark
+2 SURN Barlow
+1 SEX M
+1 FAMS @F00489@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:28
+0 @I01147@ INDI
+1 NAME Fred E. /Abbott/
+2 GIVN Fred E.
+2 SURN Abbott
+1 SEX M
+1 BIRT
+2 DATE 25 DEC 1893
+1 FAMC @F00527@
+1 FAMS @F00490@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:13
+0 @I01148@ INDI
+1 NAME Iva Dimple /Abbott/
+2 GIVN Iva Dimple
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 21 JUL 1895
+2 PLAC Butler County, Kentucky, USA
+1 DEAT
+2 DATE 2 FEB 1950
+2 PLAC Wichita County, Texas, USA
+1 FAMC @F00527@
+1 FAMS @F00491@
+1 NOTE @N00096@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:13
+0 @I01149@ INDI
+1 NAME Edward Buchanan /Glasgow/
+2 GIVN Edward Buchanan
+2 SURN Glasgow
+1 SEX M
+1 BIRT
+2 DATE 22 AUG 1883
+2 PLAC Giles County, Tennessee, USA
+1 DEAT
+2 DATE 15 AUG 1968
+2 PLAC Wichita County, Texas, USA
+1 FAMS @F00491@
+1 NOTE @N00097@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I01150@ INDI
+1 NAME Willie /Abbott/
+2 GIVN Willie
+2 SURN Abbott
+1 SEX M
+1 BIRT
+2 DATE 14 MAR 1900
+1 DEAT
+2 DATE 1993
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00527@
+1 NOTE @N00098@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:15
+0 @I01151@ INDI
+1 NAME Margaret Ann /Abbott/
+2 GIVN Margaret Ann
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 24 DEC 1849
+2 PLAC Butler, Kentucky, USA
+1 DEAT
+2 DATE 27 NOV 1945
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Gardner Cemetery, Butler, Kentucky, USA
+1 FAMC @F00010@
+1 FAMS @F00493@
+1 FAMS @F00492@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:14
+0 @I01154@ INDI
+1 NAME Betty Jane /Abbott/
+2 GIVN Betty Jane
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 30 AUG 1850
+2 PLAC Kentucky, USA
+1 FAMC @F00010@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:12
+0 @I01155@ INDI
+1 NAME Elisha Bennett /Abbott/
+2 GIVN Elisha Bennett
+2 SURN Abbott
+1 SEX M
+1 BIRT
+2 DATE 8 JUL 1853
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 9 OCT 1933
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Oak Grove Cemetery, Butler, Kentucky, USA
+1 FAMC @F00010@
+1 FAMS @F00495@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:12
+0 @I01156@ INDI
+1 NAME Mary Jane /Abbott/
+2 GIVN Mary Jane
+2 SURN Abbott
+1 NAME Mary Ellen Abbott //
+2 GIVN Mary Ellen Abbott
+1 SEX F
+1 BIRT
+2 DATE 15 APR 1855
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 19 APR 1927
+2 PLAC Jansonville, Indiana, USA
+1 BURI
+2 PLAC Peave Cemetery near Jansonville, Indiana, USA
+1 FAMC @F00010@
+1 FAMS @F00496@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:14
+0 @I01157@ INDI
+1 NAME Louisa /Abbott/
+2 GIVN Louisa
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 13 JUL 1857
+2 PLAC Kentucky, USA
+1 FAMC @F00010@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:13
+0 @I01158@ INDI
+1 NAME Rebecca /Jones/
+2 GIVN Rebecca
+2 SURN Jones
+1 SEX F
+1 FAMS @F00497@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:31:04
+0 @I01159@ INDI
+1 NAME Frances Ellen /Abbott/
+2 GIVN Frances Ellen
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 22 MAR 1861
+2 PLAC Kentucky, USA
+1 FAMC @F00010@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:12
+0 @I01160@ INDI
+1 NAME Benjamin /Arendell/
+2 GIVN Benjamin
+2 SURN Arendell
+1 SEX M
+1 FAMC @F03288@
+1 FAMS @F00497@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:43
+0 @I01161@ INDI
+1 NAME Ida /Abbott/
+2 GIVN Ida
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 7 JUN 1868
+2 PLAC Kentucky, USA
+1 FAMC @F00010@
+1 FAMS @F00498@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:13
+0 @I01162@ INDI
+1 NAME Charles /Abbott/
+2 GIVN Charles
+2 SURN Abbott
+1 SEX M
+1 BIRT
+2 DATE 19 JUN 1870
+2 PLAC Kentucky, USA
+1 FAMC @F00010@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:12
+0 @I01163@ INDI
+1 NAME Mineva /Abbott/
+2 GIVN Mineva
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 18 APR 1872
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 11 AUG 1952
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Oak Grove Cemetery, Butler, Kentucky, USA
+1 FAMC @F00010@
+1 FAMS @F00499@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:14
+0 @I01164@ INDI
+1 NAME Augusta Freeman /Wall/
+2 GIVN Augusta Freeman
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1 MAR 1917
+2 PLAC Pottsboro, Grayson, Texas, USA
+1 DEAT
+2 DATE 12 JUN 1980
+2 PLAC Atoka, Atoka, Oklahoma, USA
+1 BURI
+2 PLAC Georgetown Cemetery, Pottsboro, Texas, USA
+1 SSN Ssn# XXX-XX-XXXX
+1 FAMS @F00500@
+1 NOTE @N00101@
+1 CHAN
+2 DATE 14 NOV 2010
+3 TIME 08:14:06
+0 @I01165@ INDI
+1 NAME Chloe /Abbott/
+2 GIVN Chloe
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 18 JUL 1874
+2 PLAC Butler, Kentucky, USA
+1 DEAT
+2 DATE 26 OCT 1891
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Oak Grove Cemetery, Butler, Kentucky, USA
+1 FAMC @F00010@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:12
+0 @I01167@ INDI
+1 NAME Martha /Vaughn/
+2 GIVN Martha
+2 SURN Vaughn
+1 SEX F
+1 DEAT
+2 PLAC Tennessee, USA
+1 FAMC @F00003@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I01168@ INDI
+1 NAME Jim /Vaughn/
+2 GIVN Jim
+2 SURN Vaughn
+1 SEX M
+1 DEAT
+2 PLAC Kenfic, Oklahoma, USA
+1 FAMC @F00003@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I01169@ INDI
+1 NAME Mary /Vaughn/
+2 GIVN Mary
+2 SURN Vaughn
+1 SEX F
+1 DEAT
+2 DATE 7 SEP 1872
+2 PLAC Huntsville, Texas, USA
+1 FAMC @F00003@
+1 FAMS @F00502@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I01170@ INDI
+1 NAME Randall /Vaughn/
+2 GIVN Randall
+2 SURN Vaughn
+1 SEX M
+1 DEAT
+2 PLAC Waxahachie, Texas, USA
+1 FAMC @F00003@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I01171@ INDI
+1 NAME Isaaic /Vaughn/
+2 GIVN Isaaic
+2 SURN Vaughn
+1 SEX M
+1 DEAT
+2 PLAC Huntsville, Texas, USA
+1 FAMC @F00003@
+1 FAMS @F00503@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I01172@ INDI
+1 NAME Henry /Vaughn/
+2 GIVN Henry
+2 SURN Vaughn
+1 SEX M
+1 DEAT
+2 PLAC Huntsville, Texas, USA
+1 FAMC @F00003@
+1 FAMS @F00504@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I01175@ INDI
+1 NAME Hazel Frances /Fullilove/
+2 GIVN Hazel Frances
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 1 JUL 1919
+2 PLAC Pittsburg, Camp, Texas, USA
+1 DEAT
+2 DATE 8 NOV 2010
+2 PLAC Farmington, Arkansas, USA
+2 ADDR
+3 CITY Farmington
+3 STAE AR
+3 CTRY USA
+1 EVEN
+2 TYPE Health
+2 PLAC Osteoporosis
+1 BURI
+2 DATE 13 NOV 2010
+2 PLAC Georgetown Cemetery
+2 ADDR
+3 CITY Pottsboro
+3 STAE TX
+3 CTRY USA
+1 FAMC @F00521@
+1 FAMS @F00500@
+1 NOTE @N28409@
+1 CHAN
+2 DATE 19 JAN 2013
+3 TIME 21:03:09
+0 @I01208@ INDI
+1 NAME John Henry /Fullilove/
+2 GIVN John Henry
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 20 DEC 1879
+2 PLAC Grayson, Kentucky, USA
+1 DEAT
+2 DATE 27 MAY 1959
+2 PLAC Sherman, Texas, USA
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00022@
+1 FAMS @F00521@
+1 NOTE @N00105@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: 1999 Woods/Fullilove report: b. 20 Dec 1879 Grayson Co., KY; d. 27 May 1959 - agrees with file. Sources: Woods/Fullilove Family Tree Genealogy Notes, compiled descendant report, 1 Nov 1
+2 CONC 999 (in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:13
+0 @I01219@ INDI
+1 NAME Hettie Jane /Abbott/
+2 GIVN Hettie Jane
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 3 MAR 1898
+2 PLAC Grayson, Kentucky, USA
+1 DEAT
+2 DATE 12 MAY 1977
+2 PLAC Russellville, Pope, Arkansas, USA
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00527@
+1 FAMS @F00521@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:13
+0 @I01230@ INDI
+1 NAME William M. /Abbott/
+2 GIVN William M.
+2 SURN Abbott
+1 SEX M
+1 BIRT
+2 DATE 28 JUL 1867
+1 DEAT
+2 DATE 19 MAR 1943
+2 PLAC Grayson, Kentucky, USA
+1 FAMC @F00010@
+1 FAMS @F00527@
+1 NOTE @N00106@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:14
+0 @I01241@ INDI
+1 NAME Annie /Vaughn/
+2 GIVN Annie
+2 SURN Vaughn
+1 SEX F
+1 BIRT
+2 DATE 30 SEP 1869
+1 DEAT
+2 DATE 8 JAN 1905
+2 PLAC Oak Grove, Christian, Kentucky, USA
+1 FAMC @F00003@
+1 FAMS @F00527@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I01252@ INDI
+1 NAME Lemuel /Vaughn/
+2 GIVN Lemuel
+2 SURN Vaughn
+1 SEX M
+1 BIRT
+2 DATE 5 OCT 1805
+1 DEAT
+2 DATE 4 FEB 1875
+1 FAMS @F00003@
+1 NOTE @N00107@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I01297@ INDI
+1 NAME Nancy /Thaxton/
+2 GIVN Nancy
+2 SURN Thaxton
+1 SEX F
+1 FAMC @F03369@
+1 FAMS @F00545@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Fullilove Family Papers (1988): married Anthony Fullilove 12 Jan 1787, Lunenburg Co., Virginia. Sources: R. W. Fullilove, Fullilove Family Papers (1988), incl. transcription of Revoluti
+2 CONC onary War pension application of Anthony Fullylove, Madison Co., Kentucky, 1 Apr 1833, and W. H. Fullilove chart (Greenwich CT, Nov 1984)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:43
+0 @I01324@ INDI
+1 NAME George /Fullilove/
+2 GIVN George
+2 SURN Fullilove
+1 SEX M
+1 FAMC @F00545@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:10
+0 @I01325@ INDI
+1 NAME Ann Laurie /Fullilove/
+2 GIVN Ann Laurie
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 30 NOV 1868
+1 DEAT
+2 DATE 16 FEB 1875
+1 BURI
+2 TYPE East Rhodes
+2 PLAC Rudes Creek Baptist Church Cemetery
+1 FAMC @F01105@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:06
+0 @I02146@ INDI
+1 NAME Anthony /Fullilove/
+2 GIVN Anthony
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 20 NOV 1760
+2 PLAC King William County, Virginia, USA
+2 SOUR @S09033@
+3 PAGE He was born in King William County, Virginia in November the 20th 1760 ... resided in Lunenberg till he removed to Madison County, Kentucky
+2 NOTE [Claude AI research 15 Nov 2026] Previously: 1760. Own sworn pension declaration, 1 Apr 1833, gives birth 20 Nov 1760 King William Co., VA.
+1 DEAT
+2 DATE 17 JUN 1833
+1 FAMC @F01015@
+1 FAMS @F00545@
+1 NOTE @N00211@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Revolutionary War service (own pension declaration, Madison Co., KY, 1 Apr 1833, aged 73): Virginia militia from Lunenburg Co. - spring 1780, 3 months, Capt. Joseph Billups, Col. David 
+2 CONC Stokes (Petersburg); winter 1781 as substitute for brother William, Capt. Francis De Graffenridge (present at siege of Yorktown); a third tour drafted 7 Aug 1782. Moved from Lunenburg Co., VA to Madison Co., KY c.1803. Married Nan
+2 CONC cy Thaxton 12 Jan 1787, Lunenburg Co. (per W. H. Fullilove chart). Sister Nancy Fullilove m. Henry Davis 16 Dec 1788 and testified to his age. Tradition: father Anthony Sr. (excommunicated by Lunenburg Baptists 1772) and grandfath
+2 CONC er Thomas Fullilove (King William Co. quit rent roll 1704, 100 acres) - parentage chain from the 1988 papers is partly conjectural. Sources: R. W. Fullilove, Fullilove Family Papers (1988), incl. transcription of Revolutionary War
+2 CONC  pension application of Anthony Fullylove, Madison Co., Kentucky, 1 Apr 1833, and W. H. Fullilove chart (Greenwich CT, Nov 1984)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:06
+0 @I02184@ INDI
+1 NAME  /Fullilove/
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 3 JUL 1913
+1 DEAT
+2 DATE 3 JUL 1913
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00521@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:04
+0 @I02185@ INDI
+1 NAME  /Fullilove/
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 9 JUN 1916
+1 DEAT
+2 DATE 9 JUN 1916
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00521@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:04
+0 @I02186@ INDI
+1 NAME  /Fullilove/
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 16 JUN 1917
+1 DEAT
+2 DATE 16 JUN 1917
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00521@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:04
+0 @I02187@ INDI
+1 NAME  /Fullilove/
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 12 SEP 1924
+1 DEAT
+2 DATE 12 SEP 1924
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00521@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:04
+0 @I02188@ INDI
+1 NAME  /Fullilove/
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 13 JUL 1925
+1 DEAT
+2 DATE 13 JUL 1925
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00521@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:05
+0 @I02189@ INDI
+1 NAME  /Fullilove/
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 18 OCT 1932
+1 DEAT
+2 DATE 18 OCT 1932
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00521@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:05
+0 @I02190@ INDI
+1 NAME  /Fullilove/
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 21 JAN 1931
+1 DEAT
+2 DATE 21 JAN 1931
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00521@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:05
+0 @I02191@ INDI
+1 NAME  /Fullilove/
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 21 JUN 1929
+1 DEAT
+2 DATE 21 JUN 1929
+1 BURI
+2 PLAC West Hill Cemetry, Sherman, Texas, USA
+1 FAMC @F00521@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:05
+0 @I02193@ INDI
+1 NAME Becky /Vaughn/
+2 GIVN Becky
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F04473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I02194@ INDI
+1 NAME Mittie /Vaughn/
+2 GIVN Mittie
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F04473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02195@ INDI
+1 NAME Martha /Vaughn/
+2 GIVN Martha
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F04473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02196@ INDI
+1 NAME Annie /Vaughn/
+2 GIVN Annie
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F04473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I02197@ INDI
+1 NAME Tom /Vaughn/
+2 GIVN Tom
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F04473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02198@ INDI
+1 NAME Willie /Vaughn/
+2 GIVN Willie
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F04473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:36
+0 @I02199@ INDI
+1 NAME Elmer /Vaughn/
+2 GIVN Elmer
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00502@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I02200@ INDI
+1 NAME Nina /Vaughn/
+2 GIVN Nina
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F00502@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02201@ INDI
+1 NAME Walter /Vaughn/
+2 GIVN Walter
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00503@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02202@ INDI
+1 NAME Watson /Vaughn/
+2 GIVN Watson
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00503@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:36
+0 @I02203@ INDI
+1 NAME Easter /Vaughn/
+2 GIVN Easter
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F00503@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I02204@ INDI
+1 NAME Inez /Vaughn/
+2 GIVN Inez
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00503@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I02205@ INDI
+1 NAME Zar /Vaughn/
+2 GIVN Zar
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00503@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:36
+0 @I02206@ INDI
+1 NAME Lillie /Vaughn/
+2 GIVN Lillie
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F00504@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02207@ INDI
+1 NAME Millie /Vaughn/
+2 GIVN Millie
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F00504@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02208@ INDI
+1 NAME John /Vaughn/
+2 GIVN John
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00003@
+1 FAMS @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02209@ INDI
+1 NAME Willard /Vaughn/
+2 GIVN Willard
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:36
+0 @I02210@ INDI
+1 NAME Minnie /Vaughn/
+2 GIVN Minnie
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02211@ INDI
+1 NAME Vernie /Vaughn/
+2 GIVN Vernie
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02212@ INDI
+1 NAME Erdie /Vaughn/
+2 GIVN Erdie
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I02213@ INDI
+1 NAME Roy /Vaughn/
+2 GIVN Roy
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02214@ INDI
+1 NAME Hershal /Vaughn/
+2 GIVN Hershal
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I02215@ INDI
+1 NAME Elman /Vaughn/
+2 GIVN Elman
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I02216@ INDI
+1 NAME Osmon /Vaughn/
+2 GIVN Osmon
+2 SURN Vaughn
+1 SEX M
+1 FAMC @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I02217@ INDI
+1 NAME Bernice /Vaughn/
+2 GIVN Bernice
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F00879@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I02222@ INDI
+1 NAME Jack /Dixon/
+2 GIVN Jack
+2 SURN Dixon
+1 SEX M
+1 FAMC @F00488@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:12
+0 @I02223@ INDI
+1 NAME Marie /Dixon/
+2 GIVN Marie
+2 SURN Dixon
+1 SEX F
+1 FAMC @F00488@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:12
+0 @I02225@ INDI
+1 NAME Mattie Lou /Dixon/
+2 GIVN Mattie Lou
+2 SURN Dixon
+1 SEX F
+1 FAMC @F00488@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:13
+0 @I02227@ INDI
+1 NAME Hazel Marie /Glasgow/
+2 GIVN Hazel Marie
+2 SURN Glasgow
+1 SEX F
+1 FAMC @F00491@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I02228@ INDI
+1 NAME Josphine //
+2 GIVN Josphine
+1 SEX F
+1 FAMS @F00490@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:19:43
+0 @I02229@ INDI
+1 NAME Glenn /Barlow/
+2 GIVN Glenn
+2 SURN Barlow
+1 SEX M
+1 FAMC @F00489@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:28
+0 @I02231@ INDI
+1 NAME Fay /Barlow/
+2 GIVN Fay
+2 SURN Barlow
+1 SEX F
+1 FAMC @F00489@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:28
+0 @I02233@ INDI
+1 NAME Ruby /Barlow/
+2 GIVN Ruby
+2 SURN Barlow
+1 SEX F
+1 FAMC @F00489@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:28
+0 @I02578@ INDI
+1 NAME Allen /Fullilove/
+2 GIVN Allen
+2 SURN Fullilove
+1 SEX M
+1 FAMC @F00545@
+1 FAMS @F01014@
+1 NOTE @N00255@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:06
+0 @I02580@ INDI
+1 NAME Anthony /Fullilove/
+2 GIVN Anthony
+2 SURN Fullilove
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 DEAT
+2 DATE ABT 1803
+2 PLAC Kentucky, USA
+1 FAMC @F04329@
+1 FAMS @F01015@
+1 NOTE @N00257@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: Lunenburg Co., Virginia Baptist church minutes (quoted in the 1988 Fullilove papers): "Anthony Fullerlove" cited to appear and, not appearing, excommunicated at the meeting of 26 Jan 17
+2 CONC 72; Mary Fullerlove had been excommunicated 15 Dec 1771. Relationship of this Anthony (Sr.) to Anthony b. 1760 is by tradition, not proven. Sources: R. W. Fullilove, Fullilove Family Papers (1988), citing Virginia Magazine of Hist
+2 CONC ory (Index vols. 1-38; vol. 25 p.69, 31 p.343, 32 p.71), Virginia Quit Rent Rolls 1704, and Lunenburg Co. Baptist church minutes
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:07
+0 @I02583@ INDI
+1 NAME Nancy /Fullilove/
+2 GIVN Nancy
+2 SURN Fullilove
+1 SEX F
+1 FAMC @F01015@
+1 FAMS @F01018@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:18
+0 @I02584@ INDI
+1 NAME Larkin B. /Fullilove/
+2 GIVN Larkin B.
+2 SURN Fullilove
+1 SEX M
+1 FAMC @F01015@
+1 NOTE @N00258@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:16
+0 @I02585@ INDI
+1 NAME John /Fullilove/
+2 GIVN John
+2 SURN Fullilove
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE 1776
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02457@
+1 NOTE @N00259@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:13
+0 @I02586@ INDI
+1 NAME Larkin /Fullilove/
+2 GIVN Larkin
+2 SURN Fullilove
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE 1794
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE 14 APR 1856
+1 OCCU Farmer
+1 FAMC @F02457@
+1 FAMS @F01021@
+1 NOTE @N00260@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:16
+0 @I02587@ INDI
+1 NAME Elizabeth /Fullilove/
+2 GIVN Elizabeth
+2 SURN Fullilove
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 BIRT
+2 DATE ABT 1784
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02457@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:09
+0 @I02753@ INDI
+1 NAME James Henry /Fullilove/
+2 GIVN James Henry
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 6 DEC 1842
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 12 MAY 1891
+2 PLAC Hardin County, Kentucky, USA
+1 BURI
+2 TYPE East Rhodes
+2 PLAC Rudes Creek Baptist Church Cemetery
+1 OCCU Baptist Minister
+1 FAMC @F00044@
+1 FAMS @F01105@
+1 FAMS @F01106@
+1 NOTE @N00261@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:11
+0 @I05594@ INDI
+1 NAME Elizabeth /Fullilove/
+2 GIVN Elizabeth
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 1794
+2 PLAC Virginia, USA
+1 FAMC @F00545@
+1 FAMS @F01021@
+1 NOTE @N00262@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:09
+0 @I05596@ INDI
+1 NAME Lewis B. /Fullilove/
+2 GIVN Lewis B.
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1810
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 1875
+2 PLAC Danville, Missouri, USA
+1 BURI
+2 PLAC Gregory Cemetery near Danville, Missouri, USA
+1 FAMC @F02509@
+1 NOTE @N00263@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:16
+0 @I05598@ INDI
+1 NAME Harriet F. /Fullilove/
+2 GIVN Harriet F.
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 1833
+1 DEAT
+2 DATE 6 MAY 1895
+1 FAMC @F01021@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:10
+0 @I05608@ INDI
+1 NAME Orena /Tatum/
+2 GIVN Orena
+2 SURN Tatum
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 BIRT
+2 DATE ABT 1755
+2 PLAC Virginia, USA
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE BEF 1850
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMS @F02457@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:26
+0 @I05609@ INDI
+1 NAME Thomas /Fullilove/
+2 GIVN Thomas
+2 SURN Fullilove
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 PLAC England
+1 DEAT
+2 PLAC King William County, Virginia, USA
+1 IMMI
+2 DATE ABT 1702
+2 PLAC King William County, Virginia, USA
+1 FAMS @F02458@
+1 NOTE @N00265@
+1 EVEN
+2 TYPE Residence
+2 NOTE King William County, Virginia: witness 1702; one of the administrators of the will of William Rawlings 1704; listed on the 1704 Virginia Quit Rent Rolls owning 100 acres.
+2 SOUR @S09048@
+3 PAGE Thomas Fullilove ... shown on the Virginia Quit Rent Rolls in 1704 in King William County as owning 100 acres
+2 NOTE [Claude AI research 16 Nov 2026] Added. County records extracts quoted in the Fullilove papers.
+1 NOTE [Claude AI research 16 Nov 2026] Research note: The Fullilove papers (1988) say a Thomas Fullilove and wife Anne arrived in Virginia in 1701 as indentured servants, and note that the 1702-1704 King William County records of a landown
+2 CONC ing Thomas Fullilove cannot easily fit an indenture; whether these are one man or two is unresolved. Birth and parentage unknown. Sources: R. W. Fullilove, Fullilove Family Papers (1988), citing Virginia Magazine of History (Index
+2 CONC  vols. 1-38; vol. 25 p.69, 31 p.343, 32 p.71), Virginia Quit Rent Rolls 1704, and Lunenburg Co. Baptist church minutes
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:22
+0 @I05610@ INDI
+1 NAME William /Fullilove/
+2 GIVN William
+2 SURN Fullilove
+1 SEX M
+1 FAMC @F04329@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:24
+0 @I05617@ INDI
+1 NAME Mary /Fullilove/
+2 GIVN Mary
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 9 JAN 1813
+1 FAMS @F02465@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:17
+0 @I05691@ INDI
+1 NAME William M. /Fullilove/
+2 GIVN William M.
+2 SURN Fullilove
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE 1786
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02457@
+1 NOTE @N00283@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:24
+0 @I05693@ INDI
+1 NAME Orena /Fullilove/
+2 GIVN Orena
+2 SURN Fullilove
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 BIRT
+2 DATE 1785
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02457@
+1 NOTE @N00284@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:19
+0 @I05695@ INDI
+1 NAME Rebecca /Tatum/
+2 GIVN Rebecca
+2 SURN Tatum
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 BIRT
+2 DATE ABT 1795
+2 PLAC Virginia, USA
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE ABT 1850
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMS @F02509@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:27
+0 @I05738@ INDI
+1 NAME Willeford /Arendell/
+2 GIVN Willeford
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE 22 DEC 1805
+2 PLAC Butler, Kentucky, USA
+1 DEAT
+2 DATE 2 DEC 1872
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Midway Cemetery, Butler, Kentucky, USA
+1 CENS
+2 DATE 1850
+2 PLAC HH#193, Bulter, Kentucky, USA
+1 OCCU Farmer
+1 EVEN
+2 TYPE Source
+2 PLAC Daughters of John T. Abbott
+1 CENS
+2 DATE 1870
+2 PLAC HH#22 Precint #3 Rochester
+1 FAMC @F02537@
+1 FAMS @F02536@
+1 NOTE @N00287@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @I05739@ INDI
+1 NAME Mary Lemon /Ewing/
+2 GIVN Mary Lemon
+2 SURN Ewing
+1 SEX F
+1 BIRT
+2 DATE 1809
+2 PLAC Rochingham County, Virginia, USA
+1 DEAT
+2 DATE 18 SEP 1879
+2 PLAC Butler, Kentucky, USA
+1 FAMS @F02536@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:58
+0 @I05740@ INDI
+1 NAME Bennett /Arendell/
+2 GIVN Bennett
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE 22 DEC 1777
+2 PLAC North Carolina, USA
+1 DEAT
+2 DATE 12 SEP 1860
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Midway Cemetery, Butler, Kentucky, USA
+1 FAMC @F02543@
+1 FAMS @F02537@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:43
+0 @I05741@ INDI
+1 NAME Carey /Cooper/
+2 GIVN Carey
+2 SURN Cooper
+1 SEX F
+1 BIRT
+2 DATE 4 OCT 1793
+2 PLAC North Carolina, USA
+1 DEAT
+2 DATE 21 JUL 1860
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Midway Cemetery, Butler, Kentucky, USA
+1 FAMS @F02537@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:23
+0 @I05742@ INDI
+1 NAME Joseph /Abbott/
+2 GIVN Joseph
+2 SURN Abbott
+1 SEX M
+1 FAMS @F02538@
+1 NOTE @N00288@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:13
+0 @I05743@ INDI
+1 NAME Lucy /Myers/
+2 GIVN Lucy
+2 SURN Myers
+1 SEX F
+1 FAMS @F02538@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:28
+0 @I05744@ INDI
+1 NAME Lucinda /Abbott/
+2 GIVN Lucinda
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 18 APR 1859
+2 PLAC Butler, Kentucky, USA
+1 DEAT
+2 DATE 30 MAR 1937
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Oak Grove Cemetery, Butler, Kentucky, USA
+1 FAMC @F00010@
+1 FAMS @F02539@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:14
+0 @I05745@ INDI
+1 NAME Levecia /Abbott/
+2 GIVN Levecia
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE ABT 1859
+2 PLAC Kentucky, USA
+1 DEAT
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Oak Grove Cemetery, Butler, Kentucky, USA
+1 FAMC @F00010@
+1 FAMS @F02541@
+1 FAMS @F02540@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:13
+0 @I05746@ INDI
+1 NAME Rueben /Arendell/
+2 GIVN Rueben
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 PLAC Butler, Kentucky, USA
+1 FAMC @F02543@
+1 FAMS @F02542@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @I05747@ INDI
+1 NAME Grace /Horton/
+2 GIVN Grace
+2 SURN Horton
+1 SEX F
+1 BIRT
+2 DATE ABT 1753
+2 PLAC Grandville County, North Carolina, USA
+1 FAMS @F02543@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:32
+0 @I05748@ INDI
+1 NAME John /Arendell/
+2 GIVN John
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE ABT 1753
+2 PLAC Grandville County, North Carolina, USA
+1 DEAT
+2 PLAC Butler, Kentucky, USA
+1 FAMC @F00497@
+1 FAMS @F02543@
+1 NOTE @N00289@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I05749@ INDI
+1 NAME Loursena /Abbott/
+2 GIVN Loursena
+2 SURN Abbott
+1 SEX F
+1 BIRT
+2 DATE 1880
+1 FAMC @F00010@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:14
+0 @I05750@ INDI
+1 NAME Lavinia /Deweese/
+2 GIVN Lavinia
+2 SURN Deweese
+1 SEX F
+1 FAMS @F02542@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:05
+0 @I05751@ INDI
+1 NAME Reddick /Arendell/
+2 GIVN Reddick
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1835
+2 PLAC Rochester, Butler, Kentucky, USA
+1 FAMC @F02542@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @I05753@ INDI
+1 NAME William Orsemus /Fullilove/
+2 GIVN William Orsemus
+2 SURN Fullilove
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE ABT 1753
+2 PLAC Virginia, USA
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE 1815
+2 PLAC Madison County, Kentucky, USA
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F01015@
+1 FAMS @F02457@
+1 NOTE @N00290@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:25
+0 @I05754@ INDI
+1 NAME Elizabeth Murphy /Lawrence/
+2 GIVN Elizabeth Murphy
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 BIRT
+2 DATE ABT 1718
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02545@
+1 FAMS @F01015@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Virginia Lawrence line. The descent of Robert Lawrence of Isle of Wight County, Virginia from Sir John Lawrence (d. 1638) and the Lawrence family of Ashton
+2 CONC  Hall, Lancashire, is a family tradition and not established by records seen here. Verify with Isle of Wight County deeds and wills before relying on the link.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:44
+0 @I05755@ INDI
+1 NAME 2nd John /Lawrence/
+2 GIVN 2nd John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE ABT 1668
+2 PLAC Isle of Wight County, Virginia, USA
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE 27 JAN 1739
+2 PLAC Isle of Wight County, Virginia, USA
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02546@
+1 FAMS @F02545@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Virginia Lawrence line. The descent of Robert Lawrence of Isle of Wight County, Virginia from Sir John Lawrence (d. 1638) and the Lawrence family of Ashton
+2 CONC  Hall, Lancashire, is a family tradition and not established by records seen here. Verify with Isle of Wight County deeds and wills before relying on the link.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:42
+0 @I05756@ INDI
+1 NAME Margaret /Murphy/
+2 GIVN Margaret
+2 SURN Murphy
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02545@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:28
+0 @I05757@ INDI
+1 NAME Mary /Power/
+2 GIVN Mary
+2 SURN Power
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:11
+0 @I05758@ INDI
+1 NAME Robert /Lawrence/
+2 GIVN Robert
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMS @F02547@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Medieval Lawrence/Washington pedigree. The Lawrence family of Ashton Hall, Lancashire is documented in Visitation pedigrees from the 14th-15th centuries; t
+2 CONC he earlier generations (including a Sir Robert Lawrence said to have been knighted at the siege of Acre, 1191) rest on family tradition and are unverified here. Check against the Lancashire Visitations and the Victoria County Hist
+2 CONC ory before relying on these links.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:47
+0 @I05759@ INDI
+1 NAME Sir Robert /Lawrence/
+2 GIVN Sir Robert
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 DEAT
+2 DATE ABT 1195
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 BAPM
+2 PLAC of Ashton Hall
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02547@
+1 FAMS @F02548@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Medieval Lawrence/Washington pedigree. The Lawrence family of Ashton Hall, Lancashire is documented in Visitation pedigrees from the 14th-15th centuries; t
+2 CONC he earlier generations (including a Sir Robert Lawrence said to have been knighted at the siege of Acre, 1191) rest on family tradition and are unverified here. Check against the Lancashire Visitations and the Victoria County Hist
+2 CONC ory before relying on these links.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:50
+0 @I05760@ INDI
+1 NAME  /Trafford/
+2 SURN Trafford
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 SEX F
+1 FAMS @F02548@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:11
+1 NOTE Merged duplicate record @@I07133@@ into this one (clean-up, Nov 2026).
+0 @I05761@ INDI
+1 NAME James /Lawrence/
+2 GIVN James
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BAPM
+2 PLAC of Ashton Hall
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02548@
+1 FAMS @F02550@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Medieval Lawrence/Washington pedigree. The Lawrence family of Ashton Hall, Lancashire is documented in Visitation pedigrees from the 14th-15th centuries; t
+2 CONC he earlier generations (including a Sir Robert Lawrence said to have been knighted at the siege of Acre, 1191) rest on family tradition and are unverified here. Check against the Lancashire Visitations and the Victoria County Hist
+2 CONC ory before relying on these links.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @I05762@ INDI
+1 NAME Matilda /De Washington/
+2 GIVN Matilda
+2 SURN De Washington
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F03014@
+1 FAMS @F02550@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Medieval Lawrence/Washington pedigree. The Lawrence family of Ashton Hall, Lancashire is documented in Visitation pedigrees from the 14th-15th centuries; t
+2 CONC he earlier generations (including a Sir Robert Lawrence said to have been knighted at the siege of Acre, 1191) rest on family tradition and are unverified here. Check against the Lancashire Visitations and the Victoria County Hist
+2 CONC ory before relying on these links.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:00
+0 @I05763@ INDI
+1 NAME John /Lawrence/
+2 GIVN John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BAPM
+2 PLAC of Ashton Hall
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02550@
+1 FAMS @F02551@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Medieval Lawrence/Washington pedigree. The Lawrence family of Ashton Hall, Lancashire is documented in Visitation pedigrees from the 14th-15th centuries; t
+2 CONC he earlier generations (including a Sir Robert Lawrence said to have been knighted at the siege of Acre, 1191) rest on family tradition and are unverified here. Check against the Lancashire Visitations and the Victoria County Hist
+2 CONC ory before relying on these links.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @I05764@ INDI
+1 NAME Margaret /Chesford/
+2 GIVN Margaret
+2 SURN Chesford
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02551@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:01
+0 @I05765@ INDI
+1 NAME John /Lawrence/
+2 GIVN John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 DEAT
+2 DATE 1360
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 BAPM
+2 PLAC 1st Squire of Ashton Hall
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02551@
+1 FAMS @F02552@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Virginia Lawrence line. The descent of Robert Lawrence of Isle of Wight County, Virginia from Sir John Lawrence (d. 1638) and the Lawrence family of Ashton
+2 CONC  Hall, Lancashire, is a family tradition and not established by records seen here. Verify with Isle of Wight County deeds and wills before relying on the link.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:46
+0 @I05766@ INDI
+1 NAME Elizabeth /Holt/
+2 GIVN Elizabeth
+2 SURN Holt
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02552@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:28
+0 @I05767@ INDI
+1 NAME William /Lawrence/
+2 GIVN William
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 SEX M
+1 FAMC @F02552@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I05768@ INDI
+1 NAME Alice /Lawrence/
+2 GIVN Alice
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02552@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:43
+0 @I05769@ INDI
+1 NAME Sir Robert /Lawrence/
+2 GIVN Sir Robert
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE 1371
+2 PLAC Lancashire, England
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE 1439
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 BAPM
+2 PLAC 3rd Squire of Ashton Hall
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02552@
+1 FAMS @F02553@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Imported royal-line data (Royal92-type file). The person is a documented historical figure, but verify the generational links and dates against Weis, Ances
+2 CONC tral Roots; Richardson, Royal Ancestry; or the Oxford DNB before citing.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:50
+0 @I05770@ INDI
+1 NAME Ashton /Lawrence/
+2 GIVN Ashton
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02552@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:43
+0 @I05771@ INDI
+1 NAME James /Lawrence/
+2 GIVN James
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02552@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @I05772@ INDI
+1 NAME William /Lawrence/
+2 GIVN William
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 SEX M
+1 FAMC @F02552@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I05773@ INDI
+1 NAME John /Lawrence/
+2 GIVN John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02552@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:46
+0 @I05774@ INDI
+1 NAME Margaret /Holden/
+2 GIVN Margaret
+2 SURN Holden
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:26
+0 @I05775@ INDI
+1 NAME Sir Robert /Lawrence/
+2 GIVN Sir Robert
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE 1399
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE 1450
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 BAPM
+2 PLAC 4th Squire of Ashton Hall
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02553@
+1 FAMS @F02554@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Imported royal-line data (Royal92-type file). The person is a documented historical figure, but verify the generational links and dates against Weis, Ances
+2 CONC tral Roots; Richardson, Royal Ancestry; or the Oxford DNB before citing.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @I05776@ INDI
+1 NAME Thomas /Lawrence/
+2 GIVN Thomas
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 SEX M
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @I05777@ INDI
+1 NAME Edmund /Lawrence/
+2 GIVN Edmund
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 SEX M
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:44
+0 @I05778@ INDI
+1 NAME Sibyl /Lawrence/
+2 GIVN Sibyl
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:49
+0 @I05779@ INDI
+1 NAME Ann /Lawrence/
+2 GIVN Ann
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:43
+0 @I05780@ INDI
+1 NAME William /Lawrence/
+2 GIVN William
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I05781@ INDI
+1 NAME Thomas /Lawrence/
+2 GIVN Thomas
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 SEX M
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @I05782@ INDI
+1 NAME Edmund /Lawrence/
+2 GIVN Edmund
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 SEX M
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:44
+0 @I05783@ INDI
+1 NAME Amphilbis /Longford/
+2 GIVN Amphilbis
+2 SURN Longford
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02554@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:33:13
+0 @I05784@ INDI
+1 NAME Nicholas /Lawrence/
+2 GIVN Nicholas
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02554@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:47
+0 @I05785@ INDI
+1 NAME Sir James /Lawrence/
+2 GIVN Sir James
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE ABT 1423
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 BAPM
+2 PLAC 5th Squire of Ashton
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02554@
+1 FAMS @F02555@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Imported royal-line data (Royal92-type file). The person is a documented historical figure, but verify the generational links and dates against Weis, Ances
+2 CONC tral Roots; Richardson, Royal Ancestry; or the Oxford DNB before citing.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:49
+0 @I05786@ INDI
+1 NAME Robert /Lawrence/
+2 GIVN Robert
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02554@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:48
+0 @I05787@ INDI
+1 NAME Margaret /Lawrence/
+2 GIVN Margaret
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02554@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:46
+0 @I05788@ INDI
+1 NAME Thomas /Lawrence/
+2 GIVN Thomas
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02554@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @I05789@ INDI
+1 NAME Alice /Lawrence/
+2 GIVN Alice
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02554@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:43
+0 @I05790@ INDI
+1 NAME Agnes /Lawrence/
+2 GIVN Agnes
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02554@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:43
+0 @I05791@ INDI
+1 NAME Elizabeth /Lawrence/
+2 GIVN Elizabeth
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02554@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:44
+0 @I05792@ INDI
+1 NAME John /Lawrence/
+2 GIVN John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02555@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:46
+0 @I05793@ INDI
+1 NAME Sir Thomas /Lawrence/
+2 GIVN Sir Thomas
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE 1472
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 BAPM
+2 PLAC 6th Squire of Ashton
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02555@
+1 FAMS @F02556@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Imported royal-line data (Royal92-type file). The person is a documented historical figure, but verify the generational links and dates against Weis, Ances
+2 CONC tral Roots; Richardson, Royal Ancestry; or the Oxford DNB before citing.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @I05794@ INDI
+1 NAME Mabilla /Redmain/
+2 GIVN Mabilla
+2 SURN Redmain
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02556@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:31
+0 @I05795@ INDI
+1 NAME Authur /Lawrence/
+2 GIVN Authur
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02556@
+1 FAMS @F02557@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:43
+0 @I05796@ INDI
+1 NAME Edmund /Lawrence/
+2 GIVN Edmund
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02556@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:44
+0 @I05797@ INDI
+1 NAME John /Lawrence/
+2 GIVN John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02556@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:46
+0 @I05798@ INDI
+1 NAME William /Lawrence/
+2 GIVN William
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02556@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I05799@ INDI
+1 NAME Richard /Lawrence/
+2 GIVN Richard
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02556@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:47
+0 @I05800@ INDI
+1 NAME Robert /Lawrence/
+2 GIVN Robert
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02556@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:48
+0 @I05801@ INDI
+1 NAME Thomas /Lawrence/
+2 GIVN Thomas
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BAPM
+2 PLAC of Chelsea and London
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02557@
+1 FAMS @F02558@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @I05802@ INDI
+1 NAME Martha /Cage/
+2 GIVN Martha
+2 SURN Cage
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02558@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:37
+0 @I05803@ INDI
+1 NAME Thomas /Lawrence/
+2 GIVN Thomas
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02558@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I05804@ INDI
+1 NAME Blanche /Lawrence/
+2 GIVN Blanche
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02558@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:43
+0 @I05805@ INDI
+1 NAME Martha /Lawrence/
+2 GIVN Martha
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02558@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:46
+0 @I05806@ INDI
+1 NAME Sir John /Lawrence/
+2 GIVN Sir John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE ABT 1589
+2 PLAC England
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE 13 NOV 1638
+2 PLAC England
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02558@
+1 FAMS @F02559@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Virginia Lawrence line. The descent of Robert Lawrence of Isle of Wight County, Virginia from Sir John Lawrence (d. 1638) and the Lawrence family of Ashton
+2 CONC  Hall, Lancashire, is a family tradition and not established by records seen here. Verify with Isle of Wight County deeds and wills before relying on the link.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:50
+0 @I05807@ INDI
+1 NAME Mary /Lawrence/
+2 GIVN Mary
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02558@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:47
+0 @I05808@ INDI
+1 NAME Sarah /Lawrence/
+2 GIVN Sarah
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02558@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:49
+0 @I05809@ INDI
+1 NAME Mary Grisselle /Gibbons/
+2 GIVN Mary Grisselle
+2 SURN Gibbons
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:33
+0 @I05810@ INDI
+1 NAME John /Lawrence/
+2 GIVN John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:46
+0 @I05811@ INDI
+1 NAME Robert /Lawrence/
+2 GIVN Robert
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE ABT 1617
+2 PLAC England
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE AFT 19 OCT 1682
+2 PLAC Virginia, USA
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02559@
+1 FAMS @F02560@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Virginia Lawrence line. The descent of Robert Lawrence of Isle of Wight County, Virginia from Sir John Lawrence (d. 1638) and the Lawrence family of Ashton
+2 CONC  Hall, Lancashire, is a family tradition and not established by records seen here. Verify with Isle of Wight County deeds and wills before relying on the link.
+1 NOTE [Claude AI research 17 Nov 2026] Research note: Boddie (1938) p.492 confirms a Robert Lawrence patented 150 acres on Lawne's Creek, Isle of Wight County, on 28 Sep 1643 (named as father of Robert Lawrence Jr., b. 1639). No record see
+2 CONC n here links him to Lawrence of Ashton Hall. Sources: John Bennett Boddie, Seventeenth Century Isle of Wight County, Virginia (1938), pp. 492, 604, as abstracted at smithharper.org <https://smithharper.org/17th-century-isle-of-wig
+2 CONC ht-county-virginia/>
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:48
+0 @I05812@ INDI
+1 NAME Grissell /Lawrence/
+2 GIVN Grissell
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @I05813@ INDI
+1 NAME Henry /Lawrence/
+2 GIVN Henry
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @I05814@ INDI
+1 NAME Thomas /Lawrence/
+2 GIVN Thomas
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I05815@ INDI
+1 NAME Ann /Lawrence/
+2 GIVN Ann
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:43
+0 @I05816@ INDI
+1 NAME Frances /Lawrence/
+2 GIVN Frances
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @I05817@ INDI
+1 NAME Sampson /Lawrence/
+2 GIVN Sampson
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:48
+0 @I05818@ INDI
+1 NAME Elizabeth /Adkinson/
+2 GIVN Elizabeth
+2 SURN Adkinson
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMS @F02560@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:19
+0 @I05819@ INDI
+1 NAME Robert /Lawrence/ Jr.
+2 GIVN Robert
+2 SURN Lawrence
+2 NSFX Jr.
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02560@
+1 BIRT
+2 DATE 1639
+2 SOUR @S09059@
+3 PAGE Robert Lawrence Jr. "was born in 1639"; deed 9 Jan 1706-07 recites his father Robert Lawrence patented the land 28 Sep 1643
+2 NOTE [Claude AI research 17 Nov 2026] Added. Boddie p.492 says he was born in 1639.
+1 NOTE [Claude AI research 17 Nov 2026] Research note: Boddie (1938): 12 Aug 1675 deeded 300 acres by Beaver Dam Swamp to George Pearce, smith, of Nansemond (part of a 600-acre patent of 20 May 1673); on 9 Jan 1706/7 deeded 150 acres on Law
+2 CONC ne's Creek to Robert Crafford of Surry, reciting that his father Robert Lawrence patented it 28 Sep 1643 and signing as "son and heir". Sources: John Bennett Boddie, Seventeenth Century Isle of Wight County, Virginia (1938), pp. 4
+2 CONC 92, 604, as abstracted at smithharper.org <https://smithharper.org/17th-century-isle-of-wight-county-virginia/>
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:48
+0 @I05820@ INDI
+1 NAME 1st John /Lawrence/
+2 GIVN 1st John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE ABT 1643
+2 PLAC Virginia, USA
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE 1696
+2 PLAC Nansemond County, Virginia, USA
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 REFN 1291
+1 FAMC @F02560@
+1 FAMS @F02546@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Virginia Lawrence line. The descent of Robert Lawrence of Isle of Wight County, Virginia from Sir John Lawrence (d. 1638) and the Lawrence family of Ashton
+2 CONC  Hall, Lancashire, is a family tradition and not established by records seen here. Verify with Isle of Wight County deeds and wills before relying on the link.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:42
+0 @I05821@ INDI
+1 NAME Henry /Lawrence/
+2 GIVN Henry
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02560@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @I05822@ INDI
+1 NAME George /Lawrence/
+2 GIVN George
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02560@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @I05823@ INDI
+1 NAME Ann /Lawrence/
+2 GIVN Ann
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:43
+0 @I05824@ INDI
+1 NAME Priscilla /Lawrence/
+2 GIVN Priscilla
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:47
+0 @I05825@ INDI
+1 NAME Robert /Lawrence/
+2 GIVN Robert
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:48
+0 @I05826@ INDI
+1 NAME Elizabeth /Lawrence/
+2 GIVN Elizabeth
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:44
+0 @I05827@ INDI
+1 NAME Unknown /Lawrence/
+2 GIVN Unknown
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 SEX F
+1 FAMC @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I05828@ INDI
+1 NAME Unknown /Lawrence/
+2 GIVN Unknown
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 SEX F
+1 FAMC @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I05829@ INDI
+1 NAME Mary /Lawrence/
+2 GIVN Mary
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:47
+0 @I05830@ INDI
+1 NAME 3rd John /Lawrence/
+2 GIVN 3rd John
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02545@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:42
+0 @I05831@ INDI
+1 NAME Priscilla Murphy /Lawrence/
+2 GIVN Priscilla Murphy
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02545@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:47
+0 @I05832@ INDI
+1 NAME William /Lawrence/
+2 GIVN William
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02545@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:53
+0 @I05833@ INDI
+1 NAME Margaret Murphy /Lawrence/
+2 GIVN Margaret Murphy
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02545@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:46
+0 @I05834@ INDI
+1 NAME Sarah Murphy /Lawrence/
+2 GIVN Sarah Murphy
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02545@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:49
+0 @I05835@ INDI
+1 NAME Mary Murphy /Lawrence/
+2 GIVN Mary Murphy
+2 SURN Lawrence
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02545@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:47
+0 @I05836@ INDI
+1 NAME Patsy /Arendell/
+2 GIVN Patsy
+2 SURN Arendell
+1 SEX F
+1 FAMC @F02542@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @I05838@ INDI
+1 NAME Elizabeth /Arendell/
+2 GIVN Elizabeth
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE ABT 1834
+1 FAMC @F02536@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I05839@ INDI
+1 NAME Carey /Arendell/
+2 GIVN Carey
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE 7 OCT 1836
+1 DEAT
+2 DATE 5 DEC 1914
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Midway Cemetery, Butler, Kentucky, USA
+1 FAMC @F02536@
+1 FAMS @F02561@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I05840@ INDI
+1 NAME Bennett /Arendell/
+2 GIVN Bennett
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE ABT 1838
+1 FAMC @F02536@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:43
+0 @I05841@ INDI
+1 NAME Martha J. /Arendell/
+2 GIVN Martha J.
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE ABT 1838
+1 FAMC @F02536@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @I05842@ INDI
+1 NAME Abner /Arendell/
+2 GIVN Abner
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE ABT 1841
+1 FAMC @F02536@
+1 FAMS @F02562@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:43
+0 @I05843@ INDI
+1 NAME Sally /Arendell/
+2 GIVN Sally
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE ABT 1843
+1 FAMC @F02536@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @I05844@ INDI
+1 NAME Levi /Arendell/
+2 GIVN Levi
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE ABT 1844
+1 FAMC @F02536@
+1 FAMS @F02563@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I05845@ INDI
+1 NAME John /Arendell/
+2 GIVN John
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE ABT 1845
+1 FAMC @F02536@
+1 FAMS @F02564@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I05846@ INDI
+1 NAME Milly /Arendell/
+2 GIVN Milly
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE ABT 1847
+1 FAMC @F02536@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @I05851@ INDI
+1 NAME William Embry /Fullilove/
+2 GIVN William Embry
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 25 FEB 1845
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE 17 AUG 1892
+2 PLAC Hardin County, Kentucky, USA
+1 _MILT
+2 PLAC Civil War
+1 OCCU Tailor
+1 RELI
+2 PLAC Baptist
+1 FAMC @F00044@
+1 FAMS @F02566@
+1 NOTE @N00291@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:24
+0 @I05877@ INDI
+1 NAME William T. /Fullilove/
+2 GIVN William T.
+2 SURN Fullilove
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 BIRT
+2 DATE 26 OCT 1789
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE 4 OCT 1864
+1 FAMC @F00545@
+1 FAMS @F02509@
+1 NOTE @N00292@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:25
+0 @I05905@ INDI
+1 NAME Orsemus /Fullilove/
+2 GIVN Orsemus
+2 SURN Fullilove
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 NAME Oswald Fullilove //
+2 GIVN Oswald Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1777
+2 PLAC Virginia, USA
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 PLAC Madison County, Kentucky, USA
+1 FAMC @F02457@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:19
+0 @I05906@ INDI
+1 NAME Susannah /Fullilove/
+2 GIVN Susannah
+2 SURN Fullilove
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 BIRT
+2 DATE 1775
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 DEAT
+2 DATE 22 JUN 1822
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 FAMC @F02457@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:22
+0 @I07135@ INDI
+1 NAME William /Lawrence/
+2 GIVN William
+2 SURN Lawrence
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02552@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:53
+0 @I07136@ INDI
+1 NAME William /Lawrence/
+2 GIVN William
+2 SURN Lawrence
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02552@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:53
+0 @I07137@ INDI
+1 NAME Thomas /Lawrence/
+2 GIVN Thomas
+2 SURN Lawrence
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I07138@ INDI
+1 NAME Edmund /Lawrence/
+2 GIVN Edmund
+2 SURN Lawrence
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:44
+0 @I07139@ INDI
+1 NAME Thomas /Lawrence/
+2 GIVN Thomas
+2 SURN Lawrence
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I07140@ INDI
+1 NAME Edmund /Lawrence/
+2 GIVN Edmund
+2 SURN Lawrence
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMC @F02553@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:44
+0 @I07142@ INDI
+1 NAME Unknown /Lawrence/
+2 GIVN Unknown
+2 SURN Lawrence
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I07143@ INDI
+1 NAME Unknown /Lawrence/
+2 GIVN Unknown
+2 SURN Lawrence
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX F
+1 FAMC @F02546@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @I07144@ INDI
+1 NAME John /De Washington/
+2 GIVN John
+2 SURN De Washington
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 SEX M
+1 FAMS @F03014@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Medieval Lawrence/Washington pedigree. The Lawrence family of Ashton Hall, Lancashire is documented in Visitation pedigrees from the 14th-15th centuries; t
+2 CONC he earlier generations (including a Sir Robert Lawrence said to have been knighted at the siege of Acre, 1191) rest on family tradition and are unverified here. Check against the Lancashire Visitations and the Victoria County Hist
+2 CONC ory before relying on these links.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:00
+0 @I07650@ INDI
+1 NAME Lydia /Arendell/
+2 GIVN Lydia
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE 1847
+1 DEAT
+2 DATE 1905
+1 FAMC @F02536@
+1 FAMS @F03213@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @I07651@ INDI
+1 NAME Catherine /Arendell/
+2 GIVN Catherine
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE FEB 1850
+1 FAMC @F02536@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I07652@ INDI
+1 NAME Poletta /Arendell/
+2 GIVN Poletta
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE ABT 1853
+1 FAMC @F02536@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @I07653@ INDI
+1 NAME James E. /Gardner/
+2 GIVN James E.
+2 SURN Gardner
+1 SEX M
+1 BIRT
+2 DATE 24 JUL 1832
+1 DEAT
+2 DATE 25 OCT 1899
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Midway Cemetery, Butler, Kentucky, USA
+1 FAMS @F02561@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:27
+0 @I07654@ INDI
+1 NAME Mary E. //
+2 GIVN Mary E.
+1 SEX F
+1 BIRT
+2 DATE ABT 1838
+1 FAMS @F02562@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:20:47
+0 @I07655@ INDI
+1 NAME Luinda //
+2 GIVN Luinda
+1 SEX F
+1 BIRT
+2 DATE ABT 1845
+1 FAMS @F02563@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:20:16
+0 @I07656@ INDI
+1 NAME Malinda //
+2 GIVN Malinda
+1 SEX F
+1 BIRT
+2 DATE ABT 1847
+1 FAMS @F02564@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:20:19
+0 @I07657@ INDI
+1 NAME John T. /Holman/
+2 GIVN John T.
+2 SURN Holman
+1 SEX M
+1 BIRT
+2 DATE 1843
+1 DEAT
+2 DATE 1923
+1 FAMS @F03213@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:28
+0 @I07658@ INDI
+1 NAME John D. /Engler/
+2 GIVN John D.
+2 SURN Engler
+1 SEX M
+1 FAMS @F00493@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:51
+0 @I07659@ INDI
+1 NAME Willis Harvey /Brown/
+2 GIVN Willis Harvey
+2 SURN Brown
+1 SEX M
+1 FAMS @F00492@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:24
+0 @I07660@ INDI
+1 NAME Nancy Jane /Christmas/
+2 GIVN Nancy Jane
+2 SURN Christmas
+1 SEX F
+1 FAMS @F00495@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:03
+0 @I07661@ INDI
+1 NAME Tom /Vaughn/
+2 GIVN Tom
+2 SURN Vaughn
+1 SEX M
+1 FAMS @F02541@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I07662@ INDI
+1 NAME William J. /Hammers/
+2 GIVN William J.
+2 SURN Hammers
+1 SEX M
+1 FAMS @F02540@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:26
+0 @I07663@ INDI
+1 NAME Elias /Hammers/
+2 GIVN Elias
+2 SURN Hammers
+1 SEX M
+1 FAMS @F02539@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:26
+0 @I07664@ INDI
+1 NAME E. Z. /Jenkins/
+2 GIVN E. Z.
+2 SURN Jenkins
+1 SEX M
+1 FAMS @F00498@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:49
+0 @I07665@ INDI
+1 NAME Allen Houston /Ferrell/
+2 GIVN Allen Houston
+2 SURN Ferrell
+1 SEX M
+1 FAMS @F00499@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:27:07
+0 @I07668@ INDI
+1 NAME Sarah J. /Gardner/
+2 GIVN Sarah J.
+2 SURN Gardner
+1 SEX F
+1 BIRT
+2 DATE 13 JAN 1856
+2 PLAC Butler, Kentucky, USA
+1 FAMC @F02561@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:28
+0 @I07669@ INDI
+1 NAME Jackson W. /Arendell/
+2 GIVN Jackson W.
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE 1860
+1 FAMC @F02562@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I07670@ INDI
+1 NAME Catherine /Arendell/
+2 GIVN Catherine
+2 SURN Arendell
+1 SEX F
+1 BIRT
+2 DATE ABT 1868
+1 EVEN
+2 TYPE Fact
+2 NOTE may have had the surname Arnold
+1 FAMC @F02563@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I07671@ INDI
+1 NAME John /Arendell/
+2 GIVN John
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE NOV 1867
+1 EVEN
+2 TYPE Fact
+2 NOTE may have had the surname Arnold
+1 FAMC @F02563@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I07672@ INDI
+1 NAME Squire /Arendell/
+2 GIVN Squire
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE ABT 1866
+1 EVEN
+2 TYPE Fact
+2 NOTE may have had the surname Arnold
+1 FAMC @F02564@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @I07673@ INDI
+1 NAME William /Arendell/
+2 GIVN William
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE ABT 1868
+1 EVEN
+2 TYPE Fact
+2 NOTE may have had the surname Arnold
+1 FAMC @F02564@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @I07674@ INDI
+1 NAME Alvis /Arendell/
+2 GIVN Alvis
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE ABT 1869
+1 EVEN
+2 TYPE Fact
+2 NOTE may have had the surname Arnold
+1 FAMC @F02564@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:43
+0 @I07677@ INDI
+1 NAME Elizabeth Lillian /Holman/
+2 GIVN Elizabeth Lillian
+2 SURN Holman
+1 SEX F
+1 BIRT
+2 DATE 28 SEP 1875
+1 DEAT
+2 DATE 8 JUN 1937
+2 PLAC Stone Bur, Kentucky, USA
+1 BURI
+2 PLAC Sandy Creek Cemetery, Butler, Kentucky, USA
+1 FAMC @F03213@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:28
+0 @I07830@ INDI
+1 NAME Kathern /Dixon/
+2 GIVN Kathern
+2 SURN Dixon
+1 SEX F
+1 FAMC @F00488@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:12
+0 @I07831@ INDI
+1 NAME Ann Mae /Dixon/
+2 GIVN Ann Mae
+2 SURN Dixon
+1 SEX F
+1 FAMC @F00488@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:12
+0 @I07835@ INDI
+1 NAME Billy Joe /Glasgow/
+2 GIVN Billy Joe
+2 SURN Glasgow
+1 SEX M
+1 FAMC @F00491@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I07836@ INDI
+1 NAME James William /Glasgow/
+2 GIVN James William
+2 SURN Glasgow
+1 SEX M
+1 FAMC @F00491@
+1 NOTE @N00354@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I07841@ INDI
+1 NAME Dorothy Elaine /Glasgow/
+2 GIVN Dorothy Elaine
+2 SURN Glasgow
+1 SEX F
+1 FAMC @F00491@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I07857@ INDI
+1 NAME James W. /Fullilove/
+2 GIVN James W.
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1817
+1 FAMC @F01021@
+1 NOTE @N00357@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:12
+0 @I07858@ INDI
+1 NAME Permelia /Fullilove/
+2 GIVN Permelia
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 1819
+1 FAMC @F01021@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:20
+0 @I07859@ INDI
+1 NAME Nancy /Fullilove/
+2 GIVN Nancy
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 1824
+1 FAMC @F01021@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:19
+0 @I07860@ INDI
+1 NAME Lewis B. /Fullilove/
+2 GIVN Lewis B.
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1831
+1 FAMC @F01021@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:16
+0 @I07861@ INDI
+1 NAME John A. /Fullilove/
+2 GIVN John A.
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1836
+1 DEAT
+2 DATE 3 JUL 1893
+1 FAMC @F01021@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:13
+0 @I07864@ INDI
+1 NAME Mary /Lackey/
+2 GIVN Mary
+2 SURN Lackey
+1 SEX F
+1 FAMC @F03287@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:26
+0 @I07865@ INDI
+1 NAME Fanny //
+2 GIVN Fanny
+1 SEX F
+1 FAMS @F01014@
+1 NOTE @N00359@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:18:18
+0 @I07866@ INDI
+1 NAME Henry /Fullilove/
+2 GIVN Henry
+2 SURN Fullilove
+1 SEX M
+1 FAMC @F00545@
+1 FAMS @F02465@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:11
+0 @I07867@ INDI
+1 NAME Polly /Fullilove/
+2 GIVN Polly
+2 SURN Fullilove
+1 SEX F
+1 FAMC @F00545@
+1 FAMS @F03287@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:20
+0 @I07868@ INDI
+1 NAME John /Lackey/
+2 GIVN John
+2 SURN Lackey
+1 SEX M
+1 FAMS @F03287@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:25
+0 @I07871@ INDI
+1 NAME Richard /Arendell/
+2 GIVN Richard
+2 SURN Arendell
+1 SEX M
+1 DEAT
+2 DATE 1762
+2 PLAC Grandville County, North Carolina, USA
+1 FAMC @F03295@
+1 FAMS @F03288@
+1 NOTE @N00360@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Arundell of Wardour claim. The North Carolina/Kentucky Arendell family is traditionally linked to the Arundells of Wardour (Wiltshire), a noble family. No 
+2 CONC record linking the immigrant Arendell/Arundell to the Wardour line has been found here; Thomas Arundell (d. 7 Nov 1639), 1st Baron Arundell of Wardour, is documented with different children, so a descent through "Matthew Arundell"
+2 CONC  is unproven. Treat the connection as unverified until documented.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @I07872@ INDI
+1 NAME Ellinor /Reddick/
+2 GIVN Ellinor
+2 SURN Reddick
+1 SEX F
+1 FAMS @F03288@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:31
+0 @I07873@ INDI
+1 NAME John /Arendell/
+2 GIVN John
+2 SURN Arendell
+1 SEX M
+1 DEAT
+2 DATE 7 AUG 1807
+2 PLAC Kentucky, USA
+1 FAMC @F03288@
+1 FAMS @F03289@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I07874@ INDI
+1 NAME William /Arendell/
+2 GIVN William
+2 SURN Arendell
+1 SEX M
+1 FAMC @F03288@
+1 FAMS @F03290@
+1 NOTE @N00361@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @I07875@ INDI
+1 NAME Sarah /Arendell/
+2 GIVN Sarah
+2 SURN Arendell
+1 SEX F
+1 FAMC @F03288@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @I07876@ INDI
+1 NAME Rebeccah /Arendell/
+2 GIVN Rebeccah
+2 SURN Arendell
+1 SEX F
+1 FAMC @F03288@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @I07877@ INDI
+1 NAME Mary /Arendell/
+2 GIVN Mary
+2 SURN Arendell
+1 SEX F
+1 FAMC @F03288@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @I07878@ INDI
+1 NAME James /Arendell/
+2 GIVN James
+2 SURN Arendell
+1 SEX M
+1 FAMC @F03288@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I07879@ INDI
+1 NAME Thomas /Arendell/
+2 GIVN Thomas
+2 SURN Arendell
+1 SEX M
+1 FAMC @F03288@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @I07880@ INDI
+1 NAME Rachel //
+2 GIVN Rachel
+1 SEX F
+1 FAMS @F03289@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:21:18
+0 @I07881@ INDI
+1 NAME John /Arendell/
+2 GIVN John
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 PLAC North Carolina, USA
+1 DEAT
+2 DATE BEF 1841
+2 PLAC Kentucky, USA
+1 FAMC @F03289@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I07885@ INDI
+1 NAME Richard /Arundell/
+2 GIVN Richard
+2 SURN Arundell
+1 SEX M
+1 BIRT
+2 DATE 1620
+1 FAMC @F03296@
+1 FAMS @F03294@
+1 NOTE @N00364@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Arundell of Wardour claim. The North Carolina/Kentucky Arendell family is traditionally linked to the Arundells of Wardour (Wiltshire), a noble family. No 
+2 CONC record linking the immigrant Arendell/Arundell to the Wardour line has been found here; Thomas Arundell (d. 7 Nov 1639), 1st Baron Arundell of Wardour, is documented with different children, so a descent through "Matthew Arundell"
+2 CONC  is unproven. Treat the connection as unverified until documented.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:59
+0 @I07886@ INDI
+1 NAME Elizabeth //
+2 GIVN Elizabeth
+1 SEX F
+1 FAMS @F03294@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:18:04
+0 @I07887@ INDI
+1 NAME James /Arundell/
+2 GIVN James
+2 SURN Arundell
+1 SEX M
+1 BIRT
+2 DATE 1637
+2 PLAC Mecklenburg County, Virginia, USA
+1 FAMC @F03294@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07888@ INDI
+1 NAME Mary /Arundell/
+2 GIVN Mary
+2 SURN Arundell
+1 SEX F
+1 BIRT
+2 DATE 1652
+2 PLAC Grandville County, North Carolina, USA
+1 FAMC @F03294@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07889@ INDI
+1 NAME John /Arundell/
+2 GIVN John
+2 SURN Arundell
+1 SEX M
+1 BIRT
+2 DATE 1655
+2 PLAC Mecklenburg County, Virginia, USA
+1 FAMC @F03294@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07890@ INDI
+1 NAME Edward /Arundell/
+2 GIVN Edward
+2 SURN Arundell
+1 SEX M
+1 BIRT
+2 DATE 1657
+2 PLAC Chowan County, North Carolina, USA
+1 FAMC @F03294@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07891@ INDI
+1 NAME Richard /Arundell/
+2 GIVN Richard
+2 SURN Arundell
+1 SEX M
+1 BIRT
+2 DATE 1656
+1 FAMC @F03294@
+1 FAMS @F03295@
+1 NOTE @N00365@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Arundell of Wardour claim. The North Carolina/Kentucky Arendell family is traditionally linked to the Arundells of Wardour (Wiltshire), a noble family. No 
+2 CONC record linking the immigrant Arendell/Arundell to the Wardour line has been found here; Thomas Arundell (d. 7 Nov 1639), 1st Baron Arundell of Wardour, is documented with different children, so a descent through "Matthew Arundell"
+2 CONC  is unproven. Treat the connection as unverified until documented.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:59
+0 @I07892@ INDI
+1 NAME Matthew /Arundell/
+2 GIVN Matthew
+2 SURN Arundell
+1 SEX M
+1 BIRT
+2 DATE 1616
+2 PLAC England
+1 DEAT
+2 DATE 1658
+1 FAMC @F03297@
+1 FAMS @F03296@
+1 NOTE @N00366@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Arundell of Wardour claim. The North Carolina/Kentucky Arendell family is traditionally linked to the Arundells of Wardour (Wiltshire), a noble family. No 
+2 CONC record linking the immigrant Arendell/Arundell to the Wardour line has been found here; Thomas Arundell (d. 7 Nov 1639), 1st Baron Arundell of Wardour, is documented with different children, so a descent through "Matthew Arundell"
+2 CONC  is unproven. Treat the connection as unverified until documented.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:59
+0 @I07893@ INDI
+1 NAME Thomas /Arundell/
+2 GIVN Thomas
+2 SURN Arundell
+1 SEX M
+1 DEAT
+2 DATE 7 NOV 1639
+2 PLAC Tisbury, Wiltshire, England
+1 BURI
+2 PLAC Wardour Castle
+1 TITL Lord
+1 FAMS @F03297@
+1 NOTE @N00367@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Arundell of Wardour claim. The North Carolina/Kentucky Arendell family is traditionally linked to the Arundells of Wardour (Wiltshire), a noble family. No 
+2 CONC record linking the immigrant Arendell/Arundell to the Wardour line has been found here; Thomas Arundell (d. 7 Nov 1639), 1st Baron Arundell of Wardour, is documented with different children, so a descent through "Matthew Arundell"
+2 CONC  is unproven. Treat the connection as unverified until documented.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:59
+0 @I07894@ INDI
+1 NAME Anne /Phillipson/
+2 GIVN Anne
+2 SURN Phillipson
+1 SEX F
+1 DEAT
+2 DATE 28 JUN 1737
+1 BURI
+2 PLAC Wardour Castle
+1 FAMS @F03297@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: ROYAL/NOBLE LINEAGE CAUTION - Arundell of Wardour claim. The North Carolina/Kentucky Arendell family is traditionally linked to the Arundells of Wardour (Wiltshire), a noble family. No 
+2 CONC record linking the immigrant Arendell/Arundell to the Wardour line has been found here; Thomas Arundell (d. 7 Nov 1639), 1st Baron Arundell of Wardour, is documented with different children, so a descent through "Matthew Arundell"
+2 CONC  is unproven. Treat the connection as unverified until documented.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:53
+0 @I07895@ INDI
+1 NAME Katherine /Arundell/
+2 GIVN Katherine
+2 SURN Arundell
+1 SEX F
+1 FAMC @F03297@
+1 FAMS @F03299@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07896@ INDI
+1 NAME Mary /Arundell/
+2 GIVN Mary
+2 SURN Arundell
+1 SEX F
+1 FAMC @F03297@
+1 FAMS @F03300@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07897@ INDI
+1 NAME Ann /Arundell/
+2 GIVN Ann
+2 SURN Arundell
+1 SEX F
+1 DEAT
+2 DATE 23 MAY 1649
+1 BURI
+2 PLAC Wardour Castle
+1 FAMC @F03297@
+1 FAMS @F03301@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:57
+0 @I07898@ INDI
+1 NAME Frederick /Arundell/
+2 GIVN Frederick
+2 SURN Arundell
+1 SEX M
+1 FAMC @F03297@
+1 NOTE @N00368@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07899@ INDI
+1 NAME Thomas /Arundell/
+2 GIVN Thomas
+2 SURN Arundell
+1 SEX M
+1 FAMC @F03297@
+1 NOTE @N00369@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:59
+0 @I07900@ INDI
+1 NAME Frances /Arundell/
+2 GIVN Frances
+2 SURN Arundell
+1 SEX F
+1 FAMC @F03297@
+1 FAMS @F03302@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07901@ INDI
+1 NAME Margaret /Arundell/
+2 GIVN Margaret
+2 SURN Arundell
+1 SEX F
+1 FAMC @F03297@
+1 FAMS @F03303@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07902@ INDI
+1 NAME Clare /Arundell/
+2 GIVN Clare
+2 SURN Arundell
+1 SEX F
+1 FAMC @F03297@
+1 FAMS @F03304@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:58
+0 @I07907@ INDI
+1 NAME Ralph /Eure/
+2 GIVN Ralph
+2 SURN Eure
+1 SEX M
+1 TITL Earl
+1 FAMS @F03299@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:56
+0 @I07908@ INDI
+1 NAME John /Somerset/
+2 GIVN John
+2 SURN Somerset
+1 SEX M
+1 TITL Sir
+1 FAMS @F03300@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:24
+0 @I07909@ INDI
+1 NAME Cecil /Calvert/
+2 GIVN Cecil
+2 SURN Calvert
+1 SEX M
+1 FAMS @F03301@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:40
+0 @I07910@ INDI
+1 NAME John /Talbot/
+2 GIVN John
+2 SURN Talbot
+1 SEX M
+1 TITL Lord
+1 FAMS @F03302@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:12
+0 @I07911@ INDI
+1 NAME John /Fortesque/
+2 GIVN John
+2 SURN Fortesque
+1 SEX M
+1 TITL Sir
+1 FAMS @F03303@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:27:50
+0 @I07912@ INDI
+1 NAME Humphrey /Weld/
+2 GIVN Humphrey
+2 SURN Weld
+1 SEX M
+1 FAMS @F03304@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:10
+0 @I07992@ INDI
+1 NAME Josie /Vaughn/
+2 GIVN Josie
+2 SURN Vaughn
+1 SEX F
+1 FAMC @F00003@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @I07994@ INDI
+1 NAME Addie Ola /Fullilove/
+2 GIVN Addie Ola
+2 SURN Fullilove
+1 NAME Addaola Fullilove //
+2 GIVN Addaola Fullilove
+1 SEX F
+1 BIRT
+2 DATE 8 DEC 1852
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE 25 AUG 1853
+2 PLAC Hardin County, Kentucky, USA
+1 BURI
+2 PLAC Duncan Family Cemetery, Stephenburg KY
+1 FAMC @F00044@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:06
+0 @I07995@ INDI
+1 NAME Sallie E. /English/
+2 GIVN Sallie E.
+2 SURN English
+1 SEX F
+1 BIRT
+2 DATE 23 MAR 1847
+1 DEAT
+2 DATE 27 APR 1876
+1 BURI
+2 TYPE East Rhodes
+2 PLAC Rudes Creek Baptist Church Cemetery
+1 FAMS @F01105@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:52
+0 @I08025@ INDI
+1 NAME Isabella /Fullilove/
+2 GIVN Isabella
+2 SURN Fullilove
+1 SEX F
+1 BURI
+2 PLAC Concord Baptist Church Cemetery, Boone, Kentucky, USA
+1 EVEN
+2 TYPE Guardian
+2 PLAC Benjamin Fullilove
+1 FAMC @F02465@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:11
+0 @I08026@ INDI
+1 NAME John Henry /Fullilove/
+2 GIVN John Henry
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1839
+1 DEAT
+2 DATE 1904
+1 BURI
+2 PLAC Old Salem Predestinarian Baptist Church Cemetery, Walton, Kentucky, USA
+1 EVEN
+2 TYPE Guardian
+2 PLAC Benjamin Fullilove
+1 FAMC @F02465@
+1 NOTE @N00378@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:14
+0 @I08068@ INDI
+1 NAME Henry /Davis/
+2 GIVN Henry
+2 SURN Davis
+1 SEX M
+1 FAMS @F01018@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:52
+0 @I08076@ INDI
+1 NAME Sally /Fullilove/
+2 GIVN Sally
+2 SURN Fullilove
+1 SEX F
+1 FAMC @F01015@
+1 FAMS @F03368@
+1 NOTE @N00390@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:21
+0 @I08077@ INDI
+1 NAME Robert /Wells/
+2 GIVN Robert
+2 SURN Wells
+1 SEX M
+1 FAMS @F03368@
+1 NOTE @N00391@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:11
+0 @I08078@ INDI
+1 NAME William /Thaxton/
+2 GIVN William
+2 SURN Thaxton
+1 SEX M
+1 FAMS @F03369@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:43
+0 @I08564@ INDI
+1 NAME William Thomas /Compton/
+2 GIVN William Thomas
+2 SURN Compton
+1 SEX M
+1 BIRT
+2 DATE 1844
+1 DEAT
+2 DATE 13 DEC 1932
+2 PLAC Jansonville, Indiana, USA
+1 BURI
+2 PLAC Peave Cemetery near Jansonville, Indiana, USA
+1 FAMS @F00496@
+1 NOTE @N00448@
+1 NOTE [Claude AI research 16 Nov 2026] Research note: [Claude AI research 16 Nov 2026] Greene County, Indiana Record of Deaths (scanned copy, Drive) lists William Thomas Compton, male, white, single, died 13 Dec 1932 at Jasonville, Indiana
+2 CONC , born Indiana; the place in this file ("Jansonville") is Jasonville, Greene Co. The handwritten birth date and age are hard to read and may differ from the 1844 birth year recorded here; verify against the original. Basis: Record
+2 CONC  legible for name/date/place only. Sources: Greene County, Indiana Record of Deaths 1932 (Drive scan)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:21
+0 @I08565@ INDI
+1 NAME Samuel /Compton/
+2 GIVN Samuel
+2 SURN Compton
+1 SEX M
+1 FAMC @F00496@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:20
+0 @I08566@ INDI
+1 NAME Lizzie /Compton/
+2 GIVN Lizzie
+2 SURN Compton
+1 SEX F
+1 FAMC @F00496@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:20
+0 @I08567@ INDI
+1 NAME Phillip /Compton/
+2 GIVN Phillip
+2 SURN Compton
+1 SEX M
+1 FAMC @F00496@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:20
+0 @I08568@ INDI
+1 NAME Dora /Compton/
+2 GIVN Dora
+2 SURN Compton
+1 SEX F
+1 FAMC @F00496@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:20
+0 @I08694@ INDI
+1 NAME William Brazelton /Trotter/
+2 GIVN William Brazelton
+2 SURN Trotter
+1 SEX M
+1 BIRT
+2 DATE 8 DEC 1871
+2 PLAC Clarksville, Habersham, Georgia, USA
+1 DEAT
+2 DATE 2 FEB 1959
+2 PLAC Lubbock, Lubbock, Texas, USA
+1 BURI
+2 DATE 4 FEB 1959
+2 PLAC Resthaven Cemetery, Lubbock, Texas, USA
+1 OCCU Farmer
+1 RELI
+2 PLAC Methodist
+1 FAMS @F00486@
+1 NOTE @N00457@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:15
+0 @I08735@ INDI
+1 NAME Henry /Gore/
+2 GIVN Henry
+2 SURN Gore
+1 SEX M
+1 FAMS @F03611@
+1 NOTE @N00458@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:56
+0 @I08736@ INDI
+1 NAME Ann /Glasscock/
+2 GIVN Ann
+2 SURN Glasscock
+1 SEX F
+1 FAMS @F03611@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I08737@ INDI
+1 NAME Joshua L. /Fullilove/
+2 GIVN Joshua L.
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 14 AUG 1835
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 4 DEC 1835
+2 PLAC Kentucky, USA
+1 FAMC @F00044@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:15
+0 @I08738@ INDI
+1 NAME Anna Golah /Fullilove/
+2 GIVN Anna Golah
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 7 AUG 1837
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 1914
+2 PLAC Texas, USA
+1 FAMC @F00044@
+1 FAMS @F03612@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:06
+0 @I08739@ INDI
+1 NAME Thomas B. /English/
+2 GIVN Thomas B.
+2 SURN English
+1 SEX M
+1 BIRT
+2 DATE 9 JAN 1837
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE ABT 1888
+2 PLAC Ellis or Jefferson Co., Texas
+1 OCCU Hotel Keeper
+1 FAMS @F03612@
+1 NOTE @N00459@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:52
+0 @I08740@ INDI
+1 NAME Mary Eliza /Fullilove/
+2 GIVN Mary Eliza
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 4 OCT 1839
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 6 FEB 1849
+2 PLAC Kentucky, USA
+1 FAMC @F00044@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:18
+0 @I08741@ INDI
+1 NAME Rector Gore /Fullilove/
+2 GIVN Rector Gore
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1847
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 24 JUN 1848
+2 PLAC Kentucky, USA
+1 FAMC @F00044@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:20
+0 @I08742@ INDI
+1 NAME Robert /Fullilove/
+2 GIVN Robert
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 15 OCT 1850
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE 14 AUG 1852
+2 PLAC Hardin County, Kentucky, USA
+1 BURI
+2 PLAC Duncan Family Cemetery, Stephenburg KY
+1 FAMC @F00044@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:20
+0 @I08743@ INDI
+1 NAME Kate /Fullilove/
+2 GIVN Kate
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 7 DEC 1856
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE 7 SEP 1857
+2 PLAC Hardin County, Kentucky, USA
+1 FAMC @F00044@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:15
+0 @I08744@ INDI
+1 NAME Elizabeth J. /Lander/
+2 GIVN Elizabeth J.
+2 SURN Lander
+1 NAME Bettie J. Lander //
+2 GIVN Bettie J. Lander
+1 SEX F
+1 BIRT
+2 DATE 1857
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE 24 DEC 1907
+1 FAMS @F02566@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:27
+0 @I08748@ INDI
+1 NAME Julia Araminta /Hamilton/
+2 GIVN Julia Araminta
+2 SURN Hamilton
+1 SEX F
+1 BIRT
+2 DATE 1850
+2 PLAC Indiana, USA
+1 FAMS @F01106@
+1 NOTE @N00460@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:25
+0 @I08749@ INDI
+1 NAME Emma /Fullilove/
+2 GIVN Emma
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1870
+1 DEAT
+2 DATE 21 JUN 1944
+2 PLAC Hardin County, Kentucky, USA
+1 BURI
+2 PLAC Elizabethtown Cemetery, Kentucky, USA
+1 FAMC @F01105@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:09
+0 @I08750@ INDI
+1 NAME Lula /Fullilove/
+2 GIVN Lula
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 5 JAN 1873
+1 DEAT
+2 DATE 12 JUN 1968
+2 PLAC Hardin County, Kentucky, USA
+1 BURI
+2 PLAC Elizabethtown Cemetery, Kentucky, USA
+1 FAMC @F01105@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:17
+0 @I08751@ INDI
+1 NAME Henry D. /Fullilove/
+2 GIVN Henry D.
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1879
+1 FAMC @F01106@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:11
+0 @I08752@ INDI
+1 NAME James H. /Fullilove/
+2 GIVN James H.
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1880
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE AFT 1920
+2 PLAC Indiana, USA
+1 FAMC @F01106@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:11
+0 @I08753@ INDI
+1 NAME Charles Roland /Fullilove/
+2 GIVN Charles Roland
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE ABT 9 NOV 1883
+1 DEAT
+2 DATE 6 APR 1884
+1 BURI
+2 TYPE East Rhodes
+2 PLAC Rudes Creek Baptist Church Cemetery
+1 FAMC @F01106@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:08
+0 @I08757@ INDI
+1 NAME John William /Evans/
+2 GIVN John William
+2 SURN Evans
+1 NAME Jack Evans //
+2 GIVN Jack Evans
+1 SEX M
+1 BIRT
+2 DATE 6 JAN 1864
+2 PLAC Three Springs, Hart, Kentucky, USA
+1 DEAT
+2 DATE 1931
+2 PLAC Oak Grove, Ellis, Texas, USA
+1 BURI
+2 PLAC Myrtile Cemetery, Ennis, Texas, USA
+1 OCCU Railroad Contractor
+1 FAMS @F00485@
+1 NOTE @N00461@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:57
+0 @I08758@ INDI
+1 NAME Virginia E. /Westbrook/
+2 GIVN Virginia E.
+2 SURN Westbrook
+1 NAME Jennie Westbrook //
+2 GIVN Jennie Westbrook
+1 SEX F
+1 BIRT
+2 DATE 20 JUN 1887
+2 PLAC Texas, USA
+1 DEAT
+2 DATE 29 MAY 1976
+2 PLAC Watsonville, Santa Cruz, California, USA
+1 FAMS @F00483@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:11
+0 @I08759@ INDI
+1 NAME Luella /Fullilove/
+2 GIVN Luella
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 1871
+2 PLAC Christion County, Kentucky, USA
+1 DEAT
+2 DATE 5 DEC 1919
+2 PLAC Jefferson County, Kentucky, USA
+1 OCCU Doctor
+1 FAMC @F02566@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:17
+0 @I08760@ INDI
+1 NAME Anna E. /Fullilove/
+2 GIVN Anna E.
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 1879
+2 PLAC Christion County, Kentucky, USA
+1 FAMC @F02566@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:06
+0 @I08762@ INDI
+1 NAME Mary Francis /Evans/
+2 GIVN Mary Francis
+2 SURN Evans
+1 SEX F
+1 BIRT
+2 DATE 22 MAY 1889
+2 PLAC Oak Grove, Ellis, Texas, USA
+1 DEAT
+2 DATE JAN 1970
+2 PLAC Whitmire, South Carolina, USA
+1 FAMC @F00485@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:57
+0 @I08763@ INDI
+1 NAME Ollie Onita /Evans/
+2 GIVN Ollie Onita
+2 SURN Evans
+1 SEX F
+1 BIRT
+2 PLAC Oak Grove, Ellis, Texas, USA
+1 FAMC @F00485@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:57
+0 @I08764@ INDI
+1 NAME Claude Boose /Evans/
+2 GIVN Claude Boose
+2 SURN Evans
+1 SEX M
+1 BIRT
+2 DATE 23 JUL 1894
+2 PLAC Oak Grove, Ellis, Texas, USA
+1 DEAT
+2 DATE 12 FEB 1955
+2 PLAC Ennis, Ellis, Texas, USA
+1 BURI
+2 PLAC Myrtile Cemetery, Ennis, Texas, USA
+1 FAMC @F00485@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:56
+0 @I08765@ INDI
+1 NAME Katie Lee /Evans/
+2 GIVN Katie Lee
+2 SURN Evans
+1 SEX F
+1 BIRT
+2 DATE 7 OCT 1897
+2 PLAC Oak Grove, Ellis, Texas, USA
+1 DEAT
+2 DATE 8 OCT 1982
+2 PLAC Decatur, Wise, Texas, USA
+1 FAMC @F00485@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:57
+0 @I08766@ INDI
+1 NAME James H. /Evans/
+2 GIVN James H.
+2 SURN Evans
+1 SEX M
+1 BIRT
+2 DATE 28 AUG 1904
+2 PLAC Oak Grove, Ellis, Texas, USA
+1 FAMC @F00485@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:57
+0 @I08767@ INDI
+1 NAME Minnie Ann /Evans/
+2 GIVN Minnie Ann
+2 SURN Evans
+1 SEX F
+1 BIRT
+2 DATE 8 OCT 1908
+2 PLAC Oak Grove, Ellis, Texas, USA
+1 DEAT
+2 DATE 3 MAR 1983
+2 PLAC Tyler, Smith, Texas, USA
+1 BURI
+2 DATE 4 MAR 1983
+2 PLAC Resthaven Memorial Park, Jacksonville, Texas, USA
+1 FAMC @F00485@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:57
+0 @I08775@ INDI
+1 NAME Mary Louise /Fullilove/
+2 GIVN Mary Louise
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 1905
+2 PLAC Oklahoma, USA
+1 FAMC @F00483@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:18
+0 @I08776@ INDI
+1 NAME Robert Lee /Fullilove/
+2 GIVN Robert Lee
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 7 OCT 1906
+2 PLAC Oklahoma, USA
+1 DEAT
+2 DATE 17 FEB 1980
+2 PLAC Perris, Riverside, California, USA
+1 BURI
+2 DATE 21 FEB 1980
+2 PLAC Perris Valley Cemetery, Perris, California, USA
+1 FAMC @F00483@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:21
+0 @I08777@ INDI
+1 NAME Woodrow /Fullilove/
+2 GIVN Woodrow
+2 SURN Fullilove
+1 SEX M
+1 FAMC @F00483@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:25
+0 @I08778@ INDI
+1 NAME Juanita E. /Fullilove/
+2 GIVN Juanita E.
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 30 APR 1911
+2 PLAC Texas, USA
+1 DEAT
+2 DATE 16 JUN 1996
+2 PLAC Santa Cruz County, California, USA
+1 FAMC @F00483@
+1 NOTE @N00462@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:15
+0 @I08779@ INDI
+1 NAME John Paul /Fullilove/
+2 GIVN John Paul
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1917
+1 FAMC @F00483@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:14
+0 @I08780@ INDI
+1 NAME Cecil W. /Fullilove/
+2 GIVN Cecil W.
+2 SURN Fullilove
+1 SEX M
+1 BIRT
+2 DATE 1919
+2 PLAC Arizona, USA
+1 FAMC @F00483@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:08
+0 @I08784@ INDI
+1 NAME Margaret Eliza /English/
+2 GIVN Margaret Eliza
+2 SURN English
+1 SEX F
+1 BIRT
+2 DATE ABT 1861
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE ABT 1900
+2 PLAC Ellis, Texas, USA
+1 FAMC @F03612@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:52
+0 @I08785@ INDI
+1 NAME Lena Rivers /English/
+2 GIVN Lena Rivers
+2 SURN English
+1 SEX F
+1 BIRT
+2 DATE 25 FEB 1863
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE 20 DEC 1940
+2 PLAC Littlefield, Lamb, Texas, USA
+1 FAMC @F03612@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:51
+0 @I08786@ INDI
+1 NAME Elizabeth Dixie /English/
+2 GIVN Elizabeth Dixie
+2 SURN English
+1 SEX F
+1 BIRT
+2 DATE SEP 1865
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE 22 FEB 1918
+2 PLAC Jefferson County, Texas, USA
+1 FAMC @F03612@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:51
+0 @I08787@ INDI
+1 NAME John Lauance /English/
+2 GIVN John Lauance
+2 SURN English
+1 SEX M
+1 BIRT
+2 DATE APR 1870
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE 14 MAR 1932
+2 PLAC Jefferson County, Texas, USA
+1 FAMC @F03612@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:51
+0 @I08788@ INDI
+1 NAME James Woodson /English/
+2 GIVN James Woodson
+2 SURN English
+1 SEX M
+1 BIRT
+2 DATE NOV 1872
+2 PLAC Hardin County, Kentucky, USA
+1 FAMC @F03612@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:51
+0 @I08789@ INDI
+1 NAME Addie Olia /English/
+2 GIVN Addie Olia
+2 SURN English
+1 SEX F
+1 BIRT
+2 DATE ABT 1858
+2 PLAC Hardin County, Kentucky, USA
+1 DEAT
+2 DATE 6 APR 1918
+2 PLAC Harris County, Texas, USA
+1 FAMC @F03612@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:51
+0 @I08797@ INDI
+1 NAME Emory Waldo /Trotter/
+2 GIVN Emory Waldo
+2 SURN Trotter
+1 SEX M
+1 BIRT
+2 DATE 7 APR 1902
+2 PLAC Whitewright, Grayson, Texas, USA
+1 DEAT
+2 DATE 26 JAN 1989
+2 PLAC Harlingan, Cameron, Texas, USA
+1 BURI
+2 DATE 30 JAN 1989
+2 PLAC Resthaven Cemetery, Lubbock, Texas, USA
+1 FAMC @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:14
+0 @I08798@ INDI
+1 NAME Carson Marrow /Trotter/
+2 GIVN Carson Marrow
+2 SURN Trotter
+1 SEX M
+1 BIRT
+2 DATE 12 DEC 1903
+2 PLAC Whitewright, Grayson, Texas, USA
+1 DEAT
+2 DATE 17 JUN 1965
+2 PLAC Lubbock, Lubbock, Texas, USA
+1 BURI
+2 DATE 19 JUN 1965
+2 PLAC Resthaven Cemetery, Lubbock, Texas, USA
+1 FAMC @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:13
+0 @I08799@ INDI
+1 NAME Royce R. /Trotter/
+2 GIVN Royce R.
+2 SURN Trotter
+1 SEX M
+1 BIRT
+2 DATE 29 JUN 1906
+2 PLAC Whitewright, Grayson, Texas, USA
+1 DEAT
+2 DATE 9 JUN 1990
+2 PLAC Escondido, Sandiego, California, USA
+1 BURI
+2 DATE 14 JUN 1990
+2 PLAC Pacific View Memorial Park, New Port, California, USA
+1 FAMC @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:15
+0 @I08800@ INDI
+1 NAME Fred /Trotter/
+2 GIVN Fred
+2 SURN Trotter
+1 SEX M
+1 BIRT
+2 DATE 28 OCT 1907
+2 PLAC Wichata Falls, Clay, Texas, USA
+1 DEAT
+2 DATE 18 FEB 1995
+2 PLAC Lubbock, Lubbock, Texas, USA
+1 BURI
+2 DATE 20 FEB 1995
+2 PLAC City of Lubbock Cemetery, Lubbock, Texas, USA
+1 FAMC @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:14
+0 @I08801@ INDI
+1 NAME Amotine Marie /Trotter/
+2 GIVN Amotine Marie
+2 SURN Trotter
+1 SEX F
+1 BIRT
+2 DATE 10 APR 1910
+2 PLAC Whitewright, Grayson, Texas, USA
+1 DEAT
+2 DATE 12 DEC 1989
+2 PLAC Lubbock, Lubbock, Texas, USA
+1 BURI
+2 DATE 14 DEC 1979
+2 PLAC Resthaven Cemetery, Lubbock, Texas, USA
+1 FAMC @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:13
+0 @I08802@ INDI
+1 NAME Genevieve /Trotter/
+2 GIVN Genevieve
+2 SURN Trotter
+1 SEX F
+1 BIRT
+2 DATE 24 OCT 1913
+2 PLAC Whitewright, Grayson, Texas, USA
+1 FAMC @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:14
+0 @I08803@ INDI
+1 NAME Hazel Lee /Trotter/
+2 GIVN Hazel Lee
+2 SURN Trotter
+1 SEX F
+1 BIRT
+2 DATE 28 FEB 1916
+2 PLAC Whitewright, Grayson, Texas, USA
+1 DEAT
+2 DATE 4 OCT 1978
+2 PLAC Seminole, Gaines, Texas, USA
+1 BURI
+2 DATE 6 OCT 1978
+2 PLAC Resthaven Cemetery, Lubbock, Texas, USA
+1 FAMC @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:14
+0 @I08804@ INDI
+1 NAME Dorset Bernard /Trotter/
+2 GIVN Dorset Bernard
+2 SURN Trotter
+1 SEX M
+1 BIRT
+2 DATE 9 AUG 1918
+2 PLAC Whitewright, Grayson, Texas, USA
+1 DEAT
+2 DATE 3 DEC 1989
+2 PLAC Orville, Butte, California, USA
+1 BURI
+2 DATE 7 DEC 1989
+2 PLAC Park Memorial Cemetery, Orville, California, USA
+1 FAMC @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:13
+0 @I08805@ INDI
+1 NAME Henry Grady /Trotter/
+2 GIVN Henry Grady
+2 SURN Trotter
+1 SEX M
+1 BIRT
+2 DATE 2 DEC 1922
+2 PLAC Lubbock, Lubbock, Texas, USA
+1 FAMC @F00486@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:14
+0 @I08873@ INDI
+1 NAME Emily /Hunt/
+2 GIVN Emily
+2 SURN Hunt
+1 SEX F
+1 FAMC @F00034@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:41
+0 @I08903@ INDI
+1 NAME  /Fullilove/
+2 SURN Fullilove
+1 SEX M
+1 FAMC @F02458@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:05
+1 NOTE Merged duplicate record @@I11105@@ into this one (clean-up, Nov 2026).
+1 FAMS @F04329@
+0 @I11104@ INDI
+1 NAME  //
+1 SEX F
+1 FAMS @F02458@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:16:58
+0 @I11650@ INDI
+1 NAME Claiborn /Vaughn/
+2 GIVN Claiborn
+2 SURN Vaughn
+1 SEX M
+1 DEAT
+2 PLAC Huntsville, Texas, USA
+1 FAMC @F00003@
+1 FAMS @F04473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:34
+0 @I11666@ INDI
+1 NAME Veinta /Glasgow/
+2 GIVN Veinta
+2 SURN Glasgow
+1 SEX F
+1 FAMC @F00491@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I11667@ INDI
+1 NAME Robert Edward /Glasgow/
+2 GIVN Robert Edward
+2 SURN Glasgow
+1 SEX M
+1 FAMC @F00491@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I11668@ INDI
+1 NAME Catherine Jewel /Glasgow/
+2 GIVN Catherine Jewel
+2 SURN Glasgow
+1 SEX F
+1 FAMC @F00491@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I11669@ INDI
+1 NAME Frank Lee /Glasgow/
+2 GIVN Frank Lee
+2 SURN Glasgow
+1 SEX M
+1 FAMC @F00491@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @I11773@ INDI
+1 NAME Mary /Fullilove/
+2 GIVN Mary
+2 SURN Fullilove
+1 SEX F
+1 FAMC @F04329@
+1 NOTE @N00617@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:17
+0 @I12374@ INDI
+1 NAME Persis /Garrett/
+2 GIVN Persis
+2 SURN Garrett
+1 SEX F
+1 FAMS @F03290@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:28
+0 @I12375@ INDI
+1 NAME Catherine /Arendell/
+2 GIVN Catherine
+2 SURN Arendell
+1 SEX F
+1 FAMC @F03290@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @I12441@ INDI
+1 NAME Richard /Arendell/
+2 GIVN Richard
+2 SURN Arendell
+1 SEX M
+1 BIRT
+2 DATE 5 JAN 1821
+1 FAMC @F02542@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @F00003@ FAM
+1 HUSB @I01252@
+1 WIFE @I00003@
+1 CHIL @I01241@
+1 CHIL @I11650@
+1 CHIL @I01172@
+1 CHIL @I01171@
+1 CHIL @I01168@
+1 CHIL @I02208@
+1 CHIL @I07992@
+1 CHIL @I01167@
+1 CHIL @I01169@
+1 CHIL @I01170@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @F00010@ FAM
+1 HUSB @I00025@
+1 WIFE @I00014@
+1 MARR
+2 DATE 4 JAN 1849
+2 PLAC Butler Co., Kentucky (per Jon Abbott)
+1 EVEN
+2 TYPE Marriage Fact
+2 PLAC Record #1 1810/1850 Original Pg 69, Butler Co., Kentucky
+1 EVEN
+2 TYPE Marriage Fact
+2 DATE 13 OCT 1887
+2 PLAC Married by John Brown (per Hazel Fullilove's Bible)
+1 CHIL @I01154@
+1 CHIL @I01162@
+1 CHIL @I01165@
+1 CHIL @I01155@
+1 CHIL @I01159@
+1 CHIL @I01161@
+1 CHIL @I05745@
+1 CHIL @I01157@
+1 CHIL @I05749@
+1 CHIL @I05744@
+1 CHIL @I01151@
+1 CHIL @I01156@
+1 CHIL @I01163@
+1 CHIL @I01230@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:14
+0 @F00022@ FAM
+1 HUSB @I00036@
+1 WIFE @I00047@
+1 MARR
+2 DATE 25 DEC 1871
+2 PLAC Grayson, Kentucky, USA
+1 EVEN
+2 TYPE Marriage Fact
+2 DATE 25 DEC 1871
+2 PLAC Married in Nolan Church in Grayson County, Kentucky, USA
+1 CHIL @I01142@
+1 CHIL @I01208@
+1 CHIL @I01139@
+1 CHIL @I01138@
+1 CHIL @I01132@
+1 CHIL @I01140@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:23
+0 @F00034@ FAM
+1 HUSB @I00058@
+1 WIFE @I00069@
+1 CHIL @I08873@
+1 CHIL @I00047@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:41
+0 @F00044@ FAM
+1 HUSB @I00080@
+1 WIFE @I00091@
+1 MARR
+2 DATE 3 NOV 1834
+2 PLAC Nelson County, Kentucky, USA
+1 EVEN
+2 TYPE Minister
+2 PLAC Jarvis P. McKay
+1 CHIL @I07994@
+1 CHIL @I08738@
+1 CHIL @I02753@
+1 CHIL @I00036@
+1 CHIL @I08737@
+1 CHIL @I08743@
+1 CHIL @I08740@
+1 CHIL @I08741@
+1 CHIL @I08742@
+1 CHIL @I05851@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:24
+0 @F00483@ FAM
+1 HUSB @I01132@
+1 WIFE @I08758@
+1 MARR
+2 DATE ABT 1905
+2 PLAC Oklahoma, USA
+1 CHIL @I08780@
+1 CHIL @I08779@
+1 CHIL @I08778@
+1 CHIL @I08775@
+1 CHIL @I08776@
+1 CHIL @I08777@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:25
+0 @F00485@ FAM
+1 HUSB @I08757@
+1 WIFE @I01138@
+1 MARR
+2 DATE ABT 1888
+2 PLAC Corsicania, Navarro, Texas, USA
+1 CHIL @I08764@
+1 CHIL @I08766@
+1 CHIL @I08765@
+1 CHIL @I08762@
+1 CHIL @I08767@
+1 CHIL @I08763@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:57
+0 @F00486@ FAM
+1 HUSB @I08694@
+1 WIFE @I01139@
+1 MARR
+2 DATE 24 APR 1901
+2 PLAC Whitesboro, Grayson, Texas, USA
+1 CHIL @I08801@
+1 CHIL @I08798@
+1 CHIL @I08804@
+1 CHIL @I08797@
+1 CHIL @I08800@
+1 CHIL @I08802@
+1 CHIL @I08803@
+1 CHIL @I08805@
+1 CHIL @I08799@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:15
+0 @F00488@ FAM
+1 HUSB @I01144@
+1 WIFE @I01143@
+1 MARR
+2 DATE 23 JUL 1906
+1 CHIL @I07831@
+1 CHIL @I02222@
+1 CHIL @I07830@
+1 CHIL @I02223@
+1 CHIL @I02225@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:13
+0 @F00489@ FAM
+1 HUSB @I01146@
+1 WIFE @I01145@
+1 MARR
+2 DATE 3 OCT 1907
+1 CHIL @I02231@
+1 CHIL @I02229@
+1 CHIL @I02233@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:28
+0 @F00490@ FAM
+1 HUSB @I01147@
+1 WIFE @I02228@
+1 MARR
+2 DATE 25 AUG 1938
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:52
+0 @F00491@ FAM
+1 HUSB @I01149@
+1 WIFE @I01148@
+1 MARR
+2 DATE 12 SEP 1912
+1 CHIL @I07835@
+1 CHIL @I11668@
+1 CHIL @I07841@
+1 CHIL @I11669@
+1 CHIL @I02227@
+1 CHIL @I07836@
+1 CHIL @I11667@
+1 CHIL @I11666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:51
+0 @F00492@ FAM
+1 HUSB @I07659@
+1 WIFE @I01151@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:33
+0 @F00493@ FAM
+1 HUSB @I07658@
+1 WIFE @I01151@
+1 MARR
+2 DATE 18 MAR 1870
+2 PLAC Butler, Kentucky, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:33
+0 @F00495@ FAM
+1 HUSB @I01155@
+1 WIFE @I07660@
+1 MARR
+2 DATE 10 SEP 1874
+2 PLAC Butler, Kentucky, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:17
+0 @F00496@ FAM
+1 HUSB @I08564@
+1 WIFE @I01156@
+1 CHIL @I08568@
+1 CHIL @I08566@
+1 CHIL @I08567@
+1 CHIL @I08565@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:20
+0 @F00497@ FAM
+1 HUSB @I01160@
+1 WIFE @I01158@
+1 CHIL @I05748@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @F00498@ FAM
+1 HUSB @I07664@
+1 WIFE @I01161@
+1 MARR
+2 DATE 24 DEC 1883
+2 PLAC Butler, Kentucky, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:33
+0 @F00499@ FAM
+1 HUSB @I07665@
+1 WIFE @I01163@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:33
+0 @F00500@ FAM
+1 HUSB @I01164@
+1 WIFE @I01175@
+1 MARR
+2 DATE 4 JUL 1939
+2 PLAC Sherman, Texas, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:58
+0 @F00502@ FAM
+1 WIFE @I01169@
+1 CHIL @I02199@
+1 CHIL @I02200@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @F00503@ FAM
+1 HUSB @I01171@
+1 CHIL @I02203@
+1 CHIL @I02204@
+1 CHIL @I02201@
+1 CHIL @I02202@
+1 CHIL @I02205@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:36
+0 @F00504@ FAM
+1 HUSB @I01172@
+1 CHIL @I02206@
+1 CHIL @I02207@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:35
+0 @F00521@ FAM
+1 HUSB @I01208@
+1 WIFE @I01219@
+1 MARR
+2 DATE 3 NOV 1912
+2 PLAC Ennis, Ellis, Texas, USA
+1 CHIL @I02184@
+1 CHIL @I02185@
+1 CHIL @I02186@
+1 CHIL @I02187@
+1 CHIL @I02188@
+1 CHIL @I02189@
+1 CHIL @I02190@
+1 CHIL @I02191@
+1 CHIL @I01175@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:10
+0 @F00527@ FAM
+1 HUSB @I01230@
+1 WIFE @I01241@
+1 MARR
+2 DATE 13 OCT 1887
+1 EVEN
+2 TYPE Marriage Fact
+2 DATE 13 OCT 1887
+2 PLAC Married by Rev. John Brown
+1 CHIL @I01143@
+1 CHIL @I01147@
+1 CHIL @I01219@
+1 CHIL @I01148@
+1 CHIL @I01145@
+1 CHIL @I01150@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:15
+0 @F00545@ FAM
+1 HUSB @I02146@
+1 WIFE @I01297@
+1 CHIL @I02578@
+1 CHIL @I05594@
+1 CHIL @I01324@
+1 CHIL @I07866@
+1 CHIL @I00080@
+1 CHIL @I07867@
+1 CHIL @I05877@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:25
+0 @F00879@ FAM
+1 HUSB @I02208@
+1 CHIL @I02217@
+1 CHIL @I02215@
+1 CHIL @I02212@
+1 CHIL @I02214@
+1 CHIL @I02210@
+1 CHIL @I02216@
+1 CHIL @I02213@
+1 CHIL @I02211@
+1 CHIL @I02209@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:36
+0 @F01014@ FAM
+1 HUSB @I02578@
+1 WIFE @I07865@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:20
+0 @F01015@ FAM
+1 HUSB @I02580@
+1 WIFE @I05754@
+1 CHIL @I02146@
+1 CHIL @I02584@
+1 CHIL @I02583@
+1 CHIL @I08076@
+1 CHIL @I05753@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:25
+0 @F01018@ FAM
+1 HUSB @I08068@
+1 WIFE @I02583@
+1 MARR
+2 DATE 1788
+2 PLAC Lunenburg County, Virginia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:58
+0 @F01021@ FAM
+1 HUSB @I02586@
+1 WIFE @I05594@
+1 MARR
+2 DATE 10 APR 1816
+1 CHIL @I05598@
+1 CHIL @I07857@
+1 CHIL @I07861@
+1 CHIL @I07860@
+1 CHIL @I07859@
+1 CHIL @I07858@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:19
+0 @F01105@ FAM
+1 HUSB @I02753@
+1 WIFE @I07995@
+1 MARR
+2 DATE 20 JUN 1867
+2 PLAC Kentucky, USA
+1 CHIL @I01325@
+1 CHIL @I08749@
+1 CHIL @I08750@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:17
+0 @F01106@ FAM
+1 HUSB @I02753@
+1 WIFE @I08748@
+1 MARR
+2 DATE 28 AUG 1877
+1 CHIL @I08753@
+1 CHIL @I08751@
+1 CHIL @I08752@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:11
+0 @F02457@ FAM
+1 HUSB @I05753@
+1 WIFE @I05608@
+1 CHIL @I02587@
+1 CHIL @I02585@
+1 CHIL @I02586@
+1 CHIL @I05693@
+1 CHIL @I05905@
+1 CHIL @I05906@
+1 CHIL @I05691@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:24
+0 @F02458@ FAM
+1 HUSB @I05609@
+1 WIFE @I11104@
+1 CHIL @I08903@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:05
+0 @F02465@ FAM
+1 HUSB @I07866@
+1 WIFE @I05617@
+1 MARR
+2 DATE 8 SEP 1831
+1 CHIL @I08025@
+1 CHIL @I08026@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:14
+0 @F02509@ FAM
+1 HUSB @I05877@
+1 WIFE @I05695@
+1 MARR
+2 DATE 10 JUN 1810
+2 PLAC Madison County, Kentucky, USA
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 CHIL @I05596@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:16
+0 @F02536@ FAM
+1 HUSB @I05738@
+1 WIFE @I05739@
+1 MARR
+2 DATE 28 APR 1831
+2 PLAC Mulenburo County, Kentucky, USA
+1 CHIL @I05842@
+1 CHIL @I05840@
+1 CHIL @I05839@
+1 CHIL @I07651@
+1 CHIL @I05838@
+1 CHIL @I05845@
+1 CHIL @I05844@
+1 CHIL @I07650@
+1 CHIL @I05841@
+1 CHIL @I05846@
+1 CHIL @I00014@
+1 CHIL @I07652@
+1 CHIL @I05843@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @F02537@ FAM
+1 HUSB @I05740@
+1 WIFE @I05741@
+1 CHIL @I05738@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @F02538@ FAM
+1 HUSB @I05742@
+1 WIFE @I05743@
+1 CHIL @I00025@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:13
+0 @F02539@ FAM
+1 HUSB @I07663@
+1 WIFE @I05744@
+1 MARR
+2 DATE 27 MAR 1875
+2 PLAC Butler, Kentucky, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:46:28
+0 @F02540@ FAM
+1 HUSB @I07662@
+1 WIFE @I05745@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:46:28
+0 @F02541@ FAM
+1 HUSB @I07661@
+1 WIFE @I05745@
+1 MARR
+2 DATE 9 JUL 1875
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:46:28
+0 @F02542@ FAM
+1 HUSB @I05746@
+1 WIFE @I05750@
+1 MARR
+2 DATE 13 MAY 1819
+2 PLAC Marriage Records #1 1810/1850
+1 CHIL @I05836@
+1 CHIL @I05751@
+1 CHIL @I12441@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @F02543@ FAM
+1 HUSB @I05748@
+1 WIFE @I05747@
+1 CHIL @I05740@
+1 CHIL @I05746@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @F02545@ FAM
+1 HUSB @I05755@
+1 WIFE @I05756@
+1 MARR
+2 DATE 1717
+2 PLAC Isle of Wight County, Virginia, USA
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 CHIL @I05830@
+1 CHIL @I05754@
+1 CHIL @I05833@
+1 CHIL @I05835@
+1 CHIL @I05831@
+1 CHIL @I05834@
+1 CHIL @I05832@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @F02546@ FAM
+1 HUSB @I05820@
+1 WIFE @I05757@
+1 MARR
+2 DATE ABT 1659
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 CHIL @I05755@
+1 CHIL @I05823@
+1 CHIL @I05826@
+1 CHIL @I05829@
+1 CHIL @I05824@
+1 CHIL @I05825@
+1 CHIL @I05827@
+1 CHIL @I05828@
+1 CHIL @I07142@
+1 CHIL @I07143@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @F02547@ FAM
+1 HUSB @I05758@
+1 CHIL @I05759@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:50
+0 @F02548@ FAM
+1 HUSB @I05759@
+1 WIFE @I05760@
+1 MARR
+2 DATE ABT 1192
+2 PLAC Lancashire, England
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 CHIL @I05761@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @F02550@ FAM
+1 HUSB @I05761@
+1 WIFE @I05762@
+1 MARR
+2 DATE ABT 1252
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+2 SOUR @S00018@
+3 DATA
+4 TEXT Date of Import: May 24, 1999
+1 CHIL @I05763@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:45
+0 @F02551@ FAM
+1 HUSB @I05763@
+1 WIFE @I05764@
+1 CHIL @I05765@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:46
+0 @F02552@ FAM
+1 HUSB @I05765@
+1 WIFE @I05766@
+1 CHIL @I05768@
+1 CHIL @I05770@
+1 CHIL @I05771@
+1 CHIL @I05773@
+1 CHIL @I05769@
+1 CHIL @I05767@
+1 CHIL @I05772@
+1 CHIL @I07135@
+1 CHIL @I07136@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:53
+0 @F02553@ FAM
+1 HUSB @I05769@
+1 WIFE @I05774@
+1 MARR
+2 PLAC Lancashire, England
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 CHIL @I05779@
+1 CHIL @I05777@
+1 CHIL @I05782@
+1 CHIL @I07138@
+1 CHIL @I07140@
+1 CHIL @I05778@
+1 CHIL @I05775@
+1 CHIL @I05776@
+1 CHIL @I05781@
+1 CHIL @I07137@
+1 CHIL @I07139@
+1 CHIL @I05780@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @F02554@ FAM
+1 HUSB @I05775@
+1 WIFE @I05783@
+1 CHIL @I05790@
+1 CHIL @I05789@
+1 CHIL @I05791@
+1 CHIL @I05787@
+1 CHIL @I05784@
+1 CHIL @I05786@
+1 CHIL @I05785@
+1 CHIL @I05788@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @F02555@ FAM
+1 HUSB @I05785@
+1 CHIL @I05792@
+1 CHIL @I05793@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @F02556@ FAM
+1 HUSB @I05793@
+1 WIFE @I05794@
+1 CHIL @I05795@
+1 CHIL @I05796@
+1 CHIL @I05797@
+1 CHIL @I05799@
+1 CHIL @I05800@
+1 CHIL @I05798@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @F02557@ FAM
+1 HUSB @I05795@
+1 CHIL @I05801@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @F02558@ FAM
+1 HUSB @I05801@
+1 WIFE @I05802@
+1 MARR
+2 DATE ABT 1580
+2 PLAC London, England
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 CHIL @I05804@
+1 CHIL @I05805@
+1 CHIL @I05807@
+1 CHIL @I05808@
+1 CHIL @I05806@
+1 CHIL @I05803@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:51
+0 @F02559@ FAM
+1 HUSB @I05806@
+1 WIFE @I05809@
+1 MARR
+2 DATE ABT 1610
+2 PLAC England
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 CHIL @I05815@
+1 CHIL @I05816@
+1 CHIL @I05812@
+1 CHIL @I05813@
+1 CHIL @I05810@
+1 CHIL @I05811@
+1 CHIL @I05817@
+1 CHIL @I05814@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:52
+0 @F02560@ FAM
+1 HUSB @I05811@
+1 WIFE @I05818@
+1 MARR
+2 DATE BEF 1638
+2 PLAC England
+2 SOUR @S00009@
+3 DATA
+4 TEXT Date of Import: May 19, 1999
+1 CHIL @I05820@
+1 CHIL @I05822@
+1 CHIL @I05821@
+1 CHIL @I05819@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:48
+0 @F02561@ FAM
+1 HUSB @I07653@
+1 WIFE @I05839@
+1 CHIL @I07668@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:28
+0 @F02562@ FAM
+1 HUSB @I05842@
+1 WIFE @I07654@
+1 CHIL @I07669@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @F02563@ FAM
+1 HUSB @I05844@
+1 WIFE @I07655@
+1 CHIL @I07670@
+1 CHIL @I07671@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @F02564@ FAM
+1 HUSB @I05845@
+1 WIFE @I07656@
+1 CHIL @I07674@
+1 CHIL @I07672@
+1 CHIL @I07673@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @F02566@ FAM
+1 HUSB @I05851@
+1 WIFE @I08744@
+1 MARR
+2 DATE 3 JUL 1867
+2 PLAC Hardin County, Kentucky, USA
+1 CHIL @I08760@
+1 CHIL @I08759@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:17
+0 @F03014@ FAM
+1 HUSB @I07144@
+1 CHIL @I05762@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:00
+0 @F03213@ FAM
+1 HUSB @I07657@
+1 WIFE @I07650@
+1 CHIL @I07677@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:28
+0 @F03287@ FAM
+1 HUSB @I07868@
+1 WIFE @I07867@
+1 MARR
+2 DATE 26 APR 1824
+1 CHIL @I07864@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:25
+0 @F03288@ FAM
+1 HUSB @I07871@
+1 WIFE @I07872@
+1 CHIL @I01160@
+1 CHIL @I07878@
+1 CHIL @I07873@
+1 CHIL @I07877@
+1 CHIL @I07876@
+1 CHIL @I07875@
+1 CHIL @I07879@
+1 CHIL @I07874@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:46
+0 @F03289@ FAM
+1 HUSB @I07873@
+1 WIFE @I07880@
+1 CHIL @I07881@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @F03290@ FAM
+1 HUSB @I07874@
+1 WIFE @I12374@
+1 CHIL @I12375@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:44
+0 @F03294@ FAM
+1 HUSB @I07885@
+1 WIFE @I07886@
+1 CHIL @I07890@
+1 CHIL @I07887@
+1 CHIL @I07889@
+1 CHIL @I07888@
+1 CHIL @I07891@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:59
+0 @F03295@ FAM
+1 HUSB @I07891@
+1 CHIL @I07871@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:45
+0 @F03296@ FAM
+1 HUSB @I07892@
+1 CHIL @I07885@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:59
+0 @F03297@ FAM
+1 HUSB @I07893@
+1 WIFE @I07894@
+1 CHIL @I07897@
+1 CHIL @I07902@
+1 CHIL @I07900@
+1 CHIL @I07898@
+1 CHIL @I07895@
+1 CHIL @I07901@
+1 CHIL @I07896@
+1 CHIL @I07892@
+1 CHIL @I07899@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:59
+0 @F03299@ FAM
+1 HUSB @I07907@
+1 WIFE @I07895@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:21
+0 @F03300@ FAM
+1 HUSB @I07908@
+1 WIFE @I07896@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:21
+0 @F03301@ FAM
+1 HUSB @I07909@
+1 WIFE @I07897@
+1 MARR
+2 DATE 1629
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:21
+0 @F03302@ FAM
+1 HUSB @I07910@
+1 WIFE @I07900@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:21
+0 @F03303@ FAM
+1 HUSB @I07911@
+1 WIFE @I07901@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:21
+0 @F03304@ FAM
+1 HUSB @I07912@
+1 WIFE @I07902@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:21
+0 @F03368@ FAM
+1 HUSB @I08077@
+1 WIFE @I08076@
+1 MARR
+2 DATE 1794
+2 PLAC Lunenburg County, Virginia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:23
+0 @F03369@ FAM
+1 HUSB @I08078@
+1 CHIL @I01297@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:43
+0 @F03611@ FAM
+1 HUSB @I08735@
+1 WIFE @I08736@
+1 CHIL @I00091@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:57
+0 @F03612@ FAM
+1 HUSB @I08739@
+1 WIFE @I08738@
+1 MARR
+2 DATE 4 JUN 1857
+2 PLAC Hardin County, Kentucky, USA
+1 CHIL @I08789@
+1 CHIL @I08786@
+1 CHIL @I08788@
+1 CHIL @I08787@
+1 CHIL @I08785@
+1 CHIL @I08784@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:52
+0 @F04329@ FAM
+1 HUSB @I08903@
+1 CHIL @I02580@
+1 CHIL @I11773@
+1 CHIL @I05610@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:24
+0 @F04473@ FAM
+1 HUSB @I11650@
+1 CHIL @I02196@
+1 CHIL @I02193@
+1 CHIL @I02195@
+1 CHIL @I02194@
+1 CHIL @I02197@
+1 CHIL @I02198@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:36
+0 @S00009@ SOUR
+1 TITL Lawrence_descendants.FTW
+1 NOTE @N27594@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:49:00
+0 @S00018@ SOUR
+1 TITL Wm_O_Fullilove_descendants.FTW
+1 NOTE @N27603@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:49:00
+0 @N00003@ NOTE Informatoin on Johnathan Fullilove, his wives, and his children provided by Hazel Wall and Nancy Trotter.
+0 @N00004@ NOTE Jenette Heidemann:
+1 CONT Had two sons who served in Civil War Confederate Army.
+1 CONT --------------------------------------
+1 CONT Madison Co., Kentucky Court Records 1789-1850
+1 CONT 1824: James L. Fullilove bought....tobacco factory on Tate's Creek.
+1 CONT --------------------------------------
+1 CONT Margaret Hartman:
+1 CONT "One of the Fulliloves ran the Valley View Ferry and one owned a large tobacco warehouse in the same area."
+1 CONT --------------------------------------
+1 CONT Compiler of information: Nancy Trotter, [address removed]
+1 CONT Sources for husband and wife: 1860-70-80 Kentucky Census, information from Martha Sutton, [address removed]; Nelson Co., Marriage Bonds 1832-34; William Fullilove, [address removed]
+1 CONT Sources for children: Jim Fullilove, [address removed]
+0 @N00005@ NOTE Nancy Trotter has that her surname was Gore.  Hazel (Fullilove) Wall has the name as Glasscock in the family Bible.  Could Henry Gore be Margaret's step father...?
+0 @N00094@ NOTE Information on Robert Fullilove provided by Nancy Trotter.
+0 @N00096@ NOTE There is a note to the death of a Venia Glasgow on 10 Jan 1924, but the family Bible gives no information on parentage.
+0 @N00097@ NOTE -----Original Message-----
+1 CONT From:	Craig Glasgow [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, May 02, 2000 9:35 PM
+1 CONT Subject:	Glasgow/Abbott
+1 CONT
+1 CONT I am sending you several emails to make it easier to download pics.
+1 CONT
+1 CONT These pictures are of :
+1 CONT
+1 CONT Iva Dimple Abbott, daughter of William M. Abbott.  Born in Butler County, KY on July 21, 1895 Died in Wichita County, TX on Feb.2,1950.
+1 CONT
+1 CONT Edward Buchanan Glasgow, Jr., father of my father. Born in Giles County, TN on Aug.22, 1883 Died in Wichita County, TX on Aug.15, 1968
+1 CONT
+1 CONT Children :
+1 CONT Hazel Marie Glasgow
+1 CONT Veinta Glasgow
+1 CONT Robert Edward Glasgow
+1 CONT Frank Lee Glasgow
+1 CONT Dorothy Elaine Glasgow
+1 CONT Catherine Jewel Glasgow
+1 CONT James William Glasgow
+1 CONT Billy Joe Glasgow
+1 CONT
+1 CONT If you want more information let me know. This is my connection to the Abbotts and Vaughns through Iva Dimple Abbott.
+1 CONT
+1 CONT Craig Glasgow
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Craig Glasgow [SMTP:[email removed]]
+1 CONT Sent:	Monday, October 30, 2000 11:33 PM
+1 CONT Subject:	3 Glasgows (single)
+1 CONT
+1 CONT These three children of Iva Dimple Abbott Glasgow were never married.
+1 CONT
+1 CONT James William Glasgow
+1 CONT Ventia Glasgow
+1 CONT Frank Lee Glasgow
+1 CONT
+1 CONT I am just beginning to do these photos and scans so any tips you might have, please pass them along. Will send more pics later. Will mail the census pages this week.  Where should I mail them ?
+1 CONT
+1 CONT Craig Glasgow
+0 @N00098@ NOTE Injuried in World War I (possibly head injury), and spent the rest of his life in a veterans home in Austin Texas.
+0 @N00101@ NOTE The family Bible indicates that the name was Augusta, but he is usually refered to as Freeman. Buried on the Georgetown Cem. near Pottsborro, Texas.
+1 CONT Baptist minister and itinerant carpenter.  He went to Baptist Theological Seminary in Ardmore Oklahoma, and pastored churches in Pilot Point Texas, Milburn Oklahoma, Wapanaka Oklahoma, Arkansas City Kansas, Winslow Arkansas, Dutch Mi
+2 CONC lls Arkansas, Vandervoort Arkansas, Bently Oklahoma.
+1 CONT Died in a car accident after spending the day bailing hay on Lonnie Taylor's farm in Boggy Depot.  Driving home with son Ron Wall when he was thrown from the car.  A.F. Wall died of extensive head injuries.  Ron Wall received a broke
+2 CONC n collar bone.
+1 CONT The following notes were found in the family Bible.
+1 CONT 1) Freeman Wall was licensed to preach on 11 Feb 1940 at Mount Pleasant Church Denison Texas. The paster was Bruce Hilbitt.
+1 CONT 2) Preached first sermon on 14 Feb 1940 at Mount Pleasant Church on "Jesus Christ and Him Crucified".
+1 CONT 3) Freeman Wall accepted call at Locust Baptist Chruch on 23 Aug 1940.
+1 CONT 4) Freeman Wall was ordained to preach at the Mount Pleasant Baptist Church at Denison Texas on 22 Sep 1940.
+1 CONT 5) Administered the Lord's Supper for the first time on 20 Oct 1940.
+1 CONT 6) Administered the Ordinance of Baptism for the first time on 17 Aug 1941.
+1 CONT 7) Called to Cedar Mills Baptist Church on 26 Jul 1942.
+1 CONT 8) Called to Rock Port Baptist Church on 27 Spe 1942.
+1 CONT 9) Called to Sister Grove Baptist Church in Jul 1943.
+0 @N00105@ NOTE I have attempted to copy spelling, grammar, and punctuation exactly - [submitter] Spencer. Letter from UNKNOWN FULLILOVE (related female) to John Henry FULLILOVE:
+1 CONT
+1 CONT January 1942 Jacksonville Texas
+1 CONT Mr. J. H. Fullilove Reveived your letter this Morning Fri. 16 Jan. 1942. I will ans. as well as I can your Request. Mother Told me she gave the Family Bible Our Fathers to Bob.  this is the record as I Remember it. Mary Ellen Hunt wa
+2 CONC s Married to Johnathan Lee Fullilove at Molin Chapel By a Cathiloc Priest, I don't Remember the name, in Edmonsom Co. Kentucky A. D. 1871. Mimmie Ann Fullilove Borned Feb 10, A. D. 1973. Mary Addie Fullilove Borned Aug 20 A. D. 18
+2 CONC 77. John Henry Fullilove Borned Dec. 20 A D. 1879. those are the birth dates of the three living children of our Mother and Father that was Born in Kentucky Grayson Co. I think Litchfield is the Co seit if you need more facts writ
+2 CONC e to Bob he may still have the Bible. Our Oldest Brother Vein Losance Died Before you was Born.
+0 @N00106@ NOTE -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Saturday, May 12, 2001 11:32 PM
+1 CONT Subject:	Abbotts at Sherman Cemetery
+1 CONT
+1 CONT My wife and I visited the West Hill Cemetery in Sherman, TX today. Its fairly large. After two hours we found William and Willie Abbott and the Fullilove family headstones. I took photos, so if you don't have them I will mail you a c
+2 CONC opy as I still don't have a scanner yet. Just let me know if you want a copy of the photos.
+1 CONT Keep in Touch ...
+1 CONT Craig Glasgow
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Sunday, May 13, 2001 2:11 PM
+1 CONT Subject:	RE: Abbotts at Sherman Cemetery
+1 CONT
+1 CONT I will try to mail them on Monday or Tuesday. William sr. is next to a McClure on end and then there is
+1 CONT a solid white head stone (in ground surrounded by a narrow cement border)and then the metal Marker for
+1 CONT Willie (William Jr.). Yes, I found Hettie's family on up 19th Street. William and Willie were buried on South end of 19th near B Avenue. I wonder who the white headstone is for as I could find no writing on it.
+1 CONT Craig Glasgow
+1 CONT
+1 CONT PS: My Dad & I have made contact (snail mail) with a lady that is related to him throught the Nancy Arendell line. She is to be moving to the Fort Worth area soon. Hope to get some more on the Abbott family from her.
+0 @N00107@ NOTE -----Original Message-----
+1 CONT From:	Craig Glasgow [SMTP:[email removed]]
+1 CONT Sent:	Sunday, April 30, 2000 8:50 PM
+1 CONT Subject:	RE: FW: Abbott Family
+1 CONT
+1 CONT James was my Dad's brother who was killed in Germany during WW II. I should have a picure of his Dad and Mother, Edward Buchanan Glasgow, Jr. and Iva Dimple Abbott ( daughter of William M. Abbott ). My parents went to Huntsville, Ken
+2 CONC tucky about 10 years ago and met Roy Vaughn and his wife. They took a lot of photos of the
+1 CONT tombstones and I believe most of the Vaughns in the 1900's used VAUGHN as the proper spelling of their name. Will try to get the photos scanned and send to you
+1 CONT this week.
+1 CONT Thanks
+1 CONT Craig Glasgow
+1 CONT
+1 CONT --------------------------------------------------------------------------------
+1 CONT From: Gib Wingard [mailto:[email removed]]
+1 CONT Sent: Sunday, June 03, 2007 1:34 PM
+1 CONT To: [email removed]; [email removed]
+1 CONT Subject: Vaughn Genealogy
+1 CONT
+1 CONT I found your information on Roots Web. I am a descendant of Lemuel Vaughn, James Marion Vaughn, Annie Vaughn. I have some research on the Vaughn family in Franklin Co., TN. Butler Co., KY., Bryan Co., Oklahoma and Ellis Co., Texas.
+1 CONT I have not been able to track Lemuel past his cemetery records in Butler Co., KY,  his land purchases and sales in Franklin Co., TN and his marriages in Williamson Co., TN. I would like to find his family in Virginia, do you have any
+2 CONC thing on them?
+1 CONT I will be pleased to exchange information with you.
+1 CONT Also, I show that Martha E. and Henry R. are Lemuel's children with Elizabeth Bragg. He married Elizabeth 14 Aug 1841 in Williamson Co., TN. and married Margaret A. Davis on 11 Nov 1851 in Williamson Co., TN. This would make Clayborn
+2 CONC  G. Vaughn his first child with Margaret
+0 @N00211@ NOTE From A. D. Miller:
+1 CONT
+1 CONT Revolutionary War pension number 31045.  In the spring to 1780 he served in Captain Joseph Billups' company and Colonel David Stokes' regiment.  Early in 1781, as a substitute for his brother William, he served three months in Captai
+2 CONC n Francis DeGraffenridges' regiment.  From August 1781, he serviced three months in Captain Thomas Jones' company, and was in the seige at Yorktown.
+1 CONT ------------------------------
+1 CONT Served in Revolutionary War in brother William's place.  Sister Nancy confirmed war service for pension.
+1 CONT ------------------------------
+1 CONT Moved to Madison Co., Kentucky by 1800.
+1 CONT ------------------------------
+1 CONT William and Ann Fitzgerald:
+1 CONT
+1 CONT 1800 tax lists of Kentucky shows: Anthony Fullilove, Ossemious Fullilove and William Fullilove, all in Madison Co. REVOLUTIONARY WAR SOLDIERS IN  KENTUCKY by Quisenberry lists Anthony Fullilove as applying for a pension from Madison 
+2 CONC Co. in 1832.  At that time he said he was 74 years old and had been a Private in the Virginia Line.
+1 CONT
+1 CONT The 1810 census of Madison Co., Kentucky shows: Oswald Fullilove, William Fullilove Jr., William Fullilove, John Fullilove and Anthony Fullilove.  We know that William Sr. and Anthony were brothers.  We also know that William had chi
+2 CONC ldren William Jr., John, Larkin, Elizabeth, and Orainer.  It is, therefore, suggested that the other Fulliloves such as Oswald, Allen, and James L. were all sons of Anthony.
+1 CONT
+1 CONT Madison Co., KY Court Records 1789-1850 (Order Books):
+1 CONT
+1 CONT 1816: a suit: Larkin Fullilove vs. George Shackleford. Later parties dropped suit by mutual consent.
+1 CONT 1816: a suit: Anthony Fullilove vs. Harrison Monday. Dismissed by mutual consent.
+0 @N00255@ NOTE Madison Co., Kentucky Court Records 1789-1850
+1 CONT
+1 CONT July 1822: James Fullilove presented his letters of administration in the estate of Allen Fullilove. Bond with William, Anthony and Fanny Fullilove.
+0 @N00257@ NOTE Lived in Lunewburg Co., Virginia during Revolutionary War.
+1 CONT
+1 CONT ----------------------------
+1 CONT William and Ann Fitzgerald:
+1 CONT
+1 CONT The Luenburg Co., Virginia census of 1782 lists Anthony and William Fullilove.  These two men probably came to Kentucky between 1790 and 1796, as the 1790 tax list of Kentucky does not list them and the first notice of William is in 
+2 CONC the 1796 Madison Co., Kentucky court records.
+1 CONT
+1 CONT Cumberland Parish, Lunenburg Co., Vestry Book lists:
+1 CONT 1763 - William Fullilove mentioned
+1 CONT 1768 - Anthony Fullilove mentioned
+1 CONT 1772 - Anthony and William Fullilove mentioned
+0 @N00258@ NOTE William and Ann Fitzgerald:
+1 CONT
+1 CONT Madison Co., KY Court Records 1789-1850 (Order Books)
+1 CONT
+1 CONT 1816: a suit: Larkin Fullilove vs. George Shackleford. Later parties dropped
+1 CONT suit by mutual consent.
+0 @N00259@ NOTE Later moved to Boone Co., Kentucky.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	James M. Newman [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, May 18, 1999 9:06 PM
+1 CONT Subject:	Fullilove
+1 CONT
+1 CONT ....What little I have on the Fullilove family came from the Boone County Public Library,  7425 U.S. 42, Florence, Kentucky.  They have a file folder on the family and I copied it several years back....
+1 CONT
+1 CONT --------------------------
+1 CONT From William and Ann Fitzgerald:
+1 CONT
+1 CONT ....These people were Baptist but later changed to the Presbyterian faith. Some of the family are buried in the Richwood Cemetery near the stone wall....
+1 CONT
+1 CONT ....Mrs. Charles Hoskins of Frankfort was helpful. She told her that John Fullilove and Susanna Bates was married in Grant County. She went to Williamstown and found a record of the marriage....
+1 CONT
+1 CONT ....Ben Roberts, who was the father of Ruth Roberts lived in a house at Mudlick or Hume. He lived near the old Fullilove home which is owned by a man named Kelly. The original house was a small log cell and the big house, now tumblin
+2 CONC g down, was built all around it. The house is located on a side road turning off Highway 42 and it sits high on a hill. This was the home of John Fullilove and he owned all the land around Hume and up the road to Salem Creek and t
+2 CONC o Salem Church all the way to Walton.
+1 CONT
+1 CONT The lady who owns the Florence Bus Stop said members of the family were buried in the Fullilove family graveyard which is located on a farm on Big Bone Road on the place where Krusie Johnson now lives. The farm is owned by Mrs. Richa
+2 CONC rdson, she is fixing it up to sell....
+1 CONT
+1 CONT --------------------------
+1 CONT On Monday, August 30, 1999 11:52 PM, Ed & Freda Bates [SMTP:[email removed]] wrote:
+1 CONT
+1 CONT Thank you for your research!  I have some additional data which I may or may not have given to you in the past. But first, I am extremely interested in that data from Ruth Fullilove Morris and William and Ann Fitzgerald regarding the
+2 CONC  Bates and Fullilove family coming from England in the 1600's on the ship Snow Maiden.  I would like VERY much to obtain the documentation source for that, so I may recover it.
+1 CONT
+1 CONT Further:  My John Bates who arrived in Boone County, ca 1809/10 had, at his deathbed, John Fullilove who attested to the fact that a doctor had administered to him just prior to his death.  This was in 1825.  However, prior to that t
+2 CONC ime, " JOHN FULLILOVE, an orphan living with JOhn Bates was bound to Thomas Layton to learn the art of Sadler, June/July Order Book 1819".  Why was that?  We recall that JAMES (I may have erronously said John) BATES, in Madison Co
+2 CONC unty, Ky gave permission for his daughter Susannah Bates to marry John Fullillove dated 16 Sept 1807.  I copied the original at the State Archives, Frankfort, Ky.  Also, I have a copy where James Bates gave permission for his daug
+2 CONC ther, Elizabeth Bates to marry William M. Fullilove, dated 20 June 1803.  Many believe that the John Fullilove (orphan) was the son of Elizabeth and William M. Fullilove.  Does anyone know?
+1 CONT
+1 CONT Further, in Boone County, Ky in the 1850 census there is John Fullilove and wife: Susan.  They showed child: Marion, 17 yrs, and Charlette Shyrock, 11, born in Kentucky.  It is noted that in the sale of property, after my John Bates 
+2 CONC died in 1825, one of the purchasers was a Shyrock, to wit:  Valentine Shyrock.  It is noted in your data, showing
+1 CONT children of JOhn Fullilove and Susannah Bates, Charlotte Fullilove and Elizabeth Fullillove who married Joseph Shyrock
+1 CONT in 1833.
+1 CONT
+1 CONT Further, there is a connection between "other" as yet firmly connected to my Bates' but pretty certain, and the NOEL family.  For example:  Martha Fullilove child of JOhn and Susannah Fullilove, married John B. Noell, in 1827.
+1 CONT
+1 CONT The NOel family is related by marriage to the Henshaw Bates family with connections with a Muffett/Moffett family and of course my John Bates married a Susannah Mussett (muffett) also.  All of these originated orignally in Essex Co. 
+2 CONC Va., in the 1600's.  Little Berry Noel purchased property from my John Bates' estate in Boone County, Ky also.
+1 CONT
+1 CONT Further, after the death of my John Bates, the widow Susannah and her children including my direct line Wiley Lloyd Bates, born in Boone County, Ky in 1810, removed to Rush County, Indiana, where the children (until her remarriage) w
+2 CONC ere placed under guardianship of a Jehu PERKINS.  I note that Susannah Fullilove and Crafton Tatum had a son, Gravet Tatum who married an Elizabeth Perkins.  I have a list of the Perkins family and will have to chase this out.
+1 CONT
+1 CONT Further, I often wondered where the name Wiley Lloyd Bates originated (born Boone County) to my JOhn Bates and I see that in 1818 James WILEY was appointed guardian of Betsy Fullilove, as well as others.
+1 CONT
+1 CONT So, I have other data in my records, but as we moved much is still in boxes.  But, thank everyone for their data.  It is appreciated.
+1 CONT
+1 CONT Best regards
+1 CONT
+1 CONT Sheriff-Coroner Ed Bryant Bates (retired)
+1 CONT [address removed]
+1 CONT
+1 CONT PS I'll mail a copy of this to Ruth Fullillove Morris at the address you gave.
+1 CONT
+1 CONT --------------------------
+1 CONT On Tuesday, May 18, 1999 10:59 AM, Ed & Freda Bates [SMTP:[email removed]] wrote:
+1 CONT
+1 CONT My John BATES and his wife Susannah (Mussett sometimes Muffett) were in Boone County, Ky from 1809-1825.  John Bates died in 1825 there.  When his estate was settled, it was noted that JOHN FULLILOVE was present and attested to the f
+2 CONC act the Doctor had been administering to John Bates.  Further investigation revealed that JOHN FULLILOVE's wife was SUSANNA BATES the daughter of JAMES BATES, a Rev. War soldier originally from Essex County, and later from Bedford
+2 CONC  Counties, Va.  He had signed for permission for her to marry JOHN FULLILOVE in Madison County, Ky.  Further, he also gave permission for his other daughter Elizabeth BATES to marry William FULLILOVE.  In Boone County, Ky prior to
+2 CONC  the death of JOhn Bates, he is listed in the county orders as having JOHN FULLILOVE, an infant in his home and caring for him. Others believe this is the son of WIlliam FULLILOVE and Elizabeth Bates Fullilove, although this is no
+2 CONC t confirmed.  Later, the courts caused this orphan JOHN FULLILOVE to be put out as an apprentice, over the objections of JOhn Bates and his wife.  There were a number of FULLILOVES in Boone County, Ky starting at least in 1820 e.g
+2 CONC . John Fulllilove and in 1830, Ben Fullilove, and in 1840, Larkin FULLERLOVE.  In the 1850 we find Benjamin Fullilove, farmer, 42 yrs of age, born in Ky, wife Emily, 39 Martha, Susan, Elizabeth, Benj. P. Robert L. and John W.   al
+2 CONC so a John Fulliolve aged 62 born in Va., with Marion 17, and a Charlette Shyrock, 11.  It is noted that a Shyrock had purchased property from the estate of John Bates when he died in 1825.  There is also a John Fullilove, 29 yrs.,
+2 CONC  wife: Mary, and child Ordiney, also a Benj. Simpson, with them.  A Larkin Fullilove, 28, with wife Elizabeth and a Margaret Sturgeon, 74 yrs of Pa.  (mother in law?) Marriages in Boone County, Ky involved others:  Henry FULLERLOV
+2 CONC E, &Mary FULLERLOVE 8 Sept 1831, BEN G. FULLILOVE and Emily NOEL, 14 Feb 1828, c. by father John Fullilove,   James W. Fullilove and Artemesia BLACK 23 June 1848, John FULLILOVE, JR. AND Mary Kennedy, 14 June 1844, Larkin FULLILOV
+2 CONC E and Elizabeth POWERS 4 Mar 1847.   I believe I have other data on the earlier origins of Fulllilove's but we moved and have a lost of our material stowed away.  I'll try to find it.  It is noted that the NOEL family/Fullilove/Ba
+2 CONC tes\family all have a lot of connection in Virginia and Ky.
+1 CONT
+1 CONT Sheriff-Coroner Ed Bryant Bates (retired)
+1 CONT [address removed]
+0 @N00260@ NOTE ---------------------------
+1 CONT "Remember The Raisin!" by G. Glenn Clift, Page 209
+1 CONT
+1 CONT "Captain WIlliam Kerley' s Company, 1st Rifle Regiment, August 15 - October 14, 1812.  Larkin Fullalove - Private."
+1 CONT
+1 CONT ---------------------------
+1 CONT Moved to Boone Co., Kentucky by 1830's.
+1 CONT
+1 CONT Had two sons who served in the Civil War Union Army.
+1 CONT
+1 CONT ---------------------------
+1 CONT Margaret Hartman:
+1 CONT
+1 CONT Boone County Death Statistics, October 1945, Volume 43, No. 145: Larkin
+1 CONT Fullilove, age 63, died April 14, 1856, married, farmer.
+0 @N00261@ NOTE James was a Private in the Virginia Confederate Cavalry, Co. E2, Woodward's Kentucky Cavalry.  In 1861, he was a private in Captain J. F. Overton's Company, and in 1862, he served in Captain John Crutcher's Company, Balch's 
+1 CONC Battalion.
+1 CONT ------------------------------
+1 CONT May have been a minister.  Tombstone says Rev.
+1 CONT ------------------------------
+1 CONT From William and Ann Fitzgerald:
+1 CONT ....There was a Fullilove preached at either Gunpowder or Middle Creek Church. They were Baptist but some joined the Presbyterians....
+0 @N00262@ NOTE 1788-1844 MARRIAGE RECORDS OF MADISON COUNTY, KENTUCKY (Transcribed and indexed alphabetically by Charlotte Ramsey)
+1 CONT
+1 CONT NAME			SPOUSE		PG	MO	DY	YR
+1 CONT Fullalove, Elizabeth	Williford, John	152	Jun	12	1824
+0 @N00263@ NOTE -----Original Message-----
+1 CONT From:	Dollye Puttbrese [SMTP:[email removed]]
+1 CONT Sent:	Friday, February 25, 2000 1:03 PM
+1 CONT Subject:	Fullilove
+1 CONT
+1 CONT [submitter], Lise Bohannon sent me some info. on Lewis B. Fullilove, Anthony's son.
+1 CONT
+1 CONT She says his marriage to Cordelia Head was in Montgomery Co. MO and that he is buried in Gregory Cemetery, Danville, Montgomery Co.MO.  I located the cemetery online but, he's not listed as buried there.  Lise said her info. came fro
+2 CONC m you.  I'm just wondering where you found it so I can look it up.  The marriage record I found for them was in KY.  I did find their son W. Creed was in Marion Co.MO 1870, but nothing on Lewis & Cordelia.
+1 CONT
+1 CONT Jenette has been great help, I think we're finally making some progress on Dulcena and Louisa Fullilove.  Do you know who Wilsey Fullilove is?  She's on the 1840 KY Census no males in the house but two females 5-10.  Is she Daniel's 
+2 CONC sibling which I find spelled Welty & Wittky on other documents?  Thanks, Dulcene puttbrese
+0 @N00265@ NOTE -----Original Message-----
+1 CONT From:	Ed & Freda Bates [SMTP:[email removed]]
+1 CONT Sent:	Wednesday, September 15, 1999 9:17 PM
+1 CONT Subject:	Wall
+1 CONT
+1 CONT ...according to the data you sent, some believe that Fullilove came from Huguenot origin in France to England to the Colonies, right?   In the LDS net I found a Frauncisci Fullaloue and Mariae, and Johannes Fullaloue. These people we
+2 CONC re born in 1600's in England, but sound French to me. Could these have been the "originators" of our Fulliloves?
+1 CONT Ed Bates
+1 CONT
+1 CONT --------------------------------------
+1 CONT Composit of accounts of Ruth (Fullilove) Morris ([address removed], Greensboro, NC); and William and Ann Fitzgerald:
+1 CONT
+1 CONT The Bates and Fullilove Families came from England in the 1600's on the ship the Snow Maiden.  The Snow Maiden sailed up the James River, and docked in a small river between Norfolk, Virginia and the North Carolina Coast.  There was 
+2 CONC a minister on board.
+1 CONT
+1 CONT --------------------------------------
+1 CONT Margaret Hartman:
+1 CONT "It is in the records of Southampton and Isle of Wright Counties that we first spy a Thomas Fullilove."
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	William J. Tatom [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, May 18, 1999 9:09 PM
+1 CONT Subject:	Fulliloves
+1 CONT
+1 CONT ....A Thomas Fullilove came form England to King William County, VA, about 1702.  Most of the records of the family (and mine) are lost because the King William Courthouse was destroyed during the Civil War.  Two of his sons or grand
+2 CONC sons, Anthony and William, were still living in King William County in 1760, when Anthony Jr. was born there.  The family moved to Lunenburg County by 1762, where they were neighbors of Benjamin Tatum and probably knew each other 
+2 CONC in King Willima County before they moved.  The Tatums and Fulliloves intermarried in King William and Lunenburg Counties of VA, in Orange Co., NC, and in Madison Co., KY....
+1 CONT
+1 CONT ....Have I been of any help or have I just muddied the waters more?  Let me know what you deduce from your information in conjucntion with mine.  You might check out my webpage:  www.rootsquest.com/~tatomwj/tatom.htm It has more info
+2 CONC rmation about the Tatums.  I still have more names to add.  It's a never ending task....
+1 CONT --------------------------------------
+1 CONT Unknown Fulliloves (From William and Ann Fitzgerald):
+1 CONT
+1 CONT 21 March 1889 George Slayback and Seena L. Fullilove  married at Richwood Mann in the County of Boone in the presence of Edward Fullilove and Eddie Slayback by Rev. J. W. Graybill, Minister of the Gospel.
+1 CONT
+1 CONT At Walton Cemetery is Geo M. Fullilove 1861-1921, Bertha M. Fullilove 1865-1939, Ed Fullilove 1865-1932, Nettie Fullilove 1869-1944, Benjamin Fullilove 1841-1904, Leah Fullilove 1847-1906. Nora m. Jake Reid, Ida m. Smith 1862-1922, C
+2 CONC arol, Maggie April 10, 1898, 21 years. Brother Albert Fullilove - Martha Craddock, Maggie (daughter).I have no evidence that this 'unknown' Fullilove is the son or grandson of Thomas Fullilove, I only suspect it.  Information on t
+2 CONC his line was provided by L. Anderson McLaney [[email removed]].
+1 CONT --------------------------------------
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Monday, May 08, 2000 1:15 PM
+1 CONT Subject:	Fullilove/Fullalove of SC
+1 CONT
+1 CONT Please visit FamilyHistory.com to view a recent reply to your message:
+1 CONT http://www.familyhistory.com/rd.asp?id=1496583
+1 CONT Message #29  Monday, May 08, 2000
+1 CONT Subject: Fullilove/Fullalove of SC
+1 CONT Posted by: Faith
+1 CONT Message: I am interested in Thomas Fullalove who married Alice Graham in SC in 1766. This is ALL the information I have. Any help will be appreciated.
+0 @N00283@ NOTE Madison Co., Kentucky Court Records 1789-1850
+1 CONT
+1 CONT October 1815: On the motion of William Fullilove, administration is granted him in the esteate of Osionees Foolenlove (Orsemus Fullilove) whereupon the said William took the necessary oath and entered bond for a penalty of $200. (Ord
+2 CONC er Book D)
+0 @N00284@ NOTE 1781-1843 MARRIAGE RECORDS OF MADISON COUNTY, KENTUCKY
+1 CONT (Transcribed and indexed alphabetically by Charlotte Ramsey and Pat Ramsey)
+1 CONT
+1 CONT NAME                    SPOUSE                          PG      MO      DY  YR
+1 CONT Philbert, Sewell (Fewell)-Fullilove, Alice              155     Aug     05  1824
+1 CONT Potter, Benjamin        Fullalove, Oraner               29      Dec     16  1803
+0 @N00287@ NOTE All the information on Willeford Arendell's children was supplied by Jonathan Abbott, [address removed], Blytheville, Arkansas 72316.  Jon's records indicate that the family may have appeared in the Kentucky census under the surn
+1 CONC ame Arnold.  Hazel (Fullilove) Wall's family Bible indicates Nancy's maiden surname was Arendell and not Arnold.
+0 @N00288@ NOTE Much of the information on Joseph Abbott's decendants was supplied by Jonathan Abbott, [address removed], Blytheville, Arkansas 72316.
+0 @N00289@ NOTE Much of the information on John Arendell's decendants was supplied by Jonathan Abbott, [address removed], Blytheville, Arkansas 72316.
+0 @N00290@ NOTE Moved to Madison Co., Kentucky by 1796.
+1 CONT
+1 CONT -----------------------
+1 CONT Madison Co., Kentucky Court Records 1789-1850
+1 CONT
+1 CONT May 3, 1796:  William Fullilove of Madison Co., KY purchased 25 achres of Clark Co., KY from David Hall. (Deed Book D, Page 120)
+1 CONT
+1 CONT November 7, 1797: Tavern Permit. On the motion of William Fullilove, he is permitted to keep "owninany" at this house in this county whereof he entered into bond conditioned as the same directs. (Order Book B)
+1 CONT
+1 CONT January 1, 1799: William Fullilove purchased 120 acres on Tate's Creek from Edward Williams. (Deed Book D, Page 535)
+1 CONT
+1 CONT April 1802: The tithes allotted William Fullilove work under him as surveyor of the road. (Order Book C)
+1 CONT
+1 CONT August 6, 1804: In the estate of William Fullilove Jr. deceased, William Fullilove Sr. gave his letters of administration.
+1 CONT
+1 CONT August 1804: William Fullilove appointed surveyor of waggon road now in use from mouth of Tate's Creek to the ford of the same - hands allotted him.
+1 CONT
+1 CONT May 5, 18xx: William Fullilove appointed county constable. (Order Book D)
+1 CONT
+1 CONT 1806: Sally Plowman was apprenticed to William Fullalove to learn the mysteries of the weaving and spinning trade.
+1 CONT
+1 CONT 1807: William Fullilove presented the estate letters in the estate of Anthony Fullilove, deceased.
+1 CONT
+1 CONT June 12, 1810: William Fullilove bought from William Munday 50 acres on the Kentucky River. (Deed Book L, Page 286)
+1 CONT
+1 CONT December 7, 1818: John and Susannah Fullilove of Boone Co., KY, Abner Hall and Elizabeth, Larkin Fullilove and Elizabeth of Madison Co., and Benjamin Potter and Grainer of Warren Co., KY sold to Crafton Tatum 97.5 acres on the Kentuc
+2 CONC ky River. The deed stated that the grantors were the legal heirs of Willaim Fullilove, deceased and that the land was in Madison Co., on the Kentucky River.
+0 @N00291@ NOTE Information on William Embry Fullilove, his wife, and children provided by Jim Fullilove, [address removed], and Nancy Trotter.
+0 @N00292@ NOTE -----Original Message-----
+1 CONT From:	Ed & Freda Bates [SMTP:[email removed]]
+1 CONT Sent:	Sunday, April 11, 1999 11:01 PM
+1 CONT Subject:	Fullilove
+1 CONT
+1 CONT I don't have any as listed, but can't help but feel that, since Fullilove (also Fullerlove as sometimes written in "olden" days) is such an unusual name, they must be connected.  Especially since Ky is involved.  Mine are connected t
+2 CONC o the Bates' through John Fullilove and Susannah Bates, dauighter of John Bates.  They married in Madison County, Ky and then were in Boone County, Ky.  Later, other of the same family lines were in Fayette  county, Ky and in Vall
+2 CONC ey View, Ky where one William T. Fullilove died in 1864.  A researcher of the Fullilove's is: Jenette Heideman, [address removed], Decatur, Ill. 62522-1359. I understand there was at least one Fullilove in Wallon Co. Ga. I'll ke
+2 CONC ep looking and if I find anything I'll get in touch with you right away. Good hunting!
+1 CONT Ed Bates [address removed]
+0 @N00354@ NOTE -----Original Message-----
+1 CONT From:	Craig Glasgow [SMTP:[email removed]]
+1 CONT Sent:	Sunday, April 30, 2000 8:50 PM
+1 CONT Subject:	RE: FW: Abbott Family
+1 CONT
+1 CONT James was my Dad's brother who was killed in Germany during WW II...
+0 @N00357@ NOTE From William and Ann Fitzgerald:
+1 CONT
+1 CONT The two brothers were Frank Fullilove.  Lula True.  They had three children Hale and George died when small. Churchill is living but I have lost contact with her. Tom died young. His moher was Artemecia Black. That is all I know. I g
+2 CONC et all tangled up with it.
+0 @N00359@ NOTE Madison Co., Kentucky Court Records 1789-1850
+1 CONT
+1 CONT July 1822: Fanny Fullilove, widow of Allen Fullilove, relinquished her right as administrator.
+0 @N00360@ NOTE Will of 1758 gives the names of the eight children listed.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, May 01, 2001 11:45 AM
+1 CONT Subject:	Richard Arendell and Elizabeth 1620
+1 CONT
+1 CONT Hi,  Thanks for the information on WorldConnect.  I am interested in your proof or is it just theory.  My proof goes back to Richard and Ellinor and the possibility of a Richard Arrindill that witnessed a will 1726, Maryland.  This h
+2 CONC as been a tough name to get the proof as I suspect records were lost during the Civil War.  I would also be interested  in your theory if you don't have proof.
+1 CONT Thanks, Theresa Arendell-Worrall
+0 @N00361@ NOTE -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Sunday, July 15, 2001 6:52 PM
+1 CONT Subject:	Arendell family
+1 CONT
+1 CONT Hi
+1 CONT I am a descendant of William Arendell/son of Richard Arendell who married Ellinor Reddick.  How far back does your family history go on the Arendell's? William married Persis Garrett and their daughter Catherine is my great/great/gre
+2 CONC at/great grandmother. She married James Arendell Hodges.
+1 CONT Thanks
+1 CONT Jane F.
+1 CONT [email removed]
+0 @N00364@ NOTE Arrived in James City Virginia on the ship Abigail from England.
+0 @N00365@ NOTE Suspected relationship.
+0 @N00366@ NOTE Suspected relationship.
+0 @N00367@ NOTE Count of the Holy Roman Empire 1595. 1st Baron of Wardour 1605.
+1 CONT
+1 CONT -------------------
+1 CONT http://www.english-heritage.org.uk/default.asp?wci=mainframe&URL1=default.asp%3FWCI%3DNode%26WCE%3D811%26document_from%3Dhttp%253A//www.english-heritage.org.uk/filestore/visitsevents/asp/visits/Details.asp%253FProperty_Id%253D298
+1 CONT Old Wardour Castle
+1 CONT Wiltshire
+1 CONT One of England?s most romantic castles, in a secluded lakeside setting Built in the late 14th century for John, fifth Lord Lovel, this unusual six-sided castle was unique in medieval English architecture. Not only was it a secure hou
+2 CONC se, it was also a luxurious residence, with multiple rooms for guests. Old Wardour was intended to impress visitors and guests with its builder?s wealth, taste and power. Badly damaged in the English Civil War, it was restored to 
+2 CONC the Arundell family who continued to maintain it as a ruin when they built New Wardour nearby in 1776. Its setting makes it one of England?s most romantic ruins. An audio tour brings the long history of this fascinating castle to 
+2 CONC life. There are occasional events at Old Wardour; please contact the site for details.
+1 CONT
+1 CONT -------------------
+1 CONT http://www.theheritagetrail.co.uk/castles/old%20wardour%20castle.htm
+1 CONT OLD WARDOUR CASTLE
+1 CONT These substantial castle ruins typify the 'romantic relic', being preserved as a landscape feature in the grounds of the palladian mansion built by the Arundells in the 1770s. Old Wardour Castle remains today in this idyllic setting 
+2 CONC beside a lake, and surrounded by the gentle Wiltshire countryside.
+1 CONT
+1 CONT Castles, traditionally thought of as powerful fortresses, were built primarily for protection until the 14th century, but from this time trends began to change. As more settled times were enjoyed, it was considered fashionable, rathe
+2 CONC r than necessary, to build a castle along the lines of a comfortable residence with the means to provide lavish entertaining and accommodation for guests. Therefore, in 1393 Lord Lovel was granted a licence to crenellate his house
+2 CONC  and, with the help of a great medieval architect, began to create the unique design of Old Wardour Castle. As a veteran of the Hundred Years War, Lord Lovel may have been inspired by the chateaux in France, but certainly his cast
+2 CONC le was unparalleled in the whole of England. Based on a hexagonal plan, Old Wardour has flanking towers to the entrance, and a small hexagonal courtyard in the centre of the building containing a well.
+1 CONT
+1 CONT Despite its ruinous state today, it is apparent that no expense was spared in building this splendid castle. The high quality workmanship and excellent masonry, using locally quarried Tisbury greensand, are still very much in evidenc
+2 CONC e. On the first floor, above the entrance (Keep), there was a particularly grand rectangular hall, with a doorway leading into the Lord's private apartments adjacent to the North Tower. Later modifications to the North Tower have 
+2 CONC made it difficult to identify the original use of the small chamber at first floor level, but some evidence suggests it may have been a chapel. At the eastern end of the hall was the grand staircase, and the ranges beyond containe
+2 CONC d the service quarters and the kitchen. Old Wardour Castle must have provided Lord Lovel with the comfort and security he was looking to enjoy in his retirement. But turbulent times, and changing fortunes, led to the eventual demi
+2 CONC se of the old Lord's dream home.
+1 CONT
+1 CONT When Lovel's great grandson lost the family's estate in 1460, there followed a rapid succession of owners and tenants until it was eventually purchased by Sir Matthew Arundell in 1570. At this time Old Wardour Castle received an Eliz
+2 CONC abethan 'makeover', with much remodelling and modernisation being undertaken. Following many skirmishes between the Royalists and the Parliamentarians during the Civil War, and a four-month long bombardment, the old castle suffere
+2 CONC d severe damage. Despite additional fortifications being employed at the castle throughout these difficult times, it was virtually destroyed, and later abandoned.
+1 CONT
+1 CONT -------------------
+1 CONT http://www.castlexplorer.co.uk/england/old-wardour/old-wardour.php
+1 CONT Old Wardour, Tisbury, Salisbury, Wiltshire, SP3 6RP English Heritage
+1 CONT
+1 CONT Old Wardour Castle was built at the end of the 14th century for John, the 5th Lord Lovel. It was built at a time when large, baronial houses were being constructed across the country, with more emphasis on style and comfort than on d
+2 CONC efence. The hexagonal structure was probably influenced by contemporary French design. The Lovel's supported the Lancastrian cause in the War of the Roses and as a result had their estates confiscated when Edward of York defeated 
+2 CONC the Lancastrians and became king in 1461.
+1 CONT
+1 CONT In 1547 the castle was sold to Sir Thomas Arundell of Lanherne. The castle was confiscated when Sir Thomas was executed for treason in 1552, but was later acquired by his son, Sir Matthew Arundell, in 1570. By this time the house wou
+2 CONC ld have seemed old fashioned and uncomfortable by the standards of the day and Sir Matthew set about refurbishing the property. Doorways were redesigned and windows enlarged to let in more light; a new gallery was added and the ho
+2 CONC use was decorated and furnished to a very high standard.
+1 CONT
+1 CONT During the Civil War (1642-48) the Arundell's were loyal to the king. In May 1643 the castle was attacked by Sir Edward Hungerford, a Parliamentarian commander, and after a short siege the castle was surrendered to him. In December, 
+2 CONC Henry Arundell led a Royalist counter-siege. Whether by design or misfortune, gunpowder mines laid in a drainage tunnel beneath the castle produced an explosion powerful enough to cause a large part of the castle to collapse. The 
+2 CONC damage was deemed as beyond repair and the ruined castle would later become the focal point of the landscaped grounds of the new house built at Wardour.
+1 CONT
+1 CONT -------------------
+1 CONT http://www.touruk.co.uk/castles/castle_Old_Wardour.htm
+1 CONT The castle was built in 1393 by John, 5th Lord Lovel, a veteran of the Hundred Years War.
+1 CONT On returning from fighting in France he was given a licence to crenellate his home.   He built his castle on a new site but the situation was secluded rather than strategic, more suited to peaceful retirement.
+1 CONT
+1 CONT The outer curtain wall was hexagonal with a gatehouse to the north.  The bailey and castle were also hexagonal. The castle had two flanking towers and the buildings around the inner courtyard reflected the outer symmetry.
+1 CONT
+1 CONT His family remained in the castle for only 60 years until, on the accession of Edward IV, as Lancastrians they forfeited their property.
+1 CONT
+1 CONT The castle passed through a succession of owners and in 1570 it was bought by Sir Matthew Arudell.   He began a major reconstruction and employed the architect Robert Smythson who previously worked on Longleat.  The narrow medieval w
+2 CONC indows were replaced with large Gothic ones.  The portcullis was removed and columns were built around the entrance.   The end result was a combination of the Renaissance imposed a Gothic tradition.
+1 CONT
+1 CONT The Arundell family were Royalists and in 1643 the Parliamentarian leader Sir Thomas Hungerford besieged the castle.  The Roundheads took the castle but six months later  Sir Matthew's son besieged the castle determined to recover hi
+2 CONC s family property.  The Parliamentarians finally surrendered but only after severe damage to the south-west of the castle.  At the end of the Civil War Parliamentary action caused the rest of the damage to the castle.
+1 CONT
+1 CONT The castle was never repaired and the Arundells built a smaller house on the south side of the outer wall.
+1 CONT
+1 CONT A scheme to reconstruct the castle was rejected in 1756 and the then Lord Arundell built a new house of huge proportions to the north-west which is now known as Wardour Castle.  Old Wardour became a romantic relic in the grounds of t
+2 CONC he new house, and was used to film Robin Hood Prince of Thieves.
+1 CONT
+1 CONT -------------------
+1 CONT http://privatewww.essex.ac.uk/~alan/Arundell/history.html
+1 CONT The History of Thomas Arundell of Wardour
+1 CONT Thomas Arundell of Wardour was born circa 1560 into an ancient Anglo-Norman family. At a young age, with the consent of Queen Elizabeth and with her letters of recommendation to the Emperor he went as a volunteer in the Imperial army
+2 CONC  to fight the Turks. For his conspicuous gallantry in those wars he earned the soubriquet THE VALIANT. At the battle of GRAN in Hungary 1595 he captured a standard from the Turks with his own hands.  The Emperor Rudolph II thereup
+2 CONC on created him, by a unique and remarkable Imperial decree dated the 14th of December 1595,  COUNT of the HOLY ROMAN EMPIRE
+1 CONT
+1 CONT -------------------
+1 CONT http://privatewww.essex.ac.uk/~alan/Arundell/decree.html
+1 CONT The Imperial Decree
+1 CONT The Imperial decree 14th December 1595 made the honour descendable to
+1 CONT "All and each of the grantees children, heirs, posterity, and descendants of either sex, born or to be born, for ever."
+1 CONT Under the terms of this unique document anyone legally descended from Thomas Arundell is a Count or Countess of the Holy Roman Empire.
+1 CONT You could be an heir. There are many families in Europe, the U.S.A., Canada, Australia and New Zealand who can claim descent from Thomas Arundell and can legally claim to be a COUNT or COUNTESS and be entitled to a family COAT OF ARM
+2 CONC S.
+1 CONT
+1 CONT -------------------
+1 CONT http://www.zip.com.au/~lnbdds/home/arundell.htm
+1 CONT Counts and Countesses of The Holy Roman Empire - descendants of Thomas Arundell of Wardour
+1 CONT Thomas Arundell of Wardour was born circa 1560 into an ancient Anglo-Norman family.
+1 CONT
+1 CONT He was a Catholic who, at a young age, with the consent of Queen Elizabeth and with her letters of recommendation to the Emperor went as a volunteer in the Imperial army to fight the Turks.
+1 CONT
+1 CONT For his conspicuous gallantry in those wars he earned the soubriquet The Valiant. At the battle of Gran in Hungary (1595) he captured a standard from the Turks with his own hands. During the battle the standard was flown from a high 
+2 CONC water tower where it could be seen by the entire Turkish army. Arundell fought his way through a storm of arrows to the tower, climbed the ladder, defeated the guards and cast down the standard - whereupon the Turkish army turned 
+2 CONC and fled.
+1 CONT
+1 CONT The Emperor Rudolph II created him, by unique and remarkable Imperial Decree, Count of The Holy Roman Empire.
+1 CONT
+1 CONT The Imperial Decree
+1 CONT The Imperial Decree of 14th December 1595 made the honour hereditary - to all and each of the grantee's children, heirs, posterity, and descendants of either sex, born or to be born, for ever.
+1 CONT Under the terms of this unique document, anyone legally descended from Thomas Arundell is therefore a Count or Countess of the Holy Roman Empire and is entitled to a family Coat of Arms.
+1 CONT
+1 CONT The original document is held by the College of Arms, Queen Victoria Street in London.
+1 CONT
+1 CONT The terms of the Decree were recognised by James 1st on May 4th 1605 on the creation of the Barony of Arundell of Wardour.
+1 CONT
+1 CONT Existing families are recognised as Counts and Countesses of The Holy Roman Empire by virtue of their female descent from Thomas Arundell of Wardour.
+0 @N00368@ NOTE Died in infancy.
+0 @N00369@ NOTE Died in infancy.
+0 @N00378@ NOTE William and Ann Fitzgerald:
+1 CONT
+1 CONT Old Salem Predestinarian Baptist Church Cemetery, Walton, KY
+1 CONT Josephine, d. 22 may 1886
+1 CONT Henry, d. 1904
+1 CONT Kirby, d. 1888
+1 CONT Berrilla, d. 6 may 1874
+1 CONT R. L., d. 1908
+0 @N00390@ NOTE The children and misfortune attributed to Sarah (Barnes/Oxford) Fullilove may belong to Sally (Fullilove) Wells.  I chose Sarah Barnes/Oxford over Sally Fullilove as I believe the court records would reflect the married, and
+1 CONC  not maiden, name.
+0 @N00391@ NOTE From Jenette Heidemann:
+1 CONT Robert and Sally (Fullilove) Wells were in Madison Co., Kentucky by 1800 as he is bondsman for the marriage of Francis Fullilove and John Millican.  Robert and Sally Wells moved on to Washington Co., Kentucky and then to Nelson Co., 
+2 CONC Kentucky.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Wednesday, June 28, 2000 5:37 AM
+1 CONT Subject:	Re: Robert Wells/Fullilove
+1 CONT
+1 CONT ...Robert Wells son of David Wells son of William Wells Jr son of William Wells Sr.
+1 CONT
+1 CONT c. 1764    Born Dinwiddie County, VA
+1 CONT
+1 CONT 1783  age 19 Lunenburg County, VA Tithe as single 16-21 with father David Wells
+1 CONT
+1 CONT 1784  age 20 Listed as Bob Wells in Lunenburg County VA Personal Property then moved to Mecklenburg County VA
+1 CONT
+1 CONT 1787  age 23 Mecklenburg County Personal Property Tax List
+1 CONT
+1 CONT 1788  age 24 married Jane Colley October 13, 1788 father Edward Colley neighbor of David Wells family in Mecklenburg County, VA  Transcribed by some as Robert Wills.  The Marriage License Bonds of Mecklenburg County, Virginia from 17
+2 CONC 65 to 1810 page 55 Wills, Robert & Jane Colley, 12 Oct. 1788, Edward Colley sec.
+1 CONT
+1 CONT By 1794 1st wife Jane Colley dead
+1 CONT
+1 CONT 1794  age 30 married Sally W. Fullilove Lunenburg County, VA Will Book 4 page 107 Minister's return by Rev James Shelburne.
+1 CONT
+1 CONT 1798 age 34 in will of father David Wells Sr. Mecklenburg County, VA Will Bok 4 p. 93
+1 CONT
+1 CONT 1800  age 36 August 12, 1800 Census Madison County, KY  In Madison Co. KY with Peter Ragsdale; Anthony, Ossemious, & William Fullilove; and John, Abraham,( jr & sr,) and Matthew Hawkins on August 12, 1800
+1 CONT
+1 CONT 1800 he signs for marriage of  Frances Fullilove and John Millican in Madison Co KY
+1 CONT
+1 CONT 1803 age 39 Washington County KY Tax List Order Book 1 Jury Duty
+1 CONT
+1 CONT 1805  age 41 Washington County, KY Tax List
+1 CONT
+1 CONT 1806  age 42 Washington County, KY Tax List
+1 CONT
+1 CONT 1808  age 44 Washington County, KY Tax List
+1 CONT
+1 CONT 1809 age 45 Washington County, KY Tax List and Jury Duty Order Book 1
+1 CONT
+1 CONT 1810  age 46 Census Washington Co KY pg 340 Males 1 0-10, 2 16-25, 1 over 45. Females     3 0-10, 2 10-16, 1 26-45.  Apparently 3 sons, 5 daughters  Also listed are his brothers, James p. 335 and Elijah p 334.  Apparently, he brought
+2 CONC  2 sons from his 1st marriage(1788-1794) to KY with him and left 2 behind in Virginia with the unmarried Colley aunts.
+1 CONT
+1 CONT 1812  age 48 Washington County, KY Tax List owning 2 horses
+1 CONT
+1 CONT 1813  age 49 Washington County, KY Order Book 1 Jury Duty
+1 CONT
+1 CONT 1813  age 49 Washington County, KY Tax List
+1 CONT
+1 CONT 1813  age 49 signed for marriage of his daughter Susannah to Shepherd Swinney Washington County, KY  Book 1 page 129
+1 CONT
+1 CONT 1814  age 50 Washington County, KY Tax List
+1 CONT
+1 CONT 1817  age 53 signed for marriage of his daughter Nancy to John Bush.  Marriage by Pirtle Washington County, KY Marriage Book
+1 CONT
+1 CONT 1818  age 54 son Berry married Elizabeth Thorp.  Marriage by Pirtle.
+1 CONT
+1 CONT 1820  age 56 Census Nelson Co Ky Males 3 under 10, 1 26-45, 1 over 45.  Females 3 10-16, 1 16-25, 1 26-45. Page 52, not indexed.  Berry Wells and wife Elizabeth Thorp may be the two younger adults listed in the house perhaps helping 
+2 CONC to take care of the     younger children.  Apparently Robert's second wife Sally Fullilove has died.
+1 CONT
+1 CONT 1824 age 60 Washington County, KY Tax List Listed as Robert Wills on page 78 with Berry  Wells page 77
+1 CONT
+1 CONT 1827 age 63 Henry Gore's Delinquent Tax Levies in Nelson Co. KY lists Robert Wells as not found
+1 CONT
+1 CONT 1828 age 64 Green Duncan's List of Delinquent Tithables for Nelson Co. KY lists Robert (and not related Benjamin Wells son of Abraham of PA) moved to Washington Co. KY --    from Nelson County Genealogist Spring 1992, p 43.
+1 CONT
+1 CONT 1828  age 64 Washington County Tax List listed as Robert Wills with Beryman Wells on page 71
+1 CONT
+1 CONT 1829  age 65 Nelson County, KY Tax List with Berry Wells page 36
+1 CONT
+1 CONT 1829 age 65 signed for Marriage of his daughter Sarah Jane Wells to Isaac Watson in Nelson County, KY Marriage Book
+1 CONT
+1 CONT 1830 age 66 Census Nelson Co KY Males 1 under 5, 1 10-15, 1 60-70.  Females 1 under 5, 1 30-40, 1 60-70. Listed on page 130 with Berry Wells on page 127.
+1 CONT
+1 CONT 1830 age 66 Henry Gore's List of Delinquent Tax Levies for 1830 lists Robert Wells with no   property and Berry Wells with 1 levy in Washington County, KY. -- from Nelson  County Genealogist Winter   1993, p. 27
+1 CONT
+1 CONT 1830  age 66 Nelson County, KY Tax List Living on Beech Fork Water Course on page 75 with Berry Wells.
+1 CONT
+1 CONT 1831  age 67 Nelson County, KY Tax List with Berry Wells
+1 CONT
+1 CONT 1832  age 68 Voted in Bloomfield, Nelson County, KY
+1 CONT
+1 CONT April 8, 1833 age 69 Nelson Co KY Guardian Bonds pg. 37 Guardian Robert Wells for William Sweeny orphan of Shepherd Sweeny.
+1 CONT
+1 CONT 1836  age 72 Voted in Bloomfield, Nelson County, KY
+1 CONT
+1 CONT 1837  age 73 Voted in Bloomfield, Nelson County, KY
+1 CONT
+1 CONT 1839  age 75 Voted in Bloomfield, Nelson County, KY.
+1 CONT
+1 CONT 1840 age 76 Census Nelson Co. KY Males 1 70-80. Females 1 60-70.  Living next to Susan(nah) Wells Swinney p. 49 who was 30-40 with Males 1 10-15, 1 20-30 & Females 1 under 5, 1 15-20, 1 20-20.
+1 CONT
+1 CONT June 22, 1846 age 82 signed bond for marriage of William Roby and Sarah Burk in Nelson   Co KY
+1 CONT
+1 CONT I do have alot of Fullilove information, but this is what I have that specifically pertains to Sarah (Sally) Fullilove dau of Anthony Fullilove.  I also have information on their children...
+1 CONT
+1 CONT Thanks.               Barbara Wells Sarudy
+0 @N00448@ NOTE -----Original Message-----
+1 CONT From:	Mike Jones [SMTP:[email removed]]
+1 CONT Sent:	Saturday, August 07, 1999 9:35 PM
+1 CONT Subject:	Mary Jane Abbott Compton
+1 CONT
+1 CONT William Thomas Compton born 1844 and died Dec. 13,1932. Mary Jane Abbott born April 15,1855 and  died April 19,1927. They are both buried at Peave Cemetery near Jansonville, Indiana. Children of William and Mary: Samuel, Lizzie, Phil
+2 CONC lip and Dora. They both have a grave stone.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Friday, June 09, 2000 10:49 PM
+1 CONT Subject:	your information
+1 CONT
+1 CONT I believe I sent you an email about this once before. It concerns William Thomas Compton and his spouse you have listed for him. as I informed you before Mary Jane Abbott was not his first wife and the children he had by her are not 
+2 CONC his first children either. Some of these things I do have decimation on and can send you a copy if you like. However I would like to know where your information came from as it may help me find some things I don't know about my fa
+2 CONC mily. Apparently William was quite a ladies man back in his day. he was married first to Emily Sarvice and by her he had Mary pierce, Barney, Jacob, Felix, and Eva. we quite a mixed up family. i can send you a copy of the marriage
+2 CONC  license which i got from the vigor county library micro film files. i can also send obit notices for Jacob and Felix. please let me know. thank you. also the peave cemetery is near jasonville in not the town listed. i can send th
+2 CONC e location of that too if you like. thank you again.
+0 @N00457@ NOTE Information compiled by Nancy Trotter from the Family Bible of Fred Trotter and Marriage License Book, Volume Q, Grayson Co., Texas.
+0 @N00458@ NOTE ----- Original Message -----
+1 CONT From: [email removed]
+1 CONT Sent: Tuesday, April 23, 2002 7:01 PM
+1 CONT Subject: Spencer/Gore family
+1 CONT
+1 CONT Hi,
+1 CONT I saw your information on Rootsweb, and believe that Ann Glasscock & Henry (Harry) Gore had a grandson by the name of Gee (George) Gore Spencer.  Gee was not raised by his parents and was living with the Thomas family at the same tim
+2 CONC e Ann was.  In my KY marriage record book it lists the marriage of Harry Gore and Ann Glasscock DEC 21, 1810 by Dan'l Walker.  Do you have any information about Gee or George?  Or of the Thomas family and how they connect to the G
+2 CONC ore family?  Serena Thomas was Gee's mother.  Gee was born in 1857.  Would love to share information!  E-mail me at  [email removed]
+1 CONT Kathleen
+0 @N00459@ NOTE Information on Thomas English provided by Nancy Trotter.
+0 @N00460@ NOTE 1900 and 1920 Indiana census shows Julia living with son James H. Fullilove.
+0 @N00461@ NOTE Information on John Evans, his wife and children provided by Nancy Trotter.
+0 @N00462@ NOTE -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Saturday, January 27, 2001 1:46 PM
+1 CONT Subject:	Juanita Fullilove genealogy
+1 CONT
+1 CONT Hi [submitter],
+1 CONT
+1 CONT My sister called me with a couple answers on Juanita's family.  Really not much as her husband, who is not in good health, does not remember very much.  That is sad.
+1 CONT
+1 CONT His step father's name and Juanita's second husband was Earl Dodson, b 1 Jul 1913, OK.  died 31 Jan 1970, Santa Cruz Co, CA.  Social Security No:  XXX-XX-XXXX.  He was married previously with issue.  One daughter was Patricia Dodson.
+2 CONC   Picked up info on the Dodson family on the RootsWeb WorldConnect by a John Cooper,  [email removed] (if you are interested).
+1 CONT
+1 CONT Juanita Fullilove and Robert Eugene Banta had only one child, Alvin Eugene Banta. Alvin has been married three times.  (1) Jeraldine Paterson:  issue one son:  Alvin Eugene Banta, Jr.  b 5 July 1969, Monterey, CA. (2)  Edith ________
+2 CONC ,  no issue (3)  Sandra May Williams,  this was also her third marriage.  No issue.  (my sister).
+1 CONT
+1 CONT What info I could get was that Alvin's father also remarried and had at least one daughter, Peggy Jo Banta.
+1 CONT
+1 CONT This probably is not much help to you, but if I got the info correct, this is all Alvin could remember.
+1 CONT
+1 CONT Good luck to you and again, Thank you for the Gedcom file.
+1 CONT
+1 CONT Bonnie Williams Russell
+0 @N00617@ NOTE On Sunday, November 14, 1999 5:42 PM, Mollie B. [SMTP:[email removed]] wrote:
+1 CONT
+1 CONT I'll print out the information you sent to me.  Many thanks.  The only solid info I have is as follows:  Thomas Fullilove was living in King William Co., Va in 1702 and 1704.  I'm not certain about Anthony Fullilove's parentage, but 
+2 CONC since another Anthony Fullilove was living a busy life in Lunenburg Co., Va on 10 Mar. 1768, along with Benjamin Tatum, I'll assume he was the father of the Anthony who was born in 1760.  Benjamin and Joseph Tatum were still going
+2 CONC  strong in Lunenburg Co. in 1772.  Mary Fullilove Arvin could have been the younger Anthony's sister or the elder Anthony's sister when Mary and "Anthony" are mentioned in John Arvin's will of 13 Dec. 1782.  Ruben Tatum is also a 
+2 CONC whitness in that will...
+0 @N27594@ NOTE Source Medium: Other
+1 CONT
+0 @N27603@ NOTE Source Medium: Other
+1 CONT
+0 @N28409@ NOTE HAZEL FRANCES WALL, Born: July 1, 1919, Death: November 8, 2010
+1 CONT
+1 CONT BIOGRAPHY
+1 CONT Hazel Frances Wall died at the age of 91 on November 8, 2010 at the home of her son, John Wall in Farmington, Arkansas. Hazel was preceded in death by her husband, the Reverend Augusta Freeman Wall by 30 years. She is followed in lif
+2 CONC e by her son John and his wife Nancy, her daughter Clara and her husband Lonnie Taylor, her son George and his wife Sherri, and her son Ron and his wife Debbie. Hazel had 14 grandchildren and 15 great grandchildren. 
+1 CONT
+1 CONT Hazel was born Hazel Frances Fullilove to John Henry Fullilove and Hettie Jane (Abbott) Fullilove on July 1, 1919 in Pittsberg, Texas. Hazel's father John was formerly a widower, and her half brothers were John and Luther. Hazel marr
+2 CONC ied the Reverend Augusta Freeman Wall on July 4, 1939 in Sherman, Texas. Together they served in churches in Pilot Point, Texas; Milburn, Oklahoma; Wapanucka, Oklahoma; Arkansas City, Kansas; Winslow, Arkansas; Dutch Mills, Arkans
+2 CONC as; Vandervoort, Arkansas; and Bentley, Oklahoma. The Reverend Wall died on June 12, 1980 in Atoka, Oklahoma. Hazel will join him in burial at the Georgetown Cemetery in Pottsboro, Texas. 
+1 CONT
+1 CONT Hazel was always a kind, patient, and virtuous woman who loved her family and was loved by all who knew her. For years following the Reverend Wall's death, she taught Sunday School, and played the organ and piano at Bentley Baptist C
+2 CONC hurch and Hillcrest Baptist Church in Atoka, Oklahoma. In life she served the Lord. In death, it can truly be said of Hazel that, "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of
+2 CONC  the Lord forever." (Psalm 23:6) 
+1 CONT
+1 CONT FUNERAL SERVICE
+1 CONT Saturday November 13, 2010, 11:00 - am at Brown's Funeral Chapel 
+1 CONT
+0 @S09033@ SOUR
+1 TITL R. W. Fullilove, Fullilove Family Papers (1988), incl. transcription of Revolutionary War pension application of Anthony Fullylove, Madison Co., Kentucky, 1 Apr 1833, and W. H. Fullilove chart (Greenwich CT, Nov 1984)
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 @S09048@ SOUR
+1 TITL R. W. Fullilove, Fullilove Family Papers (1988), citing Virginia Magazine of History (Index vols. 1-38; vol. 25 p.69, 31 p.343, 32 p.71), Virginia Quit Rent Rolls 1704, and Lunenburg Co. Baptist church minutes
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 @S09059@ SOUR
+1 TITL John Bennett Boddie, Seventeenth Century Isle of Wight County, Virginia (1938), pp. 492, 604, as abstracted at smithharper.org
+1 PUBL Online: https://smithharper.org/17th-century-isle-of-wight-county-virginia/
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 TRLR

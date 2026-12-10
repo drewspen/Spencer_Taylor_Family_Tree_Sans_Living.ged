@@ -1,0 +1,5676 @@
+﻿0 HEAD
+1 SOUR CLAUDE-GEDCOM-CLEANUP
+2 NAME Claude AI genealogy clean-up
+2 VERS 1.0
+1 DEST ANY
+1 DATE 10 DEC 2026
+2 TIME 13:30:00
+1 SUBM @SUBM@
+1 FILE Sans_Living_Wall_Augusta_Freeman.ged
+1 NOTE Privacy version: individuals in the generation of the tree's two root individuals' parents and all younger generations (plus anyone born 1935 or later) have been removed.
+1 NOTE Excerpt of the privacy version of the Spencer-Taylor family tree: Augusta Freeman Wall, their ancestors, the siblings of those ancestors, and the spouses and children of those siblings.
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG English
+1 NOTE Consolidated from Spencer_Taylor_Family.GED (FTW export, 11 Nov 2007) and Spencer_Taylor_Family_24Nov2014.ged (Gramps export). Base = 2014 file. Corrections and additions made 14 Nov 2026 carry a source citation and a note beginning 
+2 CONC "[Claude AI research 14 Nov 2026]".
+0 @SUBM@ SUBM
+1 NAME Withheld
+0 @I01096@ INDI
+1 NAME J.F. /Wall/
+2 GIVN J.F.
+2 SURN Wall
+1 NAME Dandy Wall //
+2 GIVN Dandy Wall
+1 SEX M
+1 BIRT
+2 DATE 2 NOV 1914
+2 PLAC Gunter, Texas, USA
+1 DEAT
+2 DATE 3 JUL 1993
+1 BURI
+2 PLAC Georgetown Cemetery, Pottsboro, Texas, USA
+1 FAMC @F00510@
+1 FAMS @F00464@
+1 NOTE @N00082@
+1 NOTE @N28420@
+1 CHAN
+2 DATE 22 APR 2013
+3 TIME 23:33:55
+0 @I01098@ INDI
+1 NAME Edna Mildred /Goff/
+2 GIVN Edna Mildred
+2 SURN Goff
+1 SEX F
+1 BIRT
+2 DATE 1917
+1 EVEN
+2 TYPE Source
+2 NOTE Source: James Goff (email address removed for privacy)
+1 FAMS @F00464@
+1 NOTE @N28421@
+1 CHAN
+2 DATE 22 APR 2013
+3 TIME 23:36:02
+0 @I01102@ INDI
+1 NAME Floyd /Wall/
+2 GIVN Floyd
+2 SURN Wall
+1 SEX M
+1 FAMC @F00510@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:50
+0 @I01103@ INDI
+1 NAME Nona Allene /Wall/
+2 GIVN Nona Allene
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 2 MAR 1903
+1 FAMC @F00510@
+1 FAMS @F00466@
+1 NOTE @N00084@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:58
+0 @I01104@ INDI
+1 NAME L. A. /Buford/
+2 GIVN L. A.
+2 SURN Buford
+1 SEX M
+1 FAMS @F00466@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:29
+0 @I01105@ INDI
+1 NAME Clyde /Wall/
+2 GIVN Clyde
+2 SURN Wall
+1 SEX M
+1 FAMC @F00510@
+1 FAMS @F00467@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:48
+0 @I01106@ INDI
+1 NAME Onita /Wall/
+2 GIVN Onita
+2 SURN Wall
+1 SEX F
+1 FAMC @F00510@
+1 FAMS @F00468@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:58
+0 @I01107@ INDI
+1 NAME Jefferson /Ansley/
+2 GIVN Jefferson
+2 SURN Ansley
+1 SEX M
+1 FAMS @F00468@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:41
+0 @I01109@ INDI
+1 NAME Augustus Alexander /Wall/
+2 GIVN Augustus Alexander
+2 SURN Wall
+1 NAME Gus Wall //
+2 GIVN Gus Wall
+1 SEX M
+1 BIRT
+2 DATE 18 MAR 1848
+2 PLAC Tippah, Mississippi, USA
+1 DEAT
+2 DATE 19 MAY 1915
+2 PLAC Gunter, Grayson, Texas, USA
+1 BURI
+2 PLAC Van Alstyne Cemetery, Van Alstyne, Texas, USA
+1 FAMC @F00895@
+1 FAMS @F00470@
+1 NOTE @N00086@
+1 EVEN
+2 TYPE Military service
+2 NOTE Private, Company H (Tippah Farmers), 34th Mississippi Infantry (Confederate), enlisted 18 MAR 1862
+2 SOUR @S09008@
+3 PAGE Augustus A. Wall, Company H (Tippah Farmers), Pvt, enlisted 03/18/62. Notes: LKR - Weston, TX
+2 NOTE [Claude AI research 14 Nov 2026] Added. The file note already says Gus served with Co. H, 34th Mississippi; the Tippah County roster lists Augustus A. Wall in Co. H as a private, with a last known residence in Texas, consistent with 
+3 CONC his later life in Grayson Co., TX. The roster shows the unit enlistment date, not his personal date; no NARA/Fold3 service card was seen.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:47
+0 @I01110@ INDI
+1 NAME James Fletcher /Teel/
+2 GIVN James Fletcher
+2 SURN Teel
+1 NAME James Fletcher Teel //
+2 GIVN James Fletcher Teel
+1 SEX M
+1 BIRT
+2 DATE 7 SEP 1860
+2 PLAC Alabama, USA
+1 DEAT
+2 DATE 24 AUG 1916
+2 PLAC Gunter, Texas, USA
+1 BURI
+2 PLAC Van Alstyne Cemetery, Grayson, Texas, USA
+1 EVEN
+2 TYPE Fact
+2 PLAC Member Woodmen of the World
+1 FAMC @F04460@
+1 FAMS @F00472@
+1 NOTE @N00087@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @I01111@ INDI
+1 NAME Josephine Christian /Woods/
+2 GIVN Josephine Christian
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 10 JUL 1858
+1 DEAT
+2 DATE 1934
+2 PLAC Gunter, Texas, USA
+1 BURI
+2 PLAC Van Alstyne Cemetery, Grayson, Texas, USA
+1 FAMC @F00474@
+1 FAMS @F00472@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:51
+0 @I01112@ INDI
+1 NAME Abraham Denton /Woods/
+2 GIVN Abraham Denton
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 29 NOV 1799
+2 PLAC Elbert County, Georgia, USA
+1 DEAT
+2 DATE 26 MAR 1880
+1 FAMC @F03672@
+1 FAMS @F00473@
+1 NOTE @N00088@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:48
+0 @I01113@ INDI
+1 NAME Wyeth /Woods/
+2 GIVN Wyeth
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 9 MAR 1822
+1 DEAT
+2 DATE 11 OCT 1902
+1 FAMC @F00473@
+1 FAMS @F00474@
+1 NOTE @N00089@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:54
+0 @I01114@ INDI
+1 NAME Mary Ann /Woods/
+2 GIVN Mary Ann
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 28 MAY 1857
+1 FAMC @F00473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I01115@ INDI
+1 NAME Martha /Wall/
+2 GIVN Martha
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 9 OCT 1771
+1 FAMC @F00905@
+1 FAMS @F00475@
+1 NOTE @N00090@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:55
+0 @I01116@ INDI
+1 NAME Lucy Jane /Woods/
+2 GIVN Lucy Jane
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 8 AUG 1828
+1 FAMC @F00473@
+1 FAMS @F00476@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:51
+0 @I01117@ INDI
+1 NAME Jonathan /Woods/
+2 GIVN Jonathan
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 6 JUL 1830
+1 FAMC @F00473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:51
+0 @I01118@ INDI
+1 NAME Margaret Eleanor /Woods/
+2 GIVN Margaret Eleanor
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 14 MAR 1832
+1 DEAT
+2 DATE 19 JAN 1896
+1 FAMC @F00473@
+1 FAMS @F00477@
+1 NOTE @N00091@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:51
+0 @I01120@ INDI
+1 NAME William /Woods/
+2 GIVN William
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 24 MAR 1833
+1 FAMC @F00473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I01121@ INDI
+1 NAME Sary Elizabeth /Woods/
+2 GIVN Sary Elizabeth
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 30 JUL 1834
+1 FAMC @F00473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I01122@ INDI
+1 NAME Martha L. /Woods/
+2 GIVN Martha L.
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 18 JUN 1836
+1 FAMC @F00473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I01123@ INDI
+1 NAME Caroline G. /Woods/
+2 GIVN Caroline G.
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 14 MAY 1838
+1 FAMC @F00473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I01124@ INDI
+1 NAME Susanah A. /Woods/
+2 GIVN Susanah A.
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 5 JAN 1840
+1 FAMC @F00473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I01125@ INDI
+1 NAME Monroe /Teel/
+2 GIVN Monroe
+2 SURN Teel
+1 SEX M
+1 FAMC @F00472@
+1 FAMS @F00478@
+1 NOTE @N00092@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @I01164@ INDI
+1 NAME Augusta Freeman /Wall/
+2 GIVN Augusta Freeman
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1 MAR 1917
+2 PLAC Pottsboro, Grayson, Texas, USA
+1 DEAT
+2 DATE 12 JUN 1980
+2 PLAC Atoka, Atoka, Oklahoma, USA
+1 BURI
+2 PLAC Georgetown Cemetery, Pottsboro, Texas, USA
+1 SSN Ssn# XXX-XX-XXXX
+1 FAMC @F00510@
+1 FAMS @F00500@
+1 NOTE @N00101@
+1 CHAN
+2 DATE 14 NOV 2010
+3 TIME 08:14:06
+0 @I01175@ INDI
+1 NAME Hazel Frances /Fullilove/
+2 GIVN Hazel Frances
+2 SURN Fullilove
+1 SEX F
+1 BIRT
+2 DATE 1 JUL 1919
+2 PLAC Pittsburg, Camp, Texas, USA
+1 DEAT
+2 DATE 8 NOV 2010
+2 PLAC Farmington, Arkansas, USA
+2 ADDR
+3 CITY Farmington
+3 STAE AR
+3 CTRY USA
+1 EVEN
+2 TYPE Health
+2 PLAC Osteoporosis
+1 BURI
+2 DATE 13 NOV 2010
+2 PLAC Georgetown Cemetery
+2 ADDR
+3 CITY Pottsboro
+3 STAE TX
+3 CTRY USA
+1 FAMS @F00500@
+1 NOTE @N28409@
+1 CHAN
+2 DATE 19 JAN 2013
+3 TIME 21:03:09
+0 @I01186@ INDI
+1 NAME George Walter /Wall/
+2 GIVN George Walter
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 22 SEP 1879
+2 PLAC Mississippi, USA
+1 DEAT
+2 DATE 29 AUG 1967
+2 PLAC Denison, Grayson, Texas, USA
+1 BURI
+2 PLAC Georgetown Cemetery, Pottsboro, Texas, USA
+1 FAMC @F00470@
+1 FAMS @F00510@
+1 NOTE @N00102@
+1 OCCU Reverend (minister)
+2 SOUR @S09012@
+3 PAGE Rev. Geo. Walter Wall, b. 22 September 1879, d. 29 August 1967; Georgetown Cemetery
+2 NOTE [Claude AI research 14 Nov 2026] Added. Tombstone transcription confirms the birth/death dates and Georgetown Cemetery burial already in the file and adds the title 'Rev.'.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:50
+0 @I01197@ INDI
+1 NAME Espy Addie /Teel/
+2 GIVN Espy Addie
+2 SURN Teel
+1 SEX F
+1 BIRT
+2 DATE 30 JUL 1881
+1 DEAT
+2 DATE 11 MAR 1972
+2 PLAC Denison, Grayson, Texas, USA
+1 BURI
+2 PLAC Georgetown Cemetery, Pottsboro, Texas, USA
+1 FAMC @F00472@
+1 FAMS @F00510@
+1 NOTE @N00104@
+1 NOTE [Claude AI research 14 Nov 2026] Research note: Tombstone transcription confirms b. 30 Jul 1881, d. 11 Mar 1972, Georgetown Cemetery, Grayson Co., TX (stone reads Epsy Addie Wall). Basis: Corroborates existing dates; spelling variant
+2 CONC  Epsy on the stone. Sources: Grayson County TXGenWeb - Georgetown Cemetery <https://usgenwebsites.org/TXGrayson/Georgetown/gtcem1035.html>
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @I02257@ INDI
+1 NAME Sarah Elizabeth /Ayers/
+2 GIVN Sarah Elizabeth
+2 SURN Ayers
+1 NAME Sallie Ayers //
+2 GIVN Sallie Ayers
+1 SEX F
+1 BIRT
+2 DATE 8 AUG 1851
+2 PLAC Tippah, Mississippi, USA
+1 DEAT
+2 DATE 7 OCT 1907
+2 PLAC Gunter, Grayson, Texas, USA
+1 BURI
+2 PLAC Van Alstyne Cemetery, Van Alstyne, Texas, USA
+1 FAMC @F02456@
+1 FAMS @F00470@
+1 NOTE @N00223@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:12
+0 @I02258@ INDI
+1 NAME William J. /Wall/
+2 GIVN William J.
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1873
+2 PLAC Tippah, Mississippi, USA
+1 DEAT
+2 DATE 1937
+1 FAMC @F00470@
+1 FAMS @F00894@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:01
+0 @I02260@ INDI
+1 NAME John Jeffries /Wall/
+2 GIVN John Jeffries
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1820
+2 PLAC Morgan County, Alabama, USA
+1 DEAT
+2 DATE 2 OCT 1878
+2 PLAC Tippah, Mississippi, USA
+1 FAMC @F00903@
+1 FAMS @F00895@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Compiled-tree sheet gives d. 2 Oct 1875 (probably Tippah Co., MS); file has 2 OCT 1878 - year conflict, same day/month. Married Elizabeth Adams 16 May 1847, Coosa Co., AL (agrees); 8 ch
+2 CONC ildren. Sources: Major James Wall Family Tree Genealogy Info (compiled typescript, undated, in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:54
+0 @I02261@ INDI
+1 NAME Elizabeth /Adams/
+2 GIVN Elizabeth
+2 SURN Adams
+1 SEX F
+1 BIRT
+2 DATE 1829
+2 PLAC Georgia, USA
+1 DEAT
+2 DATE 28 SEP 1880
+2 PLAC Tippah, Mississippi, USA
+1 FAMC @F00935@
+1 FAMS @F00895@
+1 NOTE @N00224@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:17
+0 @I02262@ INDI
+1 NAME John Britain /Wall/
+2 GIVN John Britain
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 7 MAR 1851
+2 PLAC Tippah, Mississippi, USA
+1 DEAT
+2 DATE 6 MAR 1891
+2 PLAC New Harp Cemetery, Montague, Texas, USA
+1 FAMC @F00895@
+1 FAMS @F00896@
+1 NOTE @N00225@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Compiled-tree sheet gives b. 1849 (illegible day), Tippah Co., MS; d. 6 Mar 1891 Montague Co., TX (agrees); m. Mary Frances Prather (b. 16 Oct 1851, d. 26 Feb 1903 Willow, OK - agrees),
+2 CONC  whose parents were Melvil Prather and Lydia Boaz from Ireland via South Carolina. File has birth 7 MAR 1851 - conflict, unresolved. Seven children. Sources: Major James Wall Family Tree Genealogy Info (compiled typescript, undate
+2 CONC d, in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:53
+0 @I02263@ INDI
+1 NAME Sallie /Wall/
+2 GIVN Sallie
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 1852
+1 FAMC @F00895@
+1 FAMS @F00897@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:59
+0 @I02264@ INDI
+1 NAME Mollie /Wall/
+2 GIVN Mollie
+2 SURN Wall
+1 SEX F
+1 FAMC @F00895@
+1 FAMS @F00898@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:57
+0 @I02265@ INDI
+1 NAME Walter Ret /Wall/
+2 GIVN Walter Ret
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 28 APR 1854
+1 DEAT
+2 DATE 1 JAN 1893
+1 FAMC @F00895@
+1 FAMS @F00899@
+1 NOTE @N00226@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @I02266@ INDI
+1 NAME Robert E. /Wall/
+2 GIVN Robert E.
+2 SURN Wall
+1 NAME Bob WALL //
+2 GIVN Bob WALL
+1 SEX M
+1 BIRT
+2 DATE 1855
+1 FAMC @F00895@
+1 FAMS @F00900@
+1 NOTE @N00227@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:58
+0 @I02267@ INDI
+1 NAME Mary /Wall/
+2 GIVN Mary
+2 SURN Wall
+1 NAME Mellie Wall //
+2 GIVN Mellie Wall
+1 SEX F
+1 BIRT
+2 DATE 1860
+1 DEAT
+2 DATE ABT 1950
+2 PLAC Logansport, Louisiana, USA
+1 FAMC @F00895@
+1 FAMS @F00901@
+1 NOTE @N00228@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:56
+0 @I02268@ INDI
+1 NAME Eddie L. /Wall/
+2 GIVN Eddie L.
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE ABT 23 NOV 1875
+1 DEAT
+2 DATE ABT 4 NOV 1934
+2 PLAC Elida, New Mexico, USA
+1 FAMC @F00895@
+1 FAMS @F00902@
+1 NOTE @N00229@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:49
+0 @I02269@ INDI
+1 NAME Mary Frances /Prather/
+2 GIVN Mary Frances
+2 SURN Prather
+1 SEX F
+1 BIRT
+2 DATE 16 OCT 1851
+1 DEAT
+2 DATE 26 FEB 1903
+2 PLAC Sand Hill Cemetery, Willow, Oklahoma, USA
+1 FAMS @F00896@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Compiled-tree sheet: parents Melvil Prather and Lydia Boaz, who came from Ireland to South Carolina; b. 16 Oct 1851, d. 26 Feb 1903 Willow, Oklahoma Territory, buried Sand Hill Cemetery
+2 CONC  NE of Willow (agrees with file). Sources: Major James Wall Family Tree Genealogy Info (compiled typescript, undated, in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:12
+0 @I02270@ INDI
+1 NAME James Augustus /Wall/
+2 GIVN James Augustus
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1785
+2 PLAC Greensville County, Virginia, USA
+1 DEAT
+2 DATE JUL 1878
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F00904@
+1 FAMS @F00903@
+1 NOTE @N00230@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:52
+0 @I02271@ INDI
+1 NAME Rebecca Mason /Jeffries/
+2 GIVN Rebecca Mason
+2 SURN Jeffries
+1 SEX F
+1 BIRT
+2 DATE 1795
+2 PLAC Greensville County, Virginia, USA
+1 DEAT
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F00934@
+1 FAMS @F00903@
+1 NOTE @N00231@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:48
+0 @I02272@ INDI
+1 NAME John /Wall/
+2 GIVN John
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 8 SEP 1763
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE 1830
+2 PLAC Morgan County, Alabama, USA
+1 FAMC @F00905@
+1 FAMS @F00904@
+1 NOTE @N00232@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Compiled-tree sheet gives b. 1760 VA (file: 8 SEP 1763); d. 1830 Morgan Co., AL agrees; m. Mary (Polly) Turner 15 Sep 1784 Greensville Co. agrees. Six children per the sheet. Unresolved
+2 CONC  birth year. Sources: Major James Wall Family Tree Genealogy Info (compiled typescript, undated, in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:53
+0 @I02273@ INDI
+1 NAME Mary Polly /Turner/
+2 GIVN Mary Polly
+2 SURN Turner
+1 NAME Polly TURNER //
+2 GIVN Polly TURNER
+1 SEX F
+1 BIRT
+2 PLAC Southampton County, Virginia, USA
+1 DEAT
+2 DATE 1836
+2 PLAC Morgan County, Alabama, USA
+1 FAMC @F00933@
+1 FAMS @F00904@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Compiled-tree sheet gives b. 1763 Southampton Co., VA; d. 1836 Morgan Co., AL (agrees); daughter of John Turner (1740-1793) and Priscilla Blunt. Sources: Major James Wall Family Tree Ge
+2 CONC nealogy Info (compiled typescript, undated, in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:28
+0 @I02274@ INDI
+1 NAME James /Wall/
+2 GIVN James
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 11 DEC 1729
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE 3 JUN 1788
+2 PLAC Greensville County, Virginia, USA
+1 TITL Major
+1 FAMC @F03686@
+1 FAMS @F00905@
+1 NOTE @N00233@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Conflicting compiled-tree data (Major James Wall Family Tree sheet, unsourced): b. 1715 VA; m. 15 Sep 1754 Southampton Co., VA to Sarah Gray; d. 1788 Greensville Co. The file has b. 11 
+2 CONC DEC 1729 and m. 12 DEC 1757. Death year 1788 agrees. Unresolved - check Southampton Co. marriage bond. The sheet notes it is unknown whether "Major" is a name or military rank. Per the sheet they had 8 children. Sources: Major Jam
+2 CONC es Wall Family Tree Genealogy Info (compiled typescript, undated, in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:51
+0 @I02275@ INDI
+1 NAME James /Wall/
+2 GIVN James
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 9 OCT 1759
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE 31 DEC 1759
+1 FAMC @F00905@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:51
+0 @I02276@ INDI
+1 NAME Melville Augustus /Wall/
+2 GIVN Melville Augustus
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 23 NOV 1873
+2 PLAC Van Alstyne, Texas, USA
+1 DEAT
+2 DATE 29 DEC 1960
+2 PLAC Willow Cemetery, Leucaidia, California, USA
+1 FAMC @F00896@
+1 NOTE @N00234@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:57
+0 @I02280@ INDI
+1 NAME Walter /Boynton/
+2 GIVN Walter
+2 SURN Boynton
+1 SEX M
+1 FAMS @F00897@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:16
+0 @I02281@ INDI
+1 NAME  /McGee/
+2 SURN McGee
+1 SEX M
+1 FAMS @F00898@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:35:06
+0 @I02282@ INDI
+1 NAME Lucinda Frances /Dooley/
+2 GIVN Lucinda Frances
+2 SURN Dooley
+1 SEX F
+1 BIRT
+2 DATE 8 SEP 1857
+2 PLAC Texas, USA
+1 DEAT
+2 DATE 9 SEP 1935
+2 PLAC Texas, USA
+1 BURI
+2 PLAC Concord Cemty
+1 FAMS @F00899@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:16
+0 @I02283@ INDI
+1 NAME Pruitt //
+2 GIVN Pruitt
+1 SEX M
+1 FAMS @F00901@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:21:17
+0 @I02284@ INDI
+1 NAME Hattie Viola /Parks/
+2 GIVN Hattie Viola
+2 SURN Parks
+1 SEX F
+1 FAMS @F00902@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:29
+0 @I02305@ INDI
+1 NAME Bertie Lou /Wall/
+2 GIVN Bertie Lou
+2 SURN Wall
+1 SEX F
+1 DEAT
+2 PLAC Willow Cemetery, Willow, Oklahoma, USA
+1 FAMC @F00896@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:47
+0 @I02306@ INDI
+1 NAME Willie Nora /Wall/
+2 GIVN Willie Nora
+2 SURN Wall
+1 SEX F
+1 DEAT
+2 PLAC Willow Cemetery, Willow, Oklahoma, USA
+1 FAMC @F00896@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:01
+0 @I02307@ INDI
+1 NAME Grover Cleveland /Wall/
+2 GIVN Grover Cleveland
+2 SURN Wall
+1 NAME Cleb WALL //
+2 GIVN Cleb WALL
+1 SEX M
+1 DEAT
+2 PLAC Arizona, USA
+1 FAMC @F00896@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:51
+0 @I02308@ INDI
+1 NAME Dollie /Wall/
+2 GIVN Dollie
+2 SURN Wall
+1 SEX F
+1 DEAT
+2 PLAC near Shawnee, Oklahoma, USA
+1 FAMC @F00896@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:49
+0 @I02309@ INDI
+1 NAME Jess Britian /Wall/
+2 GIVN Jess Britian
+2 SURN Wall
+1 SEX M
+1 DEAT
+2 PLAC Willow Cemetery, Willow, Oklahoma, USA
+1 FAMC @F00896@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:53
+0 @I02316@ INDI
+1 NAME Bea /Wall/
+2 GIVN Bea
+2 SURN Wall
+1 SEX F
+1 DEAT
+2 PLAC near Shawnee, Oklahoma, USA
+1 FAMC @F00896@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:47
+0 @I02318@ INDI
+1 NAME Joseph /Gray/
+2 GIVN Joseph
+2 SURN Gray
+1 SEX M
+1 BIRT
+2 DATE 1715
+2 PLAC Southampton County, Virginia, USA
+1 DEAT
+2 DATE 1769
+1 EVEN
+2 TYPE Title (Facts Pg)
+2 PLAC Colonel
+1 FAMS @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I02319@ INDI
+1 NAME Martha Sarah /Simmons/
+2 GIVN Martha Sarah
+2 SURN Simmons
+1 SEX F
+1 DEAT
+2 DATE 1747
+1 FAMS @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:12
+0 @I02320@ INDI
+1 NAME John /Turner/
+2 GIVN John
+2 SURN Turner
+1 SEX M
+1 BIRT
+2 DATE 1740
+2 PLAC Southampton County, Virginia, USA
+1 DEAT
+2 DATE 1793
+2 PLAC Greensville County, Virginia, USA
+1 FAMS @F00933@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:27
+0 @I02321@ INDI
+1 NAME Pricilla /Blunt/
+2 GIVN Pricilla
+2 SURN Blunt
+1 SEX F
+1 BIRT
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE 1797
+2 PLAC Greensville County, Virginia, USA
+1 FAMS @F00933@
+1 NOTE @N00237@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:57
+0 @I02322@ INDI
+1 NAME Achillies /Jeffries/
+2 GIVN Achillies
+2 SURN Jeffries
+1 SEX M
+1 DEAT
+2 DATE 1794
+2 PLAC Greensville County, Virginia, USA
+1 FAMS @F00934@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:48
+0 @I02323@ INDI
+1 NAME Sarah Elizabeth /Wall/
+2 GIVN Sarah Elizabeth
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 25 NOV 1761
+2 PLAC Greensville County, Virginia, USA
+1 DEAT
+2 DATE 21 FEB 1763
+2 PLAC Greensville County, Virginia, USA
+1 FAMC @F00905@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:59
+0 @I02324@ INDI
+1 NAME Britain /Adams/
+2 GIVN Britain
+2 SURN Adams
+1 SEX M
+1 BIRT
+2 DATE 1802
+2 PLAC Virginia or South Carolina
+1 FAMS @F00935@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:17
+0 @I02325@ INDI
+1 NAME Frances /Cheek/
+2 GIVN Frances
+2 SURN Cheek
+1 SEX F
+1 BIRT
+2 DATE 1810
+2 PLAC Georgia, USA
+1 FAMS @F00935@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:01
+0 @I02329@ INDI
+1 NAME Bill /Boynton/
+2 GIVN Bill
+2 SURN Boynton
+1 SEX M
+1 FAMC @F00897@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:16
+0 @I02330@ INDI
+1 NAME Robert /Boynton/
+2 GIVN Robert
+2 SURN Boynton
+1 SEX M
+1 FAMC @F00897@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:16
+0 @I02331@ INDI
+1 NAME Mary Elizabeth /Boynton/
+2 GIVN Mary Elizabeth
+2 SURN Boynton
+1 NAME Mace BOYNTON //
+2 GIVN Mace BOYNTON
+1 SEX F
+1 FAMC @F00897@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:16
+0 @I02332@ INDI
+1 NAME John Douglas /Boynton/
+2 GIVN John Douglas
+2 SURN Boynton
+1 SEX M
+1 FAMC @F00897@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:16
+0 @I02333@ INDI
+1 NAME Mellie /Boynton/
+2 GIVN Mellie
+2 SURN Boynton
+1 SEX F
+1 FAMC @F00897@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:16
+0 @I02339@ INDI
+1 NAME Woodie /McGee/
+2 GIVN Woodie
+2 SURN McGee
+1 SEX M
+1 FAMC @F00898@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:35:07
+0 @I02340@ INDI
+1 NAME John Commie /Wall/
+2 GIVN John Commie
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 15 OCT 1881
+2 PLAC Titus County, Texas, USA
+1 DEAT
+2 DATE 3 NOV 1953
+2 PLAC Snyder, Surry, Texas, USA
+1 BURI
+2 DATE 5 NOV 1953
+2 PLAC Snyder, Surry, Texas, USA
+1 FAMC @F00899@
+1 NOTE @N00239@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:54
+0 @I02341@ INDI
+1 NAME Lille Lee /Wall/
+2 GIVN Lille Lee
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 30 AUG 1891
+2 PLAC Titus County, Texas, USA
+1 DEAT
+2 DATE 1 JAN 1967
+2 PLAC Mt. Pleasent Tx
+1 FAMC @F00899@
+1 NOTE @N00240@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:55
+0 @I02342@ INDI
+1 NAME James Grover /Wall/
+2 GIVN James Grover
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 30 AUG 1893
+2 PLAC Titus County, Texas, USA
+1 DEAT
+2 DATE 25 AUG 1967
+2 PLAC Crystal River, Cirtus, Florida, USA
+1 FAMC @F00899@
+1 NOTE @N00241@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:52
+0 @I02343@ INDI
+1 NAME Lula Malinda /Wall/
+2 GIVN Lula Malinda
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 20 FEB 1883
+2 PLAC Texas, USA
+1 DEAT
+2 DATE 12 APR 1912
+1 FAMC @F00899@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:55
+0 @I02344@ INDI
+1 NAME Dora Salina /Wall/
+2 GIVN Dora Salina
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 12 JUN 1888
+2 PLAC Titus County, Texas, USA
+1 DEAT
+2 DATE 29 APR 1938
+2 PLAC Texas, USA
+1 FAMC @F00899@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:49
+0 @I02345@ INDI
+1 NAME Rosie Cathern /Wall/
+2 GIVN Rosie Cathern
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 13 OCT 1889
+2 PLAC Titus County, Texas, USA
+1 DEAT
+2 DATE 1 APR 1912
+1 FAMC @F00899@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:59
+0 @I02352@ INDI
+1 NAME Emmitt Emory /Wall/
+2 GIVN Emmitt Emory
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1884
+2 PLAC Decatur, Texas, USA
+1 DEAT
+2 PLAC Waynoka, Oklahoma, USA
+1 FAMC @F00900@
+1 NOTE @N00242@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:50
+0 @I02353@ INDI
+1 NAME Eddie /Wall/
+2 GIVN Eddie
+2 SURN Wall
+1 SEX M
+1 DEAT
+2 PLAC Shamrock, Texas, USA
+1 FAMC @F00900@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:49
+0 @I02354@ INDI
+1 NAME Willie A. /Wall/
+2 GIVN Willie A.
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 1888
+1 DEAT
+2 DATE 1971
+1 FAMC @F00900@
+1 NOTE @N00243@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:01
+0 @I02355@ INDI
+1 NAME Emory /Wall/
+2 GIVN Emory
+2 SURN Wall
+1 SEX M
+1 FAMC @F00902@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:50
+0 @I02356@ INDI
+1 NAME Kary /Wall/
+2 GIVN Kary
+2 SURN Wall
+1 SEX M
+1 FAMC @F00902@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:54
+0 @I02357@ INDI
+1 NAME Letha /Wall/
+2 GIVN Letha
+2 SURN Wall
+1 SEX F
+1 DEAT
+2 DATE ABT 1934
+1 FAMC @F00902@
+1 NOTE @N00244@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:54
+0 @I02358@ INDI
+1 NAME Edna /Wall/
+2 GIVN Edna
+2 SURN Wall
+1 SEX F
+1 FAMC @F00902@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:49
+0 @I02364@ INDI
+1 NAME J. J. /Adams/
+2 GIVN J. J.
+2 SURN Adams
+1 SEX M
+1 TITL Dr.
+1 FAMC @F00935@
+1 NOTE @N00247@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:18
+0 @I02588@ INDI
+1 NAME Willy W. /Heddon/
+2 GIVN Willy W.
+2 SURN Heddon
+1 SEX M
+1 BIRT
+2 DATE ABT 1831
+2 PLAC South Carolina, USA
+1 FAMC @F02520@
+1 FAMS @F01023@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @I03099@ INDI
+1 NAME Ernest /Dunnam/
+2 GIVN Ernest
+2 SURN Dunnam
+1 SEX M
+1 FAMC @F03677@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:26
+0 @I05005@ INDI
+1 NAME Adeline /Heddon/
+2 GIVN Adeline
+2 SURN Heddon
+1 SEX F
+1 BIRT
+2 DATE ABT 1837
+2 PLAC South Carolina, USA
+1 FAMC @F02520@
+1 FAMS @F02267@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @I05601@ INDI
+1 NAME Lula E. /Wall/
+2 GIVN Lula E.
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 17 FEB 1895
+1 DEAT
+2 DATE 30 DEC 1970
+1 FAMC @F00894@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:55
+0 @I05605@ INDI
+1 NAME Simpson Green /Ayers/
+2 GIVN Simpson Green
+2 SURN Ayers
+2 SOUR @S00004@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+2 SOUR @S00003@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+1 NAME Dick Ayers //
+2 GIVN Dick Ayers
+1 SEX M
+1 BIRT
+2 DATE 27 OCT 1820
+2 PLAC Georgia, USA
+2 SOUR @S00004@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+2 SOUR @S00003@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+1 DEAT
+2 DATE 27 MAY 1897
+2 PLAC Ruckersville community, near Ripley, Tippah, Mississippi, USA
+2 SOUR @S00004@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+2 SOUR @S00003@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+1 BURI
+2 PLAC East Faulkner, Tippah, Mississippi, USA
+2 SOUR @S00004@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+2 SOUR @S00003@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+1 FAMC @F02480@
+1 FAMS @F02456@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:13
+0 @I05606@ INDI
+1 NAME Louisa /Heddon/
+2 GIVN Louisa
+2 SURN Heddon
+1 SEX F
+1 BIRT
+2 DATE 29 DEC 1818
+2 PLAC Spartenburg County, South Carolina, USA
+1 DEAT
+2 DATE AFT 1867
+2 PLAC Tippah, Mississippi, USA
+1 BURI
+2 PLAC Pleasant Hill Cemetery, Tippah, Co., Mississippi, USA
+1 FAMC @F02520@
+1 FAMS @F02456@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @I05607@ INDI
+1 NAME Lonie Dee /Wall/
+2 GIVN Lonie Dee
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 31 OCT 1890
+1 DEAT
+2 DATE 28 JAN 1914
+1 FAMC @F00894@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:55
+0 @I05629@ INDI
+1 NAME Lena //
+2 GIVN Lena
+1 SEX F
+1 BIRT
+2 DATE 1879
+1 DEAT
+2 DATE 1966
+1 FAMS @F00894@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:19:49
+0 @I05640@ INDI
+1 NAME  /Ayers/
+2 SURN Ayers
+2 SOUR @S00004@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+2 SOUR @S00003@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+1 SEX M
+1 BIRT
+2 PLAC Ireland
+2 SOUR @S00004@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+2 SOUR @S00003@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+1 FAMS @F02480@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:10
+0 @I05641@ INDI
+1 NAME  //
+2 SOUR @S00004@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+2 SOUR @S00003@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+1 SEX F
+1 BIRT
+2 PLAC USA
+2 SOUR @S00004@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+2 SOUR @S00003@
+3 DATA
+4 TEXT Date of Import: May 15, 1999
+1 FAMS @F02480@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:16:58
+0 @I05662@ INDI
+1 NAME Daisy Bell /Decker/
+2 GIVN Daisy Bell
+2 SURN Decker
+1 SEX F
+1 FAMS @F00478@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:01
+0 @I05692@ INDI
+1 NAME Thomas /Jones/
+2 GIVN Thomas
+2 SURN Jones
+1 SEX M
+1 BIRT
+2 DATE ABT 1818
+1 FAMS @F02506@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:31:04
+0 @I05694@ INDI
+1 NAME Harriett //
+2 GIVN Harriett
+1 SEX F
+1 BIRT
+2 DATE ABT 1824
+2 PLAC South Carolina, USA
+1 DEAT
+2 DATE ABT 1855
+2 PLAC Tippah, Mississippi, USA
+1 FAMS @F02508@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:18:56
+0 @I05696@ INDI
+1 NAME John /Heddon/
+2 GIVN John
+2 SURN Heddon
+1 SEX M
+1 BIRT
+2 DATE ABT 1835
+1 FAMC @F02520@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @I05702@ INDI
+1 NAME L. /Young/
+2 GIVN L.
+2 SURN Young
+1 SEX M
+1 BIRT
+2 DATE BEF 1857
+1 FAMS @F02267@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:01
+0 @I05708@ INDI
+1 NAME Nancy //
+2 GIVN Nancy
+1 SEX F
+1 BIRT
+2 DATE ABT 1798
+2 PLAC South Carolina, USA
+1 DEAT
+2 DATE BEF 1857
+2 PLAC Tippah, Mississippi, USA
+1 FAMS @F02520@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:20:59
+0 @I05711@ INDI
+1 NAME Jacob A. /Headen/
+2 GIVN Jacob A.
+2 SURN Headen
+1 SEX M
+1 BIRT
+2 DATE ABT 1793
+2 PLAC North Carolina, USA
+1 DEAT
+2 DATE 1857
+2 PLAC Near Ruckersville, Tippah, Mississippi, USA
+1 BURI
+2 PLAC Pleasant Hill Cemetery, Tippah, Co., Mississippi, USA
+1 FAMC @F02603@
+1 FAMS @F02520@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:05
+0 @I05712@ INDI
+1 NAME Nancy C. /Rimer/
+2 GIVN Nancy C.
+2 SURN Rimer
+1 SEX F
+1 FAMS @F01023@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:41
+0 @I05724@ INDI
+1 NAME Sarah //
+2 GIVN Sarah
+1 SEX F
+1 BIRT
+2 DATE ABT 1840
+2 PLAC Mississippi, USA
+1 FAMS @F02528@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:21:28
+0 @I05847@ INDI
+1 NAME Francie C. /Ayers/
+2 GIVN Francie C.
+2 SURN Ayers
+1 SEX F
+1 BIRT
+2 DATE ABT 1854
+1 FAMC @F02456@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I05848@ INDI
+1 NAME Mary J. /Ayers/
+2 GIVN Mary J.
+2 SURN Ayers
+1 NAME Mollie Ayers //
+2 GIVN Mollie Ayers
+1 SEX F
+1 BIRT
+2 DATE ABT 1846
+1 FAMC @F02456@
+1 FAMS @F02565@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:12
+0 @I05849@ INDI
+1 NAME James /Ayers/
+2 GIVN James
+2 SURN Ayers
+1 NAME Jim Ayers //
+2 GIVN Jim Ayers
+1 SEX M
+1 BIRT
+2 DATE ABT 1855
+1 FAMC @F02456@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I05850@ INDI
+1 NAME Ann /Ayers/
+2 GIVN Ann
+2 SURN Ayers
+1 SEX F
+1 BIRT
+2 DATE ABT 1862
+1 FAMC @F02456@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:10
+0 @I05857@ INDI
+1 NAME Martha Lutisha /Ayers/
+2 GIVN Martha Lutisha
+2 SURN Ayers
+1 SEX F
+1 BIRT
+2 DATE 21 OCT 1867
+1 FAMC @F02456@
+1 FAMS @F02569@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:12
+0 @I05904@ INDI
+1 NAME Eliza /Heddon/
+2 GIVN Eliza
+2 SURN Heddon
+1 SEX F
+1 BIRT
+2 DATE ABT 1821
+2 PLAC Spartenburg County, South Carolina, USA
+1 FAMC @F02520@
+1 FAMS @F02506@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @I05907@ INDI
+1 NAME George W. /Ayers/
+2 GIVN George W.
+2 SURN Ayers
+1 SEX M
+1 BIRT
+2 DATE ABT 1859
+1 FAMC @F02456@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I05912@ INDI
+1 NAME Herndon H. /Heddon/
+2 GIVN Herndon H.
+2 SURN Heddon
+1 SEX M
+1 BIRT
+2 DATE ABT 1825
+2 PLAC Spartenburg County, South Carolina, USA
+1 FAMC @F02520@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @I05913@ INDI
+1 NAME Elisha /Headen/
+2 GIVN Elisha
+2 SURN Headen
+1 SEX M
+1 FAMS @F02603@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:05
+0 @I05914@ INDI
+1 NAME Hamilton M. /Heddon/
+2 GIVN Hamilton M.
+2 SURN Heddon
+1 SEX M
+1 BIRT
+2 DATE ABT 1822
+2 PLAC Spartenburg County, South Carolina, USA
+1 FAMC @F02520@
+1 FAMS @F02508@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @I05949@ INDI
+1 NAME William R. /Ayers/
+2 GIVN William R.
+2 SURN Ayers
+1 SEX M
+1 BIRT
+2 DATE ABT 1849
+1 FAMC @F02456@
+1 FAMS @F02607@
+1 FAMS @F02608@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:13
+0 @I05951@ INDI
+1 NAME  /Sterling/
+2 SURN Sterling
+1 NAME Boss Sterling //
+2 GIVN Boss Sterling
+1 SEX M
+1 FAMS @F02565@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:52
+0 @I06027@ INDI
+1 NAME Charlie Allen /Dunnam/
+2 GIVN Charlie Allen
+2 SURN Dunnam
+1 SEX M
+1 FAMC @F03677@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:26
+0 @I06987@ INDI
+1 NAME Thomas /Heddon/
+2 GIVN Thomas
+2 SURN Heddon
+1 SEX M
+1 BIRT
+2 DATE ABT 1833
+1 FAMC @F02520@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @I07141@ INDI
+1 NAME R. J. Bayliss /Heddon/
+2 GIVN R. J. Bayliss
+2 SURN Heddon
+1 SEX M
+1 BIRT
+2 DATE ABT 1828
+2 PLAC Spartenburg County, South Carolina, USA
+1 FAMC @F02520@
+1 FAMS @F02528@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @I07208@ INDI
+1 NAME John M. /Ayers/
+2 GIVN John M.
+2 SURN Ayers
+1 SEX M
+1 BIRT
+2 DATE ABT 1844
+1 FAMC @F02456@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I07742@ INDI
+1 NAME Mary J. /Sterling/
+2 GIVN Mary J.
+2 SURN Sterling
+1 SEX F
+1 FAMC @F02565@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:52
+0 @I07743@ INDI
+1 NAME L. D. /Sterling/
+2 GIVN L. D.
+2 SURN Sterling
+1 SEX M
+1 FAMC @F02565@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:52
+0 @I07744@ INDI
+1 NAME Etta /Sterling/
+2 GIVN Etta
+2 SURN Sterling
+1 SEX F
+1 FAMC @F02565@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:52
+0 @I07745@ INDI
+1 NAME James L. /Sterling/
+2 GIVN James L.
+2 SURN Sterling
+1 SEX M
+1 FAMC @F02565@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:52
+0 @I07746@ INDI
+1 NAME Oscar P. /Sterling/
+2 GIVN Oscar P.
+2 SURN Sterling
+1 SEX M
+1 FAMC @F02565@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:52
+0 @I07747@ INDI
+1 NAME Paschal H. /Sterling/
+2 GIVN Paschal H.
+2 SURN Sterling
+1 SEX M
+1 FAMC @F02565@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:52
+0 @I07748@ INDI
+1 NAME Matilda /Drewry/
+2 GIVN Matilda
+2 SURN Drewry
+1 SEX F
+1 FAMS @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:21
+0 @I07749@ INDI
+1 NAME Hester Ann /Ayers/
+2 GIVN Hester Ann
+2 SURN Ayers
+1 SEX F
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I07750@ INDI
+1 NAME Oliver /Ayers/
+2 GIVN Oliver
+2 SURN Ayers
+1 SEX M
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:12
+0 @I07751@ INDI
+1 NAME James /Ayers/
+2 GIVN James
+2 SURN Ayers
+1 SEX M
+1 BIRT
+2 DATE 1872
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I07752@ INDI
+1 NAME Henry C. /Ayers/
+2 GIVN Henry C.
+2 SURN Ayers
+1 SEX M
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I07753@ INDI
+1 NAME Matilda L. /Ayers/
+2 GIVN Matilda L.
+2 SURN Ayers
+1 SEX F
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:12
+0 @I07754@ INDI
+1 NAME Walter A. /Ayers/
+2 GIVN Walter A.
+2 SURN Ayers
+1 SEX M
+1 BIRT
+2 DATE 1880
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:13
+0 @I07755@ INDI
+1 NAME Jennie /Ayers/
+2 GIVN Jennie
+2 SURN Ayers
+1 SEX F
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I07756@ INDI
+1 NAME Joseph /Ayers/
+2 GIVN Joseph
+2 SURN Ayers
+1 SEX M
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I07757@ INDI
+1 NAME Will /Ayers/
+2 GIVN Will
+2 SURN Ayers
+1 SEX M
+1 BIRT
+2 DATE 1888
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:13
+0 @I07758@ INDI
+1 NAME Josie /Ayers/
+2 GIVN Josie
+2 SURN Ayers
+1 SEX F
+1 FAMC @F02607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:11
+0 @I07759@ INDI
+1 NAME Vernor /Ayers/
+2 GIVN Vernor
+2 SURN Ayers
+1 SEX M
+1 FAMC @F02608@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:13
+0 @I07760@ INDI
+1 NAME  //
+1 SEX F
+1 FAMS @F02608@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:16:58
+0 @I07770@ INDI
+1 NAME Edward /Wall/
+2 GIVN Edward
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 PLAC Tippah, Mississippi, USA
+1 FAMC @F00470@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:49
+0 @I07771@ INDI
+1 NAME Elijah /Reed/
+2 GIVN Elijah
+2 SURN Reed
+1 SEX M
+1 FAMS @F02569@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:32
+0 @I07772@ INDI
+1 NAME Bertie Ann /Reed/
+2 GIVN Bertie Ann
+2 SURN Reed
+1 SEX F
+1 FAMC @F02569@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:31
+0 @I07773@ INDI
+1 NAME Fannie /Reed/
+2 GIVN Fannie
+2 SURN Reed
+1 SEX F
+1 FAMC @F02569@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:32
+0 @I07774@ INDI
+1 NAME Asa C. /Reed/
+2 GIVN Asa C.
+2 SURN Reed
+1 SEX M
+1 DEAT
+2 PLAC California, USA
+1 FAMC @F02569@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:31
+0 @I07775@ INDI
+1 NAME Mary Elizabeth /Reed/
+2 GIVN Mary Elizabeth
+2 SURN Reed
+1 SEX F
+1 DEAT
+2 PLAC Mesquite, Texas, USA
+1 FAMC @F02569@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:32
+0 @I07776@ INDI
+1 NAME William Ernest /Reed/
+2 GIVN William Ernest
+2 SURN Reed
+1 SEX M
+1 DEAT
+2 PLAC San Patricio County, Texas, USA
+1 FAMC @F02569@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:33
+0 @I07777@ INDI
+1 NAME Roy Raymond /Reed/
+2 GIVN Roy Raymond
+2 SURN Reed
+1 SEX M
+1 DEAT
+2 PLAC Dallas, Texas, USA
+1 FAMC @F02569@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:32
+0 @I07778@ INDI
+1 NAME Ector M. /Reed/
+2 GIVN Ector M.
+2 SURN Reed
+1 SEX M
+1 DEAT
+2 PLAC Bonham, Texas, USA
+1 FAMC @F02569@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:32
+0 @I07786@ INDI
+1 NAME Mary /Gray/
+2 GIVN Mary
+2 SURN Gray
+1 SEX F
+1 BIRT
+2 DATE 10 FEB 1734
+1 DEAT
+2 DATE 24 SEP 1761
+1 FAMC @F00932@
+1 FAMS @F03257@
+1 NOTE @N00349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I07787@ INDI
+1 NAME Littleton Waller /Tazewell/
+2 GIVN Littleton Waller
+2 SURN Tazewell
+1 SEX M
+1 FAMS @F03257@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:39
+0 @I07828@ INDI
+1 NAME Billie /Wall/
+2 GIVN Billie
+2 SURN Wall
+1 SEX M
+1 FAMC @F00894@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:48
+0 @I07943@ INDI
+1 NAME Melissa /Teel/
+2 GIVN Melissa
+2 SURN Teel
+1 SEX F
+1 BIRT Y
+2 DATE (NOV)
+1 DEAT Y
+2 DATE (JUL)
+1 BURI
+2 PLAC Van Alstyne Cemetery, Grayson, Texas, USA
+1 FAMC @F00472@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @I07954@ INDI
+1 NAME Winnie /Teel/
+2 GIVN Winnie
+2 SURN Teel
+1 SEX F
+1 FAMC @F00472@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:41
+0 @I07955@ INDI
+1 NAME Verna /Teel/
+2 GIVN Verna
+2 SURN Teel
+1 SEX F
+1 FAMC @F00472@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:41
+0 @I07990@ INDI
+1 NAME Dayton /Teel/
+2 GIVN Dayton
+2 SURN Teel
+1 SEX M
+1 FAMC @F00472@
+1 FAMS @F03340@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @I07991@ INDI
+1 NAME Eleanor //
+2 GIVN Eleanor
+1 SEX F
+1 FAMS @F03340@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:17:58
+0 @I08747@ INDI
+1 NAME Macie /Dunnam/
+2 GIVN Macie
+2 SURN Dunnam
+1 SEX F
+1 FAMC @F03677@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:26
+0 @I08843@ INDI
+1 NAME Achilles Richard /Wall/
+2 GIVN Achilles Richard
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE ABT 1829
+2 PLAC Coosa County, Alabama, USA
+1 DEAT
+2 DATE 12 AUG 1864
+2 PLAC near Atlanta, Georgia, USA
+1 FAMC @F00903@
+1 FAMS @F03664@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:46
+0 @I08844@ INDI
+1 NAME Maria Elizabeth /Smith/
+2 GIVN Maria Elizabeth
+2 SURN Smith
+1 SEX F
+1 BIRT
+2 DATE 25 JUN 1829
+2 PLAC Long Cane, Georgia, USA
+1 DEAT
+2 DATE 29 JUN 1913
+2 PLAC Carthage, Texas, USA
+1 FAMS @F03664@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:20
+0 @I08845@ INDI
+1 NAME William Thomas /Wall/
+2 GIVN William Thomas
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 23 OCT 1860
+2 PLAC Beckenville, Coosa, Alabama, USA
+1 DEAT
+2 DATE 11 OCT 1912
+2 PLAC Carthage, Panola, Texas, USA
+1 FAMC @F03664@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:01
+0 @I08846@ INDI
+1 NAME James A. /Wall/
+2 GIVN James A.
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1809
+1 DEAT
+2 DATE 4 SEP 1839
+2 PLAC Coosa County, Alabama, USA
+2 CAUS rheumatism
+1 EVEN
+2 TYPE
+2 NOTE Description: rheumatism
+1 FAMC @F00903@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:52
+0 @I08847@ INDI
+1 NAME Thomas T. /Wall/
+2 GIVN Thomas T.
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 24 MAR 1811
+1 FAMC @F00903@
+1 FAMS @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @I08848@ INDI
+1 NAME Alexander /Wall/
+2 GIVN Alexander
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1824
+2 PLAC Alabama, USA
+1 FAMC @F00903@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:47
+0 @I08849@ INDI
+1 NAME Conrad /Wall/
+2 GIVN Conrad
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE ABT 1833
+2 PLAC Alabama, USA
+1 OCCU Physician
+1 FAMC @F00903@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:48
+0 @I08850@ INDI
+1 NAME Joseph Edward /Wall/
+2 GIVN Joseph Edward
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE JUL 1831
+2 PLAC Madison County, Alabama, USA
+1 FAMC @F00903@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:54
+0 @I08851@ INDI
+1 NAME Mary B. /Wall/
+2 GIVN Mary B.
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE ABT 1835
+1 FAMC @F00903@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:57
+0 @I08852@ INDI
+1 NAME Martha R. /Wall/
+2 GIVN Martha R.
+2 SURN Wall
+1 SEX F
+1 FAMC @F00903@
+1 FAMS @F03667@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:56
+0 @I08853@ INDI
+1 NAME Elizabeth Jane /Wall/
+2 GIVN Elizabeth Jane
+2 SURN Wall
+1 SEX F
+1 FAMC @F00903@
+1 FAMS @F03668@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:50
+0 @I08854@ INDI
+1 NAME Nathaniel /Coats/
+2 GIVN Nathaniel
+2 SURN Coats
+1 SEX M
+1 FAMS @F03667@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:16
+0 @I08855@ INDI
+1 NAME Beatrice /Coats/
+2 GIVN Beatrice
+2 SURN Coats
+1 SEX F
+1 BIRT
+2 DATE 1842
+1 FAMC @F03667@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:16
+0 @I08856@ INDI
+1 NAME Nathaniel /Coats/
+2 GIVN Nathaniel
+2 SURN Coats
+1 SEX M
+1 BIRT
+2 DATE 1843
+1 FAMC @F03667@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:16
+0 @I08857@ INDI
+1 NAME Edwin /Wall/
+2 GIVN Edwin
+2 SURN Wall
+1 SEX M
+1 OCCU Physician
+1 FAMC @F00903@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:49
+0 @I08858@ INDI
+1 NAME Daniel /Hamilton/
+2 GIVN Daniel
+2 SURN Hamilton
+1 SEX M
+1 FAMS @F03668@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:23
+0 @I08859@ INDI
+1 NAME Lucy /Wall/
+2 GIVN Lucy
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 23 MAY 1773
+2 PLAC Greensville County, Virginia, USA
+1 DEAT
+2 DATE 5 APR 1805
+1 FAMC @F00905@
+1 FAMS @F03669@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:55
+0 @I08860@ INDI
+1 NAME James /Wall/
+2 GIVN James
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1738
+1 DEAT
+2 DATE BEF 15 MAR 1783
+1 FAMC @F03685@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:51
+0 @I08861@ INDI
+1 NAME William /Jeffries/
+2 GIVN William
+2 SURN Jeffries
+1 SEX M
+1 DEAT
+2 DATE 18 APR 1828
+1 FAMC @F00934@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:48
+0 @I08862@ INDI
+1 NAME Mary /Mason/
+2 GIVN Mary
+2 SURN Mason
+1 SEX F
+1 BIRT
+2 DATE 1750
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE 1810
+2 PLAC Greensville County, Virginia, USA
+1 FAMS @F00934@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:33:56
+0 @I08863@ INDI
+1 NAME Edwin /Gray/
+2 GIVN Edwin
+2 SURN Gray
+1 SEX M
+1 BIRT
+2 DATE 18 JUL 1743
+1 FAMC @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I08864@ INDI
+1 NAME Ann /Gray/
+2 GIVN Ann
+2 SURN Gray
+1 SEX F
+1 BIRT
+2 DATE 1 JAN 1738
+1 FAMC @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I08865@ INDI
+1 NAME Martha /Gray/
+2 GIVN Martha
+2 SURN Gray
+1 SEX F
+1 FAMC @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I08866@ INDI
+1 NAME Lucy /Gray/
+2 GIVN Lucy
+2 SURN Gray
+1 SEX F
+1 FAMC @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I08867@ INDI
+1 NAME James /Gray/
+2 GIVN James
+2 SURN Gray
+1 SEX F
+1 BIRT
+2 DATE 1 MAR 1747
+1 FAMC @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I08868@ INDI
+1 NAME Nancy /Oliver/
+2 GIVN Nancy
+2 SURN Oliver
+1 SEX F
+1 BIRT
+2 DATE 1810
+2 PLAC North Carolina, USA
+1 FAMS @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:07
+0 @I08869@ INDI
+1 NAME James /Wall/
+2 GIVN James
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1838
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:52
+0 @I08870@ INDI
+1 NAME William G. /Wall/
+2 GIVN William G.
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1837
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @I08871@ INDI
+1 NAME Albert /Wall/
+2 GIVN Albert
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1839
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:46
+0 @I08874@ INDI
+1 NAME George D. /Coggins/
+2 GIVN George D.
+2 SURN Coggins
+1 SEX M
+1 BIRT
+2 DATE 26 NOV 1829
+1 FAMS @F00476@
+1 NOTE @N00472@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:17
+0 @I08875@ INDI
+1 NAME Robert /Woods/
+2 GIVN Robert
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 1 MAR 1767
+2 PLAC Rowan County, North Carolina, USA
+1 DEAT
+2 DATE 3 JUL 1839
+2 PLAC Madison County, Georgia, USA
+1 FAMC @F03673@
+1 FAMS @F03672@
+1 NOTE @N00473@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I08876@ INDI
+1 NAME Mary /White/
+2 GIVN Mary
+2 SURN White
+1 NAME Polly White //
+2 GIVN Polly White
+1 SEX F
+1 BIRT
+2 DATE 1770
+1 DEAT
+2 DATE AUG 1848
+2 PLAC Madison County, Georgia, USA
+1 FAMS @F03672@
+1 NOTE @N00474@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:20
+0 @I08877@ INDI
+1 NAME Samuel /Woods/
+2 GIVN Samuel
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE ABT 1740
+1 DEAT
+2 DATE 1821
+2 PLAC Hall County, Georgia, USA
+1 FAMC @F04446@
+1 FAMS @F03673@
+1 NOTE [Claude AI research 17 Nov 2026] Research note: Possible confusion: the SAR Patriot Index lists a different Samuel Woods (b. 1740 Virginia, d. 1825 Carroll Co., Tennessee) who married Margaret Holmes 29 Sep 1768 in Rowan Co., NC and 
+2 CONC had a son John (b. 1774). That man does not match this Samuel (father of Robert, b. 1767; d. 1821 Hall Co., Georgia). Keep the two separate unless a record shows otherwise. Sources: SAR Patriot Index P-324290, Samuel Woods <https:
+2 CONC //sarpatriots.sar.org/application/display/233390>
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I08878@ INDI
+1 NAME Elizabeth /Patton/
+2 GIVN Elizabeth
+2 SURN Patton
+1 SEX F
+1 FAMS @F03673@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:32
+0 @I08879@ INDI
+1 NAME Harriet /Sims/
+2 GIVN Harriet
+2 SURN Sims
+1 SEX F
+1 DEAT
+2 DATE 27 MAR 1901
+1 FAMS @F00474@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:13
+0 @I08880@ INDI
+1 NAME George W. /Gentry/
+2 GIVN George W.
+2 SURN Gentry
+1 SEX M
+1 FAMS @F00477@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:29
+0 @I08881@ INDI
+1 NAME Louisa A. /Woods/
+2 GIVN Louisa A.
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1842
+1 DEAT
+2 DATE 23 JUL 1932
+1 BURI
+2 PLAC Buchanan Cemetery, Buchanan, Georgia, USA
+1 FAMC @F00473@
+1 FAMS @F03674@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:51
+0 @I08882@ INDI
+1 NAME H. C. /Head/
+2 GIVN H. C.
+2 SURN Head
+1 SEX M
+1 FAMS @F03674@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:05
+0 @I08883@ INDI
+1 NAME Eleanor /Manery/
+2 GIVN Eleanor
+2 SURN Manery
+1 SEX F
+1 BIRT
+2 DATE SEP 1802
+1 DEAT
+2 DATE 31 MAR 1892
+1 FAMS @F00473@
+1 NOTE @N00475@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:33:42
+0 @I08884@ INDI
+1 NAME Mary Allen /Woods/
+2 GIVN Mary Allen
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 25 MAR 1846
+1 FAMC @F00474@
+1 FAMS @F03675@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I08885@ INDI
+1 NAME Amanda Eleanor /Woods/
+2 GIVN Amanda Eleanor
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 12 JAN 1848
+1 FAMC @F00474@
+1 FAMS @F03676@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I08886@ INDI
+1 NAME Martha Temperance /Woods/
+2 GIVN Martha Temperance
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 21 DEC 1849
+1 DEAT
+2 DATE 18 FEB 1939
+1 BURI
+2 PLAC Warden Cemetery, Grayson, Texas, USA
+1 FAMC @F00474@
+1 FAMS @F03677@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I08887@ INDI
+1 NAME James Monroe /Woods/
+2 GIVN James Monroe
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 28 NOV 1851
+1 FAMC @F00474@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I08888@ INDI
+1 NAME Simeon Denton /Woods/
+2 GIVN Simeon Denton
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 5 DEC 1853
+1 BURI
+2 PLAC Warden Cemetery, Grayson, Texas, USA
+1 FAMC @F00474@
+1 FAMS @F03678@
+1 NOTE @N00476@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I08889@ INDI
+1 NAME Young A. /Woods/
+2 GIVN Young A.
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 10 MAR 1856
+1 FAMC @F00474@
+1 FAMS @F03679@
+1 NOTE @N00477@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:54
+0 @I08890@ INDI
+1 NAME R. F. /Mountain/
+2 GIVN R. F.
+2 SURN Mountain
+1 SEX M
+1 FAMS @F03675@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:21
+0 @I08891@ INDI
+1 NAME Vandella /Woods/
+2 GIVN Vandella
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 10 JUL 1860
+1 FAMC @F00474@
+1 FAMS @F03680@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I08892@ INDI
+1 NAME Wyatt Ann Elizabeth /Woods/
+2 GIVN Wyatt Ann Elizabeth
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 17 MAR 1853
+1 FAMC @F00474@
+1 FAMS @F03681@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I08893@ INDI
+1 NAME Thomas /O'Neal/
+2 GIVN Thomas
+2 SURN O'Neal
+1 SEX M
+1 FAMS @F03680@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:53
+0 @I08894@ INDI
+1 NAME Lafayette O'Neal Marcus /D/
+2 GIVN Lafayette O'Neal Marcus
+2 SURN D
+1 SEX M
+1 BIRT
+2 DATE 17 MAR 1882
+1 FAMC @F03680@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:46
+0 @I08895@ INDI
+1 NAME Oscar /O'Neal/
+2 GIVN Oscar
+2 SURN O'Neal
+1 SEX M
+1 BIRT
+2 DATE 6 APR 1883
+1 FAMC @F03680@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:53
+0 @I08896@ INDI
+1 NAME Anna /O'Neal/
+2 GIVN Anna
+2 SURN O'Neal
+1 SEX F
+1 BIRT
+2 DATE 22 JUN 1884
+1 FAMC @F03680@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:53
+0 @I08897@ INDI
+1 NAME Andrew J. /Baughan/
+2 GIVN Andrew J.
+2 SURN Baughan
+1 SEX M
+1 FAMS @F03676@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:30
+0 @I08898@ INDI
+1 NAME William Franklin /Dunnam/
+2 GIVN William Franklin
+2 SURN Dunnam
+1 SEX M
+1 DEAT
+2 DATE 25 SEP 1895
+1 BURI
+2 PLAC Warden Cemetery, Grayson, Texas, USA
+1 FAMS @F03677@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:26
+0 @I08899@ INDI
+1 NAME Sarah Alice /Dabbs/
+2 GIVN Sarah Alice
+2 SURN Dabbs
+1 SEX F
+1 BURI
+2 PLAC Warden Cemetery, Grayson, Texas, USA
+1 FAMS @F03678@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:46
+0 @I08900@ INDI
+1 NAME Elizabeth //
+2 GIVN Elizabeth
+1 SEX F
+1 FAMS @F03679@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:18:04
+0 @I08901@ INDI
+1 NAME W. H. /Dabbs/
+2 GIVN W. H.
+2 SURN Dabbs
+1 SEX M
+1 FAMS @F03681@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:46
+0 @I08902@ INDI
+1 NAME Mary /Wall/
+2 GIVN Mary
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 15 FEB 1770
+2 PLAC Greensville County, Virginia, USA
+1 FAMC @F00905@
+1 FAMS @F03682@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:56
+0 @I08904@ INDI
+1 NAME Sarah /Gray/
+2 GIVN Sarah
+2 SURN Gray
+1 SEX F
+1 BIRT
+2 DATE 7 NOV 1739
+2 PLAC Southampton County, Virginia, USA
+1 DEAT
+2 DATE 18 MAR 1794
+2 PLAC Greensville County, Virginia, USA
+1 FAMC @F00932@
+1 FAMS @F00905@
+1 NOTE @N00478@
+1 NOTE [Claude AI research 15 Nov 2026] Research note: Compiled-tree sheet gives b. 9 Nov 1739 Southampton Co. and d. 1797 Greensville Co., daughter of Joseph Gray and Sarah Simmons. File has b. 7 NOV 1739 and d. 18 MAR 1794. Unresolved. So
+2 CONC urces: Major James Wall Family Tree Genealogy Info (compiled typescript, undated, in Kent Spencer Drive library; scanned)
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I08905@ INDI
+1 NAME Elizabeth /Wall/
+2 GIVN Elizabeth
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE BET 1785 AND 1788
+1 FAMC @F00904@
+1 FAMS @F03683@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:49
+0 @I08906@ INDI
+1 NAME Henry J. /Cooke/
+2 GIVN Henry J.
+2 SURN Cooke
+1 SEX M
+1 FAMS @F03683@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:23
+0 @I08907@ INDI
+1 NAME Edwin /Wall/
+2 GIVN Edwin
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 24 MAY 1775
+1 FAMC @F00905@
+1 NOTE @N00479@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:49
+0 @I08908@ INDI
+1 NAME Jane Gray /Wall/
+2 GIVN Jane Gray
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 27 FEB 1766
+1 DEAT
+2 DATE 22 MAY 1831
+1 FAMC @F00905@
+1 FAMS @F03684@
+1 NOTE @N00480@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:52
+0 @I08911@ INDI
+1 NAME Alexander /Medill/
+2 GIVN Alexander
+2 SURN Medill
+1 SEX M
+1 FAMS @F00475@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:35:27
+0 @I08912@ INDI
+1 NAME Peter Gray /Wall/
+2 GIVN Peter Gray
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 27 FEB 1766
+1 FAMC @F00905@
+1 NOTE @N00481@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:58
+0 @I08913@ INDI
+1 NAME Michael /Wall/
+2 GIVN Michael
+2 SURN Wall
+1 SEX M
+1 FAMC @F03686@
+1 FAMS @F03685@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:57
+0 @I08914@ INDI
+1 NAME William /Wall/
+2 GIVN William
+2 SURN Wall
+1 SEX M
+1 FAMC @F03686@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @I08915@ INDI
+1 NAME John /Wall/
+2 GIVN John
+2 SURN Wall
+1 SEX M
+1 FAMC @F03686@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:53
+0 @I08916@ INDI
+1 NAME  /Wall/
+2 SURN Wall
+1 SEX M
+1 FAMS @F03686@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:46
+0 @I08917@ INDI
+1 NAME Rebecca /Wall/
+2 GIVN Rebecca
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 1838
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:58
+0 @I08918@ INDI
+1 NAME Elizabeth /Wall/
+2 GIVN Elizabeth
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 1841
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:50
+0 @I08919@ INDI
+1 NAME Thomas A. /Wall/
+2 GIVN Thomas A.
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1842
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @I08920@ INDI
+1 NAME Sarah /Wall/
+2 GIVN Sarah
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 1844
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:59
+0 @I08921@ INDI
+1 NAME Alexander /Wall/
+2 GIVN Alexander
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1847
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:47
+0 @I08922@ INDI
+1 NAME John T. /Wall/
+2 GIVN John T.
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1849
+2 PLAC Coosa County, Alabama, USA
+1 FAMC @F03666@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:54
+0 @I08944@ INDI
+1 NAME James B. /Wall/
+2 GIVN James B.
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1820
+1 FAMC @F00903@
+1 FAMS @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:52
+0 @I08945@ INDI
+1 NAME Ann //
+2 GIVN Ann
+1 SEX F
+1 BIRT
+2 DATE 1823
+2 PLAC Alabama, USA
+1 FAMS @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:17:04
+0 @I08946@ INDI
+1 NAME Sarah /Wall/
+2 GIVN Sarah
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 1839
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:59
+0 @I08947@ INDI
+1 NAME John /Wall/
+2 GIVN John
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1841
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:53
+0 @I08948@ INDI
+1 NAME Isaac /Wall/
+2 GIVN Isaac
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1844
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:51
+0 @I08949@ INDI
+1 NAME Elizabeth /Wall/
+2 GIVN Elizabeth
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 1846
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:50
+0 @I08950@ INDI
+1 NAME Carter /Wall/
+2 GIVN Carter
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 1847
+1 DEAT
+2 DATE 1923
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:48
+0 @I08951@ INDI
+1 NAME Martha /Wall/
+2 GIVN Martha
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 1850
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:55
+0 @I08952@ INDI
+1 NAME Ella /Wall/
+2 GIVN Ella
+2 SURN Wall
+1 SEX F
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:50
+0 @I08953@ INDI
+1 NAME Callie /Wall/
+2 GIVN Callie
+2 SURN Wall
+1 SEX F
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:48
+0 @I08954@ INDI
+1 NAME Manervia /Wall/
+2 GIVN Manervia
+2 SURN Wall
+1 SEX F
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:55
+0 @I08955@ INDI
+1 NAME Adell /Wall/
+2 GIVN Adell
+2 SURN Wall
+1 SEX M
+1 FAMC @F03697@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:46
+0 @I11103@ INDI
+1 NAME James /Wall/
+2 GIVN James
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 2 DEC 1767
+1 FAMC @F00905@
+1 FAMS @F04328@
+1 NOTE @N00528@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:52
+0 @I11106@ INDI
+1 NAME  /Shore/
+2 SURN Shore
+1 SEX F
+1 FAMS @F04328@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:06
+0 @I11107@ INDI
+1 NAME Jessie //
+2 GIVN Jessie
+1 SEX F
+1 FAMS @F00467@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:19:29
+0 @I11150@ INDI
+1 NAME Joseph /Woods/
+2 GIVN Joseph
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 31 DEC 1791
+2 PLAC Burke County, North Carolina, USA
+1 DEAT
+2 DATE BEF 1850
+2 PLAC Haywood County, Tennessee, USA
+1 FAMC @F03672@
+1 FAMS @F04336@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:51
+0 @I11151@ INDI
+1 NAME Samuel /Woods/
+2 GIVN Samuel
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 20 JAN 1794
+2 PLAC Burke County, North Carolina, USA
+1 DEAT
+2 DATE 12 MAY 1814
+2 PLAC Madison County, Georgia, USA
+1 FAMC @F03672@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I11152@ INDI
+1 NAME Martha /Woods/
+2 GIVN Martha
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 8 FEB 1796
+2 PLAC Elbert County, Georgia, USA
+1 DEAT
+2 DATE 1890
+2 PLAC Madison County, Georgia, USA
+1 FAMC @F03672@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I11153@ INDI
+1 NAME Robert /Woods/
+2 GIVN Robert
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 19 NOV 1797
+2 PLAC Elbert County, Georgia, USA
+1 DEAT
+2 DATE 2 JAN 1870
+2 PLAC Madison County, Georgia, USA
+1 FAMC @F03672@
+1 FAMS @F04337@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I11154@ INDI
+1 NAME Francis K. /Woods/
+2 GIVN Francis K.
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 29 OCT 1801
+2 PLAC Elbert County, Georgia, USA
+1 DEAT
+2 DATE 1836
+2 PLAC Pike County, Georgia, USA
+1 FAMC @F03672@
+1 FAMS @F04338@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I11155@ INDI
+1 NAME Benjamin White /Woods/
+2 GIVN Benjamin White
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 14 JAN 1804
+2 PLAC Elbert County, Georgia, USA
+1 DEAT
+2 DATE 18 MAY 1879
+2 PLAC Madison County, Georgia, USA
+1 FAMC @F03672@
+1 FAMS @F04339@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I11156@ INDI
+1 NAME Andrew /Woods/
+2 GIVN Andrew
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1806
+2 PLAC Elbert County, Georgia, USA
+1 DEAT
+2 DATE 18 NOV 1812
+1 FAMC @F03672@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I11157@ INDI
+1 NAME James S. /Woods/
+2 GIVN James S.
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 6 MAR 1808
+2 PLAC Elbert County, Georgia, USA
+1 DEAT
+2 DATE 11 DEC 1854
+1 FAMC @F03672@
+1 FAMS @F04340@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I11158@ INDI
+1 NAME Catherine /Woods/
+2 GIVN Catherine
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 2 DEC 1809
+2 PLAC Elbert County, Georgia, USA
+1 DEAT
+2 DATE 6 MAY 1884
+1 FAMC @F03672@
+1 FAMS @F04341@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I11159@ INDI
+1 NAME William /Woods/
+2 GIVN William
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 17 DEC 1812
+2 PLAC Madison County, Georgia, USA
+1 DEAT
+2 DATE 12 MAR 1901
+1 FAMC @F03672@
+1 FAMS @F04342@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I11160@ INDI
+1 NAME Mary Ann /Woods/
+2 GIVN Mary Ann
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 1814
+2 PLAC Madison County, Georgia, USA
+1 FAMC @F03672@
+1 FAMS @F04343@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I11161@ INDI
+1 NAME Elizabeth P. /Woods/
+2 GIVN Elizabeth P.
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 21 AUG 1819
+2 PLAC Madison County, Georgia, USA
+1 DEAT
+2 DATE 4 APR 1900
+1 FAMC @F03672@
+1 FAMS @F04344@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I11162@ INDI
+1 NAME Mary /Campbell/
+2 GIVN Mary
+2 SURN Campbell
+1 SEX F
+1 FAMS @F04336@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:41
+0 @I11163@ INDI
+1 NAME Martha /Green/
+2 GIVN Martha
+2 SURN Green
+1 SEX F
+1 FAMS @F04337@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:01
+0 @I11164@ INDI
+1 NAME Phebe //
+2 GIVN Phebe
+1 SEX F
+1 FAMS @F04338@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:21:10
+0 @I11165@ INDI
+1 NAME Elizabeth Armstrong /Groves/
+2 GIVN Elizabeth Armstrong
+2 SURN Groves
+1 SEX F
+1 FAMS @F04339@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:08
+0 @I11166@ INDI
+1 NAME Zemula W. /Groves/
+2 GIVN Zemula W.
+2 SURN Groves
+1 SEX F
+1 FAMS @F04340@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:08
+0 @I11167@ INDI
+1 NAME Andrew /Millican/
+2 GIVN Andrew
+2 SURN Millican
+1 SEX M
+1 FAMS @F04341@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:35:51
+0 @I11168@ INDI
+1 NAME Emeline C. /Cooper/
+2 GIVN Emeline C.
+2 SURN Cooper
+1 SEX F
+1 FAMS @F04342@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:23
+0 @I11169@ INDI
+1 NAME John E. /Waters/
+2 GIVN John E.
+2 SURN Waters
+1 SEX M
+1 TITL Captain
+1 FAMS @F04343@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:07
+0 @I11170@ INDI
+1 NAME Francis Evans /Power/
+2 GIVN Francis Evans
+2 SURN Power
+1 SEX M
+1 FAMS @F04344@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:11
+0 @I11557@ INDI
+1 NAME Samuel /Woods/
+2 GIVN Samuel
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE BEF 1775
+2 PLAC Rowan County, North Carolina, USA
+1 DEAT
+2 DATE 1828
+2 PLAC Madison County, Georgia, USA
+1 FAMC @F03673@
+1 FAMS @F04438@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I11558@ INDI
+1 NAME Charity /Woods/
+2 GIVN Charity
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE ABT 1770
+2 PLAC Burke County, North Carolina, USA
+1 DEAT
+2 DATE AFT 1840
+2 PLAC Marshall County, Tennessee, USA
+1 FAMC @F03673@
+1 FAMS @F04439@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I11559@ INDI
+1 NAME Sarah /Woods/
+2 GIVN Sarah
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE ABT 1774
+2 PLAC Burke County, North Carolina, USA
+1 DEAT
+2 DATE ABT 1798
+2 PLAC Elbert County, Georgia, USA
+1 FAMC @F03673@
+1 FAMS @F04440@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I11560@ INDI
+1 NAME Andrew /Woods/
+2 GIVN Andrew
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE ABT 1770
+2 PLAC Burke County, North Carolina, USA
+1 DEAT
+2 DATE 1804
+2 PLAC Elbert County, Georgia, USA
+1 FAMC @F03673@
+1 FAMS @F04441@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I11561@ INDI
+1 NAME Francis Harper /Woods/
+2 GIVN Francis Harper
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 13 JUN 1776
+2 PLAC Burke County, North Carolina, USA
+1 DEAT
+2 DATE 28 MAR 1849
+2 PLAC Marshall County, Tennessee, USA
+1 FAMC @F03673@
+1 FAMS @F04442@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I11562@ INDI
+1 NAME James /Woods/
+2 GIVN James
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 1782
+2 PLAC Burke County, North Carolina, USA
+1 DEAT
+2 DATE 11 OCT 1852
+2 PLAC Marshall County, Tennessee, USA
+1 FAMC @F03673@
+1 FAMS @F04443@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I11563@ INDI
+1 NAME Catherine /Woods/
+2 GIVN Catherine
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 1786
+2 PLAC Burke County, North Carolina, USA
+1 DEAT
+2 DATE 1836
+2 PLAC Hall County, Georgia, USA
+1 FAMC @F03673@
+1 FAMS @F04444@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I11564@ INDI
+1 NAME Margaret /Woods/
+2 GIVN Margaret
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE 4 APR 1791
+2 PLAC Burke County, North Carolina, USA
+1 DEAT
+2 DATE 9 AUG 1841
+2 PLAC Hall County, Georgia, USA
+1 FAMC @F03673@
+1 FAMS @F04445@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:51
+0 @I11565@ INDI
+1 NAME Samuel /Woods/
+2 GIVN Samuel
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE ABT 1710
+2 PLAC Ireland
+1 FAMS @F04446@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @I11566@ INDI
+1 NAME Ann //
+2 GIVN Ann
+1 SEX F
+1 FAMS @F04446@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:17:04
+0 @I11567@ INDI
+1 NAME Andrew /Woods/
+2 GIVN Andrew
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE ABT 1740
+1 FAMC @F04446@
+1 FAMS @F04447@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I11568@ INDI
+1 NAME Rebeckah /Woods/
+2 GIVN Rebeckah
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE ABT 1740
+1 FAMC @F04446@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I11569@ INDI
+1 NAME Isabel /Woods/
+2 GIVN Isabel
+2 SURN Woods
+1 SEX F
+1 FAMC @F04446@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I11570@ INDI
+1 NAME Margaret /Woods/
+2 GIVN Margaret
+2 SURN Woods
+1 SEX F
+1 BIRT
+2 DATE ABT 1740
+1 FAMC @F04446@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:51
+0 @I11571@ INDI
+1 NAME Elizabeth /Woods/
+2 GIVN Elizabeth
+2 SURN Woods
+1 SEX F
+1 FAMC @F04446@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:49
+0 @I11572@ INDI
+1 NAME Martha /Woods/
+2 GIVN Martha
+2 SURN Woods
+1 SEX F
+1 FAMC @F04446@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:52
+0 @I11573@ INDI
+1 NAME James /Woods/
+2 GIVN James
+2 SURN Woods
+1 SEX M
+1 DEAT
+2 DATE ABT 1781
+2 PLAC Rowan County, North Carolina, USA
+1 FAMC @F04446@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:50
+0 @I11574@ INDI
+1 NAME Alexander /Woods/
+2 GIVN Alexander
+2 SURN Woods
+1 SEX M
+1 BIRT
+2 DATE 1757
+1 FAMC @F04446@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:48
+0 @I11575@ INDI
+1 NAME Jean //
+2 GIVN Jean
+1 SEX F
+1 FAMS @F04447@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:19:29
+0 @I11576@ INDI
+1 NAME Elizabeth /Ebehart/
+2 GIVN Elizabeth
+2 SURN Ebehart
+1 SEX F
+1 FAMS @F04438@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:28
+0 @I11577@ INDI
+1 NAME William Allen David /Ewing/
+2 GIVN William Allen David
+2 SURN Ewing
+1 SEX M
+1 BIRT
+2 DATE BEF 1798
+2 PLAC Elbert County, Georgia, USA
+1 FAMS @F04439@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:58
+0 @I11578@ INDI
+1 NAME James B. /Griffeth/
+2 GIVN James B.
+2 SURN Griffeth
+1 SEX M
+1 FAMS @F04440@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:05
+0 @I11579@ INDI
+1 NAME Ann /Ewing/
+2 GIVN Ann
+2 SURN Ewing
+1 SEX F
+1 FAMS @F04441@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:58
+0 @I11580@ INDI
+1 NAME Martha /Leeper/
+2 GIVN Martha
+2 SURN Leeper
+1 SEX F
+1 FAMS @F04442@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:32:54
+0 @I11581@ INDI
+1 NAME Jane /Long/
+2 GIVN Jane
+2 SURN Long
+1 SEX F
+1 FAMS @F04443@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:33:13
+0 @I11582@ INDI
+1 NAME John /Eberhart/
+2 GIVN John
+2 SURN Eberhart
+1 SEX M
+1 FAMS @F04444@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:28
+0 @I11583@ INDI
+1 NAME Jacob /Eberhart/
+2 GIVN Jacob
+2 SURN Eberhart
+1 SEX M
+1 FAMS @F04445@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:28
+0 @I11607@ INDI
+1 NAME Thomas Allen /Teel/
+2 GIVN Thomas Allen
+2 SURN Teel
+1 SEX M
+1 FAMC @F04461@
+1 FAMS @F04460@
+1 CHAN
+2 DATE 28 APR 2010
+3 TIME 06:46:33
+0 @I11608@ INDI
+1 NAME William /Teel/
+2 GIVN William
+2 SURN Teel
+1 SEX M
+1 FAMS @F04461@
+1 NOTE @N00587@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:41
+0 @I11609@ INDI
+1 NAME Melissa Haseltine /Guthrie/
+2 GIVN Melissa Haseltine
+2 SURN Guthrie
+1 SEX F
+1 FAMS @F04460@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:18
+0 @I11927@ INDI
+1 NAME William /Gray/
+2 GIVN William
+2 SURN Gray
+1 SEX M
+1 BIRT
+2 DATE 12 APR 1732
+1 DEAT
+2 DATE 2 OCT 1750
+1 FAMC @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:01
+0 @I11928@ INDI
+1 NAME Elizabeth /Gray/
+2 GIVN Elizabeth
+2 SURN Gray
+1 SEX F
+1 BIRT
+2 DATE 16 JAN 1736
+1 FAMC @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I11929@ INDI
+1 NAME John /Gray/
+2 GIVN John
+2 SURN Gray
+1 SEX M
+1 BIRT
+2 DATE 25 JUL 1741
+1 DEAT
+2 DATE 4 APR 1760
+1 FAMC @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I11930@ INDI
+1 NAME Peter /Gray/
+2 GIVN Peter
+2 SURN Gray
+1 SEX M
+1 BIRT
+2 DATE 23 JUN 1745
+1 DEAT
+2 DATE 26 DEC 1761
+1 FAMC @F00932@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:00
+0 @I11931@ INDI
+1 NAME William Ashley /Wall/
+2 GIVN William Ashley
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 10 JUL 1884
+2 PLAC Titus County, Texas, USA
+1 DEAT
+2 DATE 26 OCT 1886
+2 PLAC Titus County, Texas, USA
+1 BURI
+2 PLAC Concord Cemty.
+1 FAMC @F00899@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @I11932@ INDI
+1 NAME Albert Briton /Wall/
+2 GIVN Albert Briton
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE 10 JUL 1884
+2 PLAC Titus County, Texas, USA
+1 DEAT
+2 DATE 1 DEC 1884
+2 PLAC Titus County, Texas, USA
+1 BURI
+2 PLAC Concord Cemty.
+1 FAMC @F00899@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:47
+0 @I11933@ INDI
+1 NAME Walter Samuel /Wall/
+2 GIVN Walter Samuel
+2 SURN Wall
+1 NAME Lemuel Wall //
+2 GIVN Lemuel Wall
+1 SEX M
+1 BIRT
+2 DATE 3 OCT 1886
+2 PLAC Titus County, Texas, USA
+1 DEAT
+2 DATE 3 JUN 1887
+2 PLAC Titus County, Texas, USA
+1 BURI
+2 PLAC Concord Cemty.
+1 FAMC @F00899@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @I11950@ INDI
+1 NAME Parthena Clementine /Oxford/
+2 GIVN Parthena Clementine
+2 SURN Oxford
+1 SEX F
+1 FAMS @F00900@
+1 NOTE @N00630@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:25
+0 @I12009@ INDI
+1 NAME Olton Austin /Teel/
+2 GIVN Olton Austin
+2 SURN Teel
+1 SEX M
+1 FAMC @F00478@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @I12010@ INDI
+1 NAME Gaston Leon /Teel/
+2 GIVN Gaston Leon
+2 SURN Teel
+1 SEX M
+1 FAMC @F00478@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @I12011@ INDI
+1 NAME Lindel Jewel /Teel/
+2 GIVN Lindel Jewel
+2 SURN Teel
+1 SEX F
+1 FAMC @F00478@
+1 NOTE @N00633@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @I12012@ INDI
+1 NAME Alta Loma /Teel/
+2 GIVN Alta Loma
+2 SURN Teel
+1 SEX F
+1 FAMC @F00478@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @I12016@ INDI
+1 NAME Sarah Elizabeth /Wall/
+2 GIVN Sarah Elizabeth
+2 SURN Wall
+1 SEX F
+1 BIRT
+2 DATE 23 DEC 1778
+2 PLAC Greensville County, Virginia, USA
+1 FAMC @F00905@
+1 FAMS @F04581@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:59
+0 @I12017@ INDI
+1 NAME Thomas /Shore/
+2 GIVN Thomas
+2 SURN Shore
+1 SEX M
+1 FAMS @F03684@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:06
+0 @I12018@ INDI
+1 NAME John /Grayson/
+2 GIVN John
+2 SURN Grayson
+1 SEX M
+1 FAMS @F03682@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:01
+0 @I12019@ INDI
+1 NAME John /Fisher/
+2 GIVN John
+2 SURN Fisher
+1 SEX M
+1 FAMS @F03669@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:27:09
+0 @I12020@ INDI
+1 NAME Thomas /Bennett/
+2 GIVN Thomas
+2 SURN Bennett
+1 SEX M
+1 FAMS @F04581@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:40
+0 @I12021@ INDI
+1 NAME Joseph Gray /Wall/
+2 GIVN Joseph Gray
+2 SURN Wall
+1 SEX M
+1 FAMC @F00904@
+1 NOTE @N00634@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:54
+0 @I12022@ INDI
+1 NAME John /Wall/
+2 GIVN John
+2 SURN Wall
+1 SEX M
+1 BIRT
+2 DATE BET 1785 AND 1788
+1 DEAT
+2 DATE OCT 1808
+2 PLAC Greensville County, Virginia, USA
+1 FAMC @F00904@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:53
+0 @I12401@ INDI
+1 NAME John Wesley /Coggins/
+2 GIVN John Wesley
+2 SURN Coggins
+1 SEX M
+1 FAMC @F00476@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:17
+0 @F00464@ FAM
+1 HUSB @I01096@
+1 WIFE @I01098@
+1 MARR
+2 DATE 5 DEC 1936
+2 PLAC Atoka or Antlers, OK
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:58
+0 @F00466@ FAM
+1 HUSB @I01104@
+1 WIFE @I01103@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:29
+0 @F00467@ FAM
+1 HUSB @I01105@
+1 WIFE @I11107@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:16
+0 @F00468@ FAM
+1 HUSB @I01107@
+1 WIFE @I01106@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:41
+0 @F00470@ FAM
+1 HUSB @I01109@
+1 WIFE @I02257@
+1 MARR
+2 PLAC Mississippi, USA
+1 CHIL @I07770@
+1 CHIL @I01186@
+1 CHIL @I02258@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:01
+0 @F00472@ FAM
+1 HUSB @I01110@
+1 WIFE @I01111@
+1 MARR
+2 DATE 1 NOV 1877
+2 PLAC Tallapoosa County, Alabama, USA
+1 CHIL @I07990@
+1 CHIL @I01197@
+1 CHIL @I07943@
+1 CHIL @I01125@
+1 CHIL @I07955@
+1 CHIL @I07954@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:41
+0 @F00473@ FAM
+1 HUSB @I01112@
+1 WIFE @I08883@
+1 MARR
+2 DATE 16 JAN 1821
+2 PLAC Madison County, Georgia, USA
+1 CHIL @I01123@
+1 CHIL @I01117@
+1 CHIL @I08881@
+1 CHIL @I01116@
+1 CHIL @I01118@
+1 CHIL @I01122@
+1 CHIL @I01114@
+1 CHIL @I01121@
+1 CHIL @I01124@
+1 CHIL @I01120@
+1 CHIL @I01113@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:54
+0 @F00474@ FAM
+1 HUSB @I01113@
+1 WIFE @I08879@
+1 MARR
+2 DATE 6 APR 1845
+1 CHIL @I08885@
+1 CHIL @I08887@
+1 CHIL @I01111@
+1 CHIL @I08886@
+1 CHIL @I08884@
+1 CHIL @I08888@
+1 CHIL @I08891@
+1 CHIL @I08892@
+1 CHIL @I08889@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:54
+0 @F00475@ FAM
+1 HUSB @I08911@
+1 WIFE @I01115@
+1 MARR
+2 DATE 6 NOV 1792
+2 PLAC Greensville County, Virginia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:32
+0 @F00476@ FAM
+1 HUSB @I08874@
+1 WIFE @I01116@
+1 CHIL @I12401@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:17
+0 @F00477@ FAM
+1 HUSB @I08880@
+1 WIFE @I01118@
+1 MARR
+2 DATE 26 DEC 1858
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:32
+0 @F00478@ FAM
+1 HUSB @I01125@
+1 WIFE @I05662@
+1 CHIL @I12012@
+1 CHIL @I12010@
+1 CHIL @I12011@
+1 CHIL @I12009@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @F00500@ FAM
+1 HUSB @I01164@
+1 WIFE @I01175@
+1 MARR
+2 DATE 4 JUL 1939
+2 PLAC Sherman, Texas, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:58
+0 @F00510@ FAM
+1 HUSB @I01186@
+1 WIFE @I01197@
+1 MARR
+2 DATE 22 APR 1897
+2 PLAC Gunter, Grayson, Texas, USA
+1 CHIL @I01164@
+1 CHIL @I01105@
+1 CHIL @I01102@
+1 CHIL @I01096@
+1 CHIL @I01103@
+1 CHIL @I01106@
+1 NOTE @N00723@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:58
+0 @F00894@ FAM
+1 HUSB @I02258@
+1 WIFE @I05629@
+1 CHIL @I07828@
+1 CHIL @I05607@
+1 CHIL @I05601@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:55
+0 @F00895@ FAM
+1 HUSB @I02260@
+1 WIFE @I02261@
+1 MARR
+2 DATE 16 MAY 1847
+2 PLAC Coosa County, Alabama, USA
+1 CHIL @I01109@
+1 CHIL @I02268@
+1 CHIL @I02262@
+1 CHIL @I02267@
+1 CHIL @I02264@
+1 CHIL @I02266@
+1 CHIL @I02263@
+1 CHIL @I02265@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @F00896@ FAM
+1 HUSB @I02262@
+1 WIFE @I02269@
+1 CHIL @I02316@
+1 CHIL @I02305@
+1 CHIL @I02308@
+1 CHIL @I02307@
+1 CHIL @I02309@
+1 CHIL @I02276@
+1 CHIL @I02306@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:01
+0 @F00897@ FAM
+1 HUSB @I02280@
+1 WIFE @I02263@
+1 CHIL @I02329@
+1 CHIL @I02332@
+1 CHIL @I02331@
+1 CHIL @I02333@
+1 CHIL @I02330@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:16
+0 @F00898@ FAM
+1 HUSB @I02281@
+1 WIFE @I02264@
+1 CHIL @I02339@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:35:07
+0 @F00899@ FAM
+1 HUSB @I02265@
+1 WIFE @I02282@
+1 CHIL @I11932@
+1 CHIL @I02344@
+1 CHIL @I02342@
+1 CHIL @I02340@
+1 CHIL @I02341@
+1 CHIL @I02343@
+1 CHIL @I02345@
+1 CHIL @I11933@
+1 CHIL @I11931@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @F00900@ FAM
+1 HUSB @I02266@
+1 WIFE @I11950@
+1 MARR
+2 DATE 23 AUG 1883
+2 PLAC Wise County, Texas, USA
+1 CHIL @I02353@
+1 CHIL @I02352@
+1 CHIL @I02354@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:01
+0 @F00901@ FAM
+1 HUSB @I02283@
+1 WIFE @I02267@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:52
+0 @F00902@ FAM
+1 HUSB @I02268@
+1 WIFE @I02284@
+1 MARR
+2 DATE 4 JAN 1899
+1 CHIL @I02358@
+1 CHIL @I02355@
+1 CHIL @I02356@
+1 CHIL @I02357@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:54
+0 @F00903@ FAM
+1 HUSB @I02270@
+1 WIFE @I02271@
+1 MARR
+2 DATE 3 SEP 1808
+2 PLAC Greensville County, Virginia, USA
+1 CHIL @I08843@
+1 CHIL @I08848@
+1 CHIL @I08849@
+1 CHIL @I08857@
+1 CHIL @I08853@
+1 CHIL @I08846@
+1 CHIL @I08944@
+1 CHIL @I02260@
+1 CHIL @I08850@
+1 CHIL @I08852@
+1 CHIL @I08851@
+1 CHIL @I08847@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @F00904@ FAM
+1 HUSB @I02272@
+1 WIFE @I02273@
+1 MARR
+2 DATE 15 SEP 1784
+2 PLAC Greensville County, Virginia, USA
+1 CHIL @I08905@
+1 CHIL @I02270@
+1 CHIL @I12022@
+1 CHIL @I12021@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:54
+0 @F00905@ FAM
+1 HUSB @I02274@
+1 WIFE @I08904@
+1 MARR
+2 DATE 12 DEC 1757
+2 PLAC Southampton County, Virginia, USA
+1 CHIL @I08907@
+1 CHIL @I02275@
+1 CHIL @I11103@
+1 CHIL @I08908@
+1 CHIL @I02272@
+1 CHIL @I08859@
+1 CHIL @I01115@
+1 CHIL @I08902@
+1 CHIL @I08912@
+1 CHIL @I02323@
+1 CHIL @I12016@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:59
+0 @F00932@ FAM
+1 HUSB @I02318@
+1 WIFE @I02319@
+1 MARR
+2 DATE 14 DEC 1729
+1 CHIL @I08864@
+1 CHIL @I08863@
+1 CHIL @I11928@
+1 CHIL @I08867@
+1 CHIL @I11929@
+1 CHIL @I08866@
+1 CHIL @I08865@
+1 CHIL @I07786@
+1 CHIL @I11930@
+1 CHIL @I08904@
+1 CHIL @I11927@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:01
+0 @F00933@ FAM
+1 HUSB @I02320@
+1 WIFE @I02321@
+1 MARR
+2 DATE 11 JAN 1762
+1 CHIL @I02273@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:28
+0 @F00934@ FAM
+1 HUSB @I02322@
+1 WIFE @I08862@
+1 MARR
+2 DATE 15 MAR 1783
+2 PLAC Virginia, USA
+1 CHIL @I02271@
+1 CHIL @I08861@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:48
+0 @F00935@ FAM
+1 HUSB @I02324@
+1 WIFE @I02325@
+1 MARR
+2 DATE 20 JUL 1826
+2 PLAC Butts County, Georgia, USA
+1 CHIL @I02261@
+1 CHIL @I02364@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:17
+0 @F01023@ FAM
+1 HUSB @I02588@
+1 WIFE @I05712@
+1 MARR
+2 DATE 30 JUL 1860
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:46:28
+0 @F02267@ FAM
+1 HUSB @I05702@
+1 WIFE @I05005@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:46:05
+0 @F02456@ FAM
+1 HUSB @I05605@
+1 WIFE @I05606@
+1 CHIL @I05850@
+1 CHIL @I05847@
+1 CHIL @I05907@
+1 CHIL @I05849@
+1 CHIL @I07208@
+1 CHIL @I05857@
+1 CHIL @I05848@
+1 CHIL @I02257@
+1 CHIL @I05949@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:13
+0 @F02480@ FAM
+1 HUSB @I05640@
+1 WIFE @I05641@
+1 CHIL @I05605@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:13
+0 @F02506@ FAM
+1 HUSB @I05692@
+1 WIFE @I05904@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:46:32
+0 @F02508@ FAM
+1 HUSB @I05914@
+1 WIFE @I05694@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:46:27
+0 @F02520@ FAM
+1 HUSB @I05711@
+1 WIFE @I05708@
+1 CHIL @I05005@
+1 CHIL @I05904@
+1 CHIL @I05914@
+1 CHIL @I05912@
+1 CHIL @I05696@
+1 CHIL @I05606@
+1 CHIL @I07141@
+1 CHIL @I06987@
+1 CHIL @I02588@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:06
+0 @F02528@ FAM
+1 HUSB @I07141@
+1 WIFE @I05724@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:46:28
+0 @F02565@ FAM
+1 HUSB @I05951@
+1 WIFE @I05848@
+1 CHIL @I07744@
+1 CHIL @I07745@
+1 CHIL @I07743@
+1 CHIL @I07742@
+1 CHIL @I07746@
+1 CHIL @I07747@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:52
+0 @F02569@ FAM
+1 HUSB @I07771@
+1 WIFE @I05857@
+1 CHIL @I07774@
+1 CHIL @I07772@
+1 CHIL @I07778@
+1 CHIL @I07773@
+1 CHIL @I07775@
+1 CHIL @I07777@
+1 CHIL @I07776@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:33
+0 @F02603@ FAM
+1 HUSB @I05913@
+1 CHIL @I05711@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:30:05
+0 @F02607@ FAM
+1 HUSB @I05949@
+1 WIFE @I07748@
+1 CHIL @I07752@
+1 CHIL @I07749@
+1 CHIL @I07751@
+1 CHIL @I07755@
+1 CHIL @I07756@
+1 CHIL @I07758@
+1 CHIL @I07753@
+1 CHIL @I07750@
+1 CHIL @I07754@
+1 CHIL @I07757@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:13
+0 @F02608@ FAM
+1 HUSB @I05949@
+1 WIFE @I07760@
+1 CHIL @I07759@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:13
+0 @F03257@ FAM
+1 HUSB @I07787@
+1 WIFE @I07786@
+1 MARR
+2 DATE 13 FEB 1753
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:19
+0 @F03340@ FAM
+1 HUSB @I07990@
+1 WIFE @I07991@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:22
+0 @F03664@ FAM
+1 HUSB @I08843@
+1 WIFE @I08844@
+1 CHIL @I08845@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:01
+0 @F03666@ FAM
+1 HUSB @I08847@
+1 WIFE @I08868@
+1 CHIL @I08871@
+1 CHIL @I08921@
+1 CHIL @I08918@
+1 CHIL @I08869@
+1 CHIL @I08922@
+1 CHIL @I08917@
+1 CHIL @I08920@
+1 CHIL @I08919@
+1 CHIL @I08870@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @F03667@ FAM
+1 HUSB @I08854@
+1 WIFE @I08852@
+1 MARR
+2 DATE 13 NOV 1837
+1 CHIL @I08855@
+1 CHIL @I08856@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:16
+0 @F03668@ FAM
+1 HUSB @I08858@
+1 WIFE @I08853@
+1 MARR
+2 DATE 19 NOV 1846
+2 PLAC Coosa County, Alabama, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:38
+0 @F03669@ FAM
+1 HUSB @I12019@
+1 WIFE @I08859@
+1 MARR
+2 DATE 22 FEB 1799
+2 PLAC Greensville County, Virginia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:38
+0 @F03672@ FAM
+1 HUSB @I08875@
+1 WIFE @I08876@
+1 MARR
+2 DATE 1790
+2 PLAC Burke County, North Carolina, USA
+1 CHIL @I01112@
+1 CHIL @I11156@
+1 CHIL @I11155@
+1 CHIL @I11158@
+1 CHIL @I11161@
+1 CHIL @I11154@
+1 CHIL @I11157@
+1 CHIL @I11150@
+1 CHIL @I11152@
+1 CHIL @I11160@
+1 CHIL @I11153@
+1 CHIL @I11151@
+1 CHIL @I11159@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @F03673@ FAM
+1 HUSB @I08877@
+1 WIFE @I08878@
+1 MARR
+2 DATE ABT 1765
+2 PLAC Rowan County, North Carolina, USA
+1 CHIL @I11560@
+1 CHIL @I11563@
+1 CHIL @I11558@
+1 CHIL @I11561@
+1 CHIL @I11562@
+1 CHIL @I11564@
+1 CHIL @I08875@
+1 CHIL @I11557@
+1 CHIL @I11559@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @F03674@ FAM
+1 HUSB @I08882@
+1 WIFE @I08881@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:38
+0 @F03675@ FAM
+1 HUSB @I08890@
+1 WIFE @I08884@
+1 MARR
+2 DATE 10 NOV 1869
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:38
+0 @F03676@ FAM
+1 HUSB @I08897@
+1 WIFE @I08885@
+1 MARR
+2 DATE 26 APR 1868
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:38
+0 @F03677@ FAM
+1 HUSB @I08898@
+1 WIFE @I08886@
+1 MARR
+2 DATE 31 DEC 1868
+1 CHIL @I06027@
+1 CHIL @I03099@
+1 CHIL @I08747@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:26
+0 @F03678@ FAM
+1 HUSB @I08888@
+1 WIFE @I08899@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:39
+0 @F03679@ FAM
+1 HUSB @I08889@
+1 WIFE @I08900@
+1 MARR
+2 DATE 7 DEC 1876
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:39
+0 @F03680@ FAM
+1 HUSB @I08893@
+1 WIFE @I08891@
+1 CHIL @I08894@
+1 CHIL @I08896@
+1 CHIL @I08895@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:53
+0 @F03681@ FAM
+1 HUSB @I08901@
+1 WIFE @I08892@
+1 MARR
+2 DATE 4 MAR 1883
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:39
+0 @F03682@ FAM
+1 HUSB @I12018@
+1 WIFE @I08902@
+1 MARR
+2 DATE MAR 1801
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:39
+0 @F03683@ FAM
+1 HUSB @I08906@
+1 WIFE @I08905@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:39
+0 @F03684@ FAM
+1 HUSB @I12017@
+1 WIFE @I08908@
+1 MARR
+2 DATE 27 JUN 1793
+2 PLAC Greensville County, Virginia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:47:39
+0 @F03685@ FAM
+1 HUSB @I08913@
+1 CHIL @I08860@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:51
+0 @F03686@ FAM
+1 HUSB @I08916@
+1 CHIL @I02274@
+1 CHIL @I08915@
+1 CHIL @I08913@
+1 CHIL @I08914@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:00
+0 @F03697@ FAM
+1 HUSB @I08944@
+1 WIFE @I08945@
+1 CHIL @I08955@
+1 CHIL @I08953@
+1 CHIL @I08950@
+1 CHIL @I08949@
+1 CHIL @I08952@
+1 CHIL @I08948@
+1 CHIL @I08947@
+1 CHIL @I08954@
+1 CHIL @I08951@
+1 CHIL @I08946@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:59
+0 @F04328@ FAM
+1 HUSB @I11103@
+1 WIFE @I11106@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:16
+0 @F04336@ FAM
+1 HUSB @I11150@
+1 WIFE @I11162@
+1 MARR
+2 DATE 3 JAN 1815
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04337@ FAM
+1 HUSB @I11153@
+1 WIFE @I11163@
+1 MARR
+2 DATE 14 JAN 1819
+2 PLAC Madison County, Georgia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04338@ FAM
+1 HUSB @I11154@
+1 WIFE @I11164@
+1 MARR
+2 DATE 1823
+2 PLAC Madison County, Georgia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04339@ FAM
+1 HUSB @I11155@
+1 WIFE @I11165@
+1 MARR
+2 DATE 25 MAY 1831
+2 PLAC Madison County, Georgia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04340@ FAM
+1 HUSB @I11157@
+1 WIFE @I11166@
+1 MARR
+2 DATE 1833
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04341@ FAM
+1 HUSB @I11167@
+1 WIFE @I11158@
+1 MARR
+2 DATE 24 MAY 1827
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04342@ FAM
+1 HUSB @I11159@
+1 WIFE @I11168@
+1 MARR
+2 DATE 22 DEC 1853
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04343@ FAM
+1 HUSB @I11169@
+1 WIFE @I11160@
+1 MARR
+2 DATE 18 SEP 1853
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04344@ FAM
+1 HUSB @I11170@
+1 WIFE @I11161@
+1 MARR
+2 DATE 17 FEB 1837
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04438@ FAM
+1 HUSB @I11557@
+1 WIFE @I11576@
+1 MARR
+2 DATE ABT 1790
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:23
+0 @F04439@ FAM
+1 HUSB @I11577@
+1 WIFE @I11558@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:23
+0 @F04440@ FAM
+1 HUSB @I11578@
+1 WIFE @I11559@
+1 MARR
+2 DATE ABT 1794
+2 PLAC Burke County, North Carolina, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:23
+0 @F04441@ FAM
+1 HUSB @I11560@
+1 WIFE @I11579@
+1 MARR
+2 DATE 1798
+2 PLAC Elbert County, Georgia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:23
+0 @F04442@ FAM
+1 HUSB @I11561@
+1 WIFE @I11580@
+1 MARR
+2 DATE 1 SEP 1796
+2 PLAC Elbert County, Georgia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:23
+0 @F04443@ FAM
+1 HUSB @I11562@
+1 WIFE @I11581@
+1 MARR
+2 DATE ABT 1807
+2 PLAC Elbert County, Georgia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:23
+0 @F04444@ FAM
+1 HUSB @I11582@
+1 WIFE @I11563@
+1 MARR
+2 DATE ABT 1805
+2 PLAC Elbert County, Georgia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:23
+0 @F04445@ FAM
+1 HUSB @I11583@
+1 WIFE @I11564@
+1 MARR
+2 DATE ABT 1808
+2 PLAC Elbert County, Georgia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:23
+0 @F04446@ FAM
+1 HUSB @I11565@
+1 WIFE @I11566@
+1 CHIL @I11574@
+1 CHIL @I11567@
+1 CHIL @I11571@
+1 CHIL @I11569@
+1 CHIL @I11573@
+1 CHIL @I11570@
+1 CHIL @I11572@
+1 CHIL @I11568@
+1 CHIL @I08877@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:53
+0 @F04447@ FAM
+1 HUSB @I11567@
+1 WIFE @I11575@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:23
+0 @F04460@ FAM
+1 HUSB @I11607@
+1 WIFE @I11609@
+1 CHIL @I01110@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @F04461@ FAM
+1 HUSB @I11608@
+1 CHIL @I11607@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:40
+0 @F04581@ FAM
+1 HUSB @I12020@
+1 WIFE @I12016@
+1 MARR
+2 DATE MAY 1825
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:29
+0 @S00003@ SOUR
+1 TITL clinton.FTW
+1 NOTE @N27588@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:49:00
+0 @S00004@ SOUR
+1 TITL clinton.ged
+1 NOTE @N27589@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:49:00
+0 @N00082@ NOTE Although he was know as "Dandy", Noel Wall said his father told him that his grandmother started to hame him "James Fletcher" but later decided to just use the initials.
+0 @N00084@ NOTE --------------------------------------------------------------------------------
+1 CONT From: Nona Williams [mailto:[email removed]]
+1 CONT Sent: Thursday, July 07, 2005 5:39 PM
+1 CONT To: [email removed]
+1 CONT Subject: Family tree
+1 CONT
+1 CONT Hi Cousin:
+1 CONT I don't think I know you, but I know your family.  I gather you descend from Gus Wall.  I was named for Nona Alene Wall.  I am Nona Ernestine Reed Williams, 82, of Dallas.
+1 CONT I haven't worked on the Heddons in sometime, but would like to compare notes on Elisha.  Regards, Nona
+0 @N00086@ NOTE Information on Gus WALL and his ancestors was provided by Rex L. Wall, [address removed], [email removed].
+1 CONT
+1 CONT Gus served in the Civil War in Atlanta with Company H, 34th Mississippi Regiment.  He was severely wounded in the legs and remained partially crippled for life.
+1 CONT
+1 CONT On February 13, 1999 Rex Wall wrote:
+1 CONT
+1 CONT Patrick D. (Pat) Wall, son of Melville and Minnie Wall is still living.  He will be 93 in July 1999.  He remembers Uncle Gus Wall visiting the Mel Wall family when Pat was a boy.  He remembers Gus hunting quail.  Pat's address is: Rt
+2 CONC  1, [address removed], [phone removed].
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Rex Wall [SMTP:[email removed]]
+1 CONT Sent:	Sunday, February 21, 1999 5:43 PM
+1 CONT Subject:	Re:  Sallie Ayers
+1 CONT
+1 CONT I have no information about Sallie Ayers other than being the first wife of Gus Wall and being buried in the Van Alstyne, Texas Cemetery.
+1 CONT
+1 CONT My Uncle Pat Wall (92-1/2 years old) told me that he had heard that Gus Wall left home at age 14 and joined the Confederate Army.  If you could locate the Hinsons' in Mount Pleasant, Texas and/or the Wall family in Snyder, Texas, the
+2 CONC y may know something about Sallie Ayers.  (This would be the Walter Ret Wall family descendents).
+1 CONT
+1 CONT Somewhere, in my "heap" of notes there is a copy of a letter written by John Jeffries Wall about the time the Civil War ended.  He and his wife, Elizabeth Adams, were living in Tennessee on Wolf River.  They were farmers and in the l
+2 CONC etter he mentioned that Elizabeth had 8 children,--five fine boys.  He also said that Gus was no longer living with them.  When and if I find the letter, I will make a copy and send it to you.
+1 CONT
+1 CONT Rex Wall
+0 @N00087@ NOTE -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Thursday, November 02, 2000 11:56 PM
+1 CONT Subject:	Re: Teel family
+1 CONT
+1 CONT ...I have a newspaper clipping which has been glued in a scrap book about Fletcher Teel.  There is no date so wasn't sure when he died.  It says,"Fletcher Teel Dead.  The funeral of Fletcher Teel will be held at the Methodist Taberna
+2 CONC cle in the city at 2:00 this afternoon, under the auspices of the Woodmen of the World.  The burial will follow at Van Alstyne cemetery.  Mr. Teel formerly lived near Elmont, but for ten years he had been a citizen
+1 CONT of Oklahoma.  He was about 55 years of age and leaves a family.  His home was at Anadarko.  Mr. Teel was an upright citizen and enjoyed the respect and esteem of the people of this section.  Mr. Teel's death ocurred Thursday and foll
+2 CONC owed an operation a week prior at Oklahoma City for gallstones."...
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: Al Teel
+1 CONT Sent: Thursday, June 20, 2002 12:21 PM
+1 CONT Subject: James Fletcher Teel
+1 CONT
+1 CONT SAW YOUR INFORMATION ON JAMES FLETCHER TEEL. MY NAME IS ALLEN DAYTON TEEL.
+1 CONT
+1 CONT JAMES FLETCHER TEEL WAS MY GRANDFATHER.  HE PASSED AWAY PRIOR TO  MY BIRTH IN 1937.  I HAVE THE FOLLOWING INFORMATION ON MY GRANDFATHER.
+1 CONT
+1 CONT JAMES FLETHER TEEL MARRIED JOSEPHINE WOODS ON 1 NOVEMBER 1877.  THEIR CHILDREN WERE:
+1 CONT
+1 CONT MINNIE SERENA TEEL              10/10/1878  MINNIE NEVER MARRIED AND IS BURIED IN VAN ALSTYNE,  I BELIEVE SHE DIED IN LOOKEBA, OKLAHOMA.
+1 CONT
+1 CONT MONROE JACKSON TEEL        12/20/1879 MONROE MARRIED 2 OR THREE TIMES.  HIS FIRST 2 WIVES WERE BOTH NAMED DAISY.  HE DIED IN ABOUT 1954 WHILE ATTENDING A GUTHERIE FAMILY REUNION IN ALABAMA.  HE IS BURIED I BELIEVE IN MORE PARK CALIFO
+2 CONC RNIA.
+1 CONT
+1 CONT ESPA ADDIE TEEL                   7/30/1881 ADDIE PASSED AWAY IN THE EARLY 70?S IN DENNISON, TX.  SHE WAS MARRIED TO WALTER WALL FOR MANY YEARS.  I ATTENDED THEIR 50TH WEDDING ANIVERSARY IN DENNISON IN EITHER 1946 OR 1948.  I DON?T H
+2 CONC AVE ALL OF THEIR CHILDREN BUT CAN OBTAIN THEIR NAMES.  CLYDE AND DANDY ARE TWO THAT I REMEMBER.
+1 CONT
+1 CONT WYATT ALLEN TEEL                 12/11/1983 DIED IN GRAYSON COUNTY TX AT AN EARLY EAGE, IS BURIED I BELIEVE AT VAN ALYSTINE.
+1 CONT
+1 CONT CLOURTINE ANNA TEEL           1/14/1885  PASSED AWAY IN APPROXIMATELY 1901 IS BURIED IN VAN ALYSTINE TX.  ANNA WAS MARRIED TO A GUYCE AND DIED IN CHILD BIRTH.  HER SON WAS LD GYCE AND WAS RAISED MY MINNIE TEEL.  HE DIED A FEW YEARS A
+2 CONC GO IN THE AREA OF YUBA CITY, CALIFORNIA.  HIS FAHER DISAPPEARED AT THE TIME OF ANNAS BIRTH.
+1 CONT
+1 CONT ANDREW DAYTON TEEL          6/21/1890 (MY FATHER)  PASSED AWAY IN PACIFIC GROVE CALIFORNIA ON 1/21/1965.  HE IS BURIED IN HINTON, OKLAHOMA.  HIS CHILDREN WERE:
+1 CONT
+1 CONT DOUGLAS MONROE TEEL (DECEASED AND BURIED AT HINTON OKLAHOMA)
+1 CONT
+1 CONT ELEANOR TEEL (CHATHAM) RESIDES IN TN.
+1 CONT
+1 CONT LEMAN DALE TEEL RESIDES IN HINTON OK
+1 CONT
+1 CONT VEO COLETA TEEL (HOUSE, GUSTAFSON) DIED 2002 BURIED IN MEADE NEBRASKA.
+1 CONT
+1 CONT ALLEN DAYTON TEEL, DALLAS, TX.
+1 CONT
+1 CONT MY MOTHER OFETN SPOKE OF A CLUB FOOT BUTHERIE? WHO DIED IN JAIL IN TALAPOSA COUNTY AFTER SHOOTING AN INDIVIDUAL OVER A POLITICAL ARGUMENT.  I AM INTERESTED IN ANY HISTORY OF THE FAMILY.  I REMEMBER MY FATHER SAYING THAT THERE WAS A W
+2 CONC HOLE COMPANY OF TEELS IN THE CIVIL WAR.  HE ALSO SPOKE OF COUSINS NAMED WOODS.
+1 CONT
+1 CONT GREEN TEEL MOVED TO THE PANHANDLE OF TEXAS AND WAS NOT CLOSE TO THE REST OF THE FAMILY.  FROM BITS AND PIECES I UNDERSTAND THAT HE BECAME QUITE A PROMIMENT CITIZEN.  MY FATHER WAS 47 AT MY BIRTH SO MOST OF THE INFORMATION WAS OBTAINE
+2 CONC D A LITTLE AT A TIME.  MY SISTER ELEANOR OR BROTHER DALE BOTH IN THEIR UPPER 80?S MAY HAVE INFORMATION.
+1 CONT
+1 CONT ALLEN TEEL
+1 CONT 8507 SWANNOAH
+1 CONT DALLAS, [address removed]
+1 CONT [email removed]
+0 @N00088@ NOTE -----Original Message-----
+1 CONT From:	Wanda Ham [SMTP:[email removed]]
+1 CONT Sent:	Saturday, November 06, 1999 2:41 PM
+1 CONT To:	[email removed]
+1 CONT Subject:	Woods family
+1 CONT
+1 CONT [submitter].....I received your Email with the pictures.  I could view them but my computer would only print the left half of the pictures.  I am new at this so maybe you can help me some with the "stuff" I do not know how to do????   How a
+2 CONC re you connected to the Woods family.  I have many pictures but do not have a scanner, yet.  That is the next thing "to buy" on my list.  Where do you live?
+1 CONT I was born and raised in Haskell county, TX where I now reside after our retirement.  We moved back here to get out of the concrete jungle of the Dallas/ Fort Worth area.  We lived over 30 years in Arlington where my husband worked f
+2 CONC or General Motors Corporation.
+1 CONT I have always been told the family of William Franklin and Martha Temperance Woods Dunnam came to Grayson county from Tallapoosa county by wagon.  Do you have any information on this?  Since my grandparents could not write they had n
+2 CONC othing written down.  Since Young A., Simeon Denton,  Wyatt Woods and wife, and the Teel's were in Grayson county also, I have always wondered if they may have come to Texas together.  Do you have any information on this?  Where d
+2 CONC id Young A. live?  My older cousins remember he used to hunt in Muddy Boggy, Oklahoma.  I have attempted to research the Woods family as I have many Dunnam relatives still in Grayson county, but always ran into a brick wall.  My g
+2 CONC randmother used to go back to Alabama by train to visit relatives in Bessemer, AL.  My older brothers told me this, but I was only 6 years old when she died so I remember only bits and pieces about her.  If I had been interested i
+2 CONC n genealogy when my Dad was alive I could have gotten all the information I needed.  He was born in 1885 and the family came to Texas in 1886.  So he knew his Woods grandparents and had a fantastic memory.  But I was not intereste
+2 CONC d in family history until long after he died in 1963 so a whole library of information died with him.
+1 CONT Here is what I have on Abraham Denton Woods and Harriet Sims:
+1 CONT Children
+1 CONT 1.Wyatt Woods                    b. March 9, 1822            m. April 6, 1845            d.Oct.11, 1902
+1 CONT Harriet Sims
+1 CONT 2.   ?
+1 CONT 3.   ?
+1 CONT 4.   ?
+1 CONT 5. Mary Ann Woods              b. May 28, 1857                m. Wyatt Chandler
+1 CONT 6.Margaret Woods                b. March 14, 1832              m.Dec. 26, 1858            d. Jan.19, 1896
+1 CONT George W. Gentry
+1 CONT 7. William Woods
+1 CONT 8. Sarah E. Woods
+1 CONT 9. Martha L. Woods
+1 CONT 10. Caroline G. Woods
+1 CONT 11. Susanah A. Woods
+1 CONT 12. Louisa A. Woods            b. Sept. 24, 1842                m. date unknown                d. July 23, 1932  (Buchanan Cem)
+1 CONT H. C. Head
+1 CONT 13. Lucy J. Woods                                                         m. date unknown
+1 CONT ?      Coggins
+1 CONT 14. Johathan Woods
+1 CONT
+1 CONT Abraham Denton Woods was and ordinary in Buchanan, Ga from 1869 through 1873  (Haralson county) The Woods line goes as this starting from Abraham Denton Woods:
+1 CONT His father:.......Robert Woods                      mother.........Mary (Polly) White
+1 CONT
+1 CONT "     "      ........Samuel Woods                           "   .........Ann   ?
+1 CONT
+1 CONT The Woods family came from Coldwater Creek, Rowan Co. NC  to Paoli  in Madison county, GA.    I have name and wives of Robert and Samuel Woods children and their wives but feel it would be easier for me to Xerox them and mail them to
+2 CONC  you if you will send me your address.  I did not do all this research myself.  There is a gentleman in Georgia who wrote a book on the Woods family.  If he still has some of his books, I am sure he would be happy for you to purch
+2 CONC ase one.  The name of it is A Woods Family History by Elbert Weyman Woods
+1 CONT [address removed]
+1 CONT Jonesboro, [address removed]
+1 CONT
+1 CONT He finds Abraham Denton Woods in Pike county, GA but does not know what happened to him after he left Pike county.  It is an extremely well written book with lots of information worth reading.  Now you and I have to get from Abraham 
+2 CONC Denton up to now. I am always delighted to share any information I have because I have gotten a lot of information by sharing.  To me that is what genealogy is all about.......................Wanda
+0 @N00089@ NOTE -----Original Message-----
+1 CONT From:	Wanda Ham [SMTP:[email removed]]
+1 CONT Sent:	Friday, November 05, 1999 3:07 PM
+1 CONT To:	[email removed]
+1 CONT Subject:	Abraham Denton Woods
+1 CONT
+1 CONT [submitter].......I found your name and address along with information on Abraham Denton Woods.  He was my great-greatgrandfather.  My grandmother left quite a bit of information in her Bible and it doesn't quite coincide with yours.  She w
+2 CONC as Martha Temperance Woods (Dunnam) and her father was Wyatt Woods.  I would be glad to share the information I have with you if you will share yours in return. Young A. Woods was one of her brothers.  I know where her sister Jose
+2 CONC phine Christian Woods (Teel) and her brother Simeon Denton Woods are buried as well as others.
+1 CONT Grandma Dunnam lived with us for many years and my dad paid for her funeral.  How are you related to the Woods family?
+1 CONT Looking forward to hearing from you.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Wanda Ham [SMTP:[email removed]]
+1 CONT Sent:	Saturday, November 06, 1999 1:19 AM
+1 CONT To:	[email removed]
+1 CONT Subject:	Woods family
+1 CONT
+1 CONT [submitter]...I will send you the information Grandma Dunnam left in her bible and other info I know to be true.
+1 CONT
+1 CONT Abraham Denton Woods.....b. Nov 29, 1799            m.Eleanor Manery, Jan. 16, 1821
+1 CONT d.  March 26, 1880                                                   b. Sept.    ,1802    d. March 31. 1892
+1 CONT On AdW's cemetery marker it has him born Nov.27, 1779  and died March 26, 1880.  If he had been born in 1779 and died in 1880 that would have made him 101 years of age, which is possible.  I need to get his death certificate to be su
+2 CONC re.  They are buried in Buchanan cemetery, Buchanan, GA , where he was a county clerk.
+1 CONT Children of Abraham Denton Woods and Eleanor Manery Woods were:
+1 CONT Wyatt Woods.....b. March 9, 1822                            m. Harriet Sims April 6, 1845
+1 CONT d...Oct. 11, 1902                                                       d.  March 27, 1901 Children of Wyatt and Harriet Sims Woods:
+1 CONT
+1 CONT 1. Mary Allen Woods....b.March 25, 1846                 m. R. F. Mountain  November  10,1869
+1 CONT 2. Amanda Eleanor Woods....b. Jan.12, 1848           m. Andrew J. Baughan    April26, 1868
+1 CONT 3. Martha Temperance Woods...b. Dec. 21, 1849         m. William Franklin Dunnam    Dec. 31,1868
+1 CONT d. Feb 18, 1939                                                          d. Sept. 25, 1895  (both buried in Warden cemetery, Grayson co.,TX
+1 CONT 4.  James Monroe Woods    b.Nov. 28, 1851                   do not know who he married
+1 CONT 5.  Simeon Denton Woods   b.Dec. 5, 1853                    m. Sarah Alice Dabbs  (both are buried in Warden cem., Grayson co., Tx
+1 CONT 6.  Young A. Woods     b.March 10, 1856                     m. Elizabeth ______  Dec. 7.1876
+1 CONT 7.  Josephine Christian Woods   b. July,10,1858          m. James Fletcher Teel     Nov. 1, 1877
+1 CONT d._____1934     ( both are buried in Van Alstyne cemetery, Grayson co., TX
+1 CONT 8. Vandella Woods  b. July 10, 1860                            m. Thomas O'Neal     Nov. 4, 1880     d, June 15, 1884    ( do not know where)
+1 CONT 9. Wyatt Ann Elizabeth Woods     b. March 17, 1853    m. W, H, Dabbs     March 4, 1883
+1 CONT
+1 CONT On the papers Grandma Dunnam left  in her bible she say Vandella O'Neal had three children;
+1 CONT Marcus D, Lafayette O'Neal    b. Mar.17, 1882
+1 CONT Oscar O'Neal                         b. Apr.6,    1883
+1 CONT Anna O'Neal                          b. June 22, 1884    (Just lived a few days----since Vandella died June 15, 1884 she possibly died the day of the little daughter's birth.   I know nothing about what happened to her husband or Mar
+2 CONC cus but Oscar O'Neal married one of my Grandpa and Grandma Dunnam's daughters. (cousins)
+1 CONT I have many pictures of my grandmother, some of her family that I cannot identify, but know they are of her family.  Abraham and Eleanor Woods lived for many years in Pike county, GA; then moved to Buchanan, GA where he was an ordina
+2 CONC ry (county clerk)  I have many papers of his hand writing and signatures.  I have marriage license of some of the Wyatt Woods children.  This should be enough for you to digest for this time.  Thanks for answering my Email........
+2 CONC ...Wanda
+0 @N00090@ NOTE 1792-Martha Wall- marries Alexander Medill November 6, 1792, mother Sarah Wall consents, Greensville Co.VA.
+0 @N00091@ NOTE -----Original Message-----
+1 CONT From:	BOANDO [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, April 10, 2001 2:08 PM
+1 CONT Subject:	Margaret Wood
+1 CONT
+1 CONT Hi Wanda and [submitter]:
+1 CONT
+1 CONT I just found the gencircles.com site. As soon as I got there I put in the name of GENTRY and here comes your site about Margaret Eleanor Woods and George W. Gentry. WOW !!!
+1 CONT
+1 CONT George W. Gentry and Margaret Eleanor Woods are my ancestors also. I am so excited, I don't know what to start with.
+1 CONT
+1 CONT George W. Gentry was born April 6, 1837 in Fulton County, Georgia. and died June 17, 1936 in Tallapoosa, Haralson, County, Georgia . He and Margaret Woods were married December 26, 1858 in Haralson County, Georgia. They had 8 childre
+2 CONC n. I am a descendent of his second child, Wyatt Andrew Gentry, Wyatt's 4th child Ollie L. Gentry, and Ollie's son,  William Grady Gentry. My dad didn't have any sons, just daughters, so we couldn't carry on the name.
+1 CONT
+1 CONT After Margaret died,  George Gentry married Fannie Campbell July 15, 1896 at the age of 60 and she was 15. They had one son.
+1 CONT
+1 CONT I have visited the graves of these people when I visited Georgia a few years back.  As a matter of fact I have a few pictures I got while I was there. I also subscribe to the local paper. Maybe we can get more mysteries solved, huh?
+1 CONT
+1 CONT Would love to hear from both of you.  Have a great day.
+1 CONT
+1 CONT JO
+0 @N00092@ NOTE -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Thursday, November 02, 2000 11:56 PM
+1 CONT Subject:	Re: Teel family
+1 CONT
+1 CONT [submitter],
+1 CONT
+1 CONT I have been looking at the information you sent and I am convinced the Fletcher Teel and the Monroe Teel are the ones I have been looking for.  I am going to try and attach a couple of pictures.  One picture is of Addie, Clyde and Al
+2 CONC line (not sure of the spelling).  I can see that Espy was Espy Addie Teel.  This picture is a postcard written to Monroe Teel in Sabinal Tx.  I can't make out the signature.
+1 CONT
+1 CONT The next picture was a wedding picture of Monroe and Daisy Bell Decker.  I also have the large wall picture of them.  Monroe and Daisy were divorced but I don't know when.  Probably in the late 40's.  He died in in Pallassee, Alabama
+2 CONC  in 1954.  I was 7 but remember him fairly well.  Although he lived in California at that time and had remarried someone named Alice.  The obituary lists two sisters:  Addie Wall of Dennison Tx and Lourn Roberts of Yba City.  I do
+2 CONC n't know who the "Lourn" is.  Also, a brother, Dayton Teel of Pacific Grove, CA.
+1 CONT
+1 CONT I have a newspaper clipping which has been glued in a scrap book about Fletcher Teel.  There is no date so wasn't sure when he died.  It says,"Fletcher Teel Dead.  The funeral of Fletcher Teel will be held at the Methodist Tabernacle
+2 CONC  in the city at 2:00 this afternoon, under the auspices of the Woodmen of the World.  The burial will follow at Van Alstyne cemetery.  Mr. Teel formerly lived near Elmont, but for ten years he had been a citizen
+1 CONT of Oklahoma.  He was about 55 years of age and leaves a family.  His home was at Anadarko.  Mr. Teel was an upright citizen and enjoyed the respect and esteem of the people of this section.  Mr. Teel's death ocurred Thursday and foll
+2 CONC owed an operation a week prior at Oklahoma City for gallstones."
+1 CONT
+1 CONT My father was Olton Teel, 2nd child of Monroe & Daisy.  He died in 1969 at age 63.  Which was long before I became interested enough to ask questions.  The last sibling died just last year of Alzheimer's.  Poor Alta was unable for ma
+2 CONC ny years to remember much of anything.
+1 CONT
+1 CONT The siblings were: Gaston Leon Teel, Olton Austin Teel, Lindel Jewel Teel, Alta Loma Teel
+1 CONT
+1 CONT Thank you for the information and I would appreciate any other information you can pass along.  I will be glad to share what I have too.  I have been using Family Tree Maker for a program but not sure how to download the information.
+1 CONT
+1 CONT I can't seem to find the pictures I just scanned so I will put them on a zip disk and send them in another email.
+1 CONT
+1 CONT Thanks, Gloria Carroll, Tucson, AZ
+0 @N00101@ NOTE The family Bible indicates that the name was Augusta, but he is usually refered to as Freeman. Buried on the Georgetown Cem. near Pottsborro, Texas.
+1 CONT Baptist minister and itinerant carpenter.  He went to Baptist Theological Seminary in Ardmore Oklahoma, and pastored churches in Pilot Point Texas, Milburn Oklahoma, Wapanaka Oklahoma, Arkansas City Kansas, Winslow Arkansas, Dutch Mi
+2 CONC lls Arkansas, Vandervoort Arkansas, Bently Oklahoma.
+1 CONT Died in a car accident after spending the day bailing hay on Lonnie Taylor's farm in Boggy Depot.  Driving home with son Ron Wall when he was thrown from the car.  A.F. Wall died of extensive head injuries.  Ron Wall received a broke
+2 CONC n collar bone.
+1 CONT The following notes were found in the family Bible.
+1 CONT 1) Freeman Wall was licensed to preach on 11 Feb 1940 at Mount Pleasant Church Denison Texas. The paster was Bruce Hilbitt.
+1 CONT 2) Preached first sermon on 14 Feb 1940 at Mount Pleasant Church on "Jesus Christ and Him Crucified".
+1 CONT 3) Freeman Wall accepted call at Locust Baptist Chruch on 23 Aug 1940.
+1 CONT 4) Freeman Wall was ordained to preach at the Mount Pleasant Baptist Church at Denison Texas on 22 Sep 1940.
+1 CONT 5) Administered the Lord's Supper for the first time on 20 Oct 1940.
+1 CONT 6) Administered the Ordinance of Baptism for the first time on 17 Aug 1941.
+1 CONT 7) Called to Cedar Mills Baptist Church on 26 Jul 1942.
+1 CONT 8) Called to Rock Port Baptist Church on 27 Spe 1942.
+1 CONT 9) Called to Sister Grove Baptist Church in Jul 1943.
+0 @N00102@ NOTE Baptist minister and dairy farmer in Pottsborro Texas.  He and his wife read their Bible daily. Buried on the Georgetown Cem. near Pottsborro, Texas.
+1 CONT ----------------------------------
+1 CONT Rev. G.W. Wall
+1 CONT Aug. 29, 1967
+1 CONT
+1 CONT Denison---Funeral services have been set for 10 a.m. Thursday at Johnson-Moore Chapel for Rev. F.W. Wall, 87, who died Thursday morning at a Denison hospital.
+1 CONT Rev. A.L. Merrill and Rev. R.E. Sholl will officiate.  Burial will be in Georgetown Cemetery.
+1 CONT Rev. Wall lived in Denison since 1949, having moved there from Pottsboro.  He was a Baptist minister from 1911 until his retirement in 1949.  He was also a farmer.  His church was Mount Pleasant Baptist Church and he was a member of 
+2 CONC Woodmen of the World.
+1 CONT Rev. Wall was born in Ripley, Miss. on Sept. 22, 1879, the son of Mr. and Mrs. Gus Wall.  He received his schooling at Westminster Baptist Seminary in Dallas.  He was married in 1897 to Addie Teel of Elmont.
+1 CONT Survivors are his wife, three sons, Rev. A.F. Wall of Vandevoort, Ark.; Clyde Wall of Cenova, Calif. and J.F. (Dandy) Wall of Pottsboro; two daughters, Mrs. Oneta Ansley of Pittsburg, Calif.; and Mrs. Alene Buford of Yuba City, Calif
+2 CONC .; 14 grandchildren, 28 great-grandchildren, and 1 great-great-  grandchildren.
+0 @N00104@ NOTE Mrs. G.W. Wall
+1 CONT March 11, 1972
+1 CONT
+1 CONT Denison---Services will be held at 10 a.m. Monday at the Johnson-Moore Funeral Chapel here for Mrs. G.W. Wall, 90, who died at 9:30 a.m. Saturday at a Denison hospital.
+1 CONT Dr. Lee Tillman, pastor of the Mount Pleasant Baptist Church, and Bob Scholt, minister of the Pottsboro Church of Christ, will conduct the services.  Burial will be in the Georgetown Cemetery under the direction of the Johnson-Moore 
+2 CONC Funeral Home.
+1 CONT Mrs. Wall's home was at [address removed]  She had lived at the Chapel of Care Nursing Home at Sherman for the past year. She had been ill and in a local hospital for the past two weeks.
+1 CONT Mrs. Wall was born in Alabama on July 30, 1881, the daughter of the late Mr. and Mrs. J.F. Teel.  She was the former Addie Epsie Teel.  She attended schools at Elmont, Tex. and in Alabama.  She married in Elmont on April 22, 1897 to 
+2 CONC Rev. G.W. Wall.  He preceeded her in death in 1967.  Mrs. Wall was a member of the Mount Pleasant Baptist Church and the Woodmen Circle.
+1 CONT Survivors include three sons, Rev. A.F. Wall of Vandervoort, Ark.; J.F. Bandy Wall of Pottsboro; Clyde Wall of Covina, Calif.; Two daughters, Mrs. Alene Buford of Pittsburg, Calif.; and Mrs. Oneta Ansley of Pittsburg, Calif.; a siste
+2 CONC r, Mrs. Lorene Roberts of Yuba City; 14 grandchildren, 27 great-grandchildren, and one great-great grandchild.
+1 CONT Pallbearers will be John Wall, George Wall, Noel Wall, Oscar Youngblood, Lonnie Taylor and Don Beeke.
+1 CONT The family will be at the Johnson-Moore Funeral Home from 8 to 9 p.m. Sunday
+0 @N00223@ NOTE Hazel Wall's Bible has her name as Sallie Ayres.
+0 @N00224@ NOTE John Jeffries Wall and Elizabeth Adams had 8 children.
+0 @N00225@ NOTE John Britain WALL is the great-grandfather of Rex L. WALL.
+0 @N00226@ NOTE -----Original Message-----
+1 CONT From:	Liz Leavell [SMTP:[email removed]]
+1 CONT Sent:	Thursday, July 20, 2000 3:28 PM
+1 CONT Subject:	Walter Rhet Wall
+1 CONT
+1 CONT Walter Rhet Died 1 Jan 1894 while killing hogs. (Heart Attack). Lucindy Frances Wall married a Tigert they had 1 daughter
+1 CONT Ruby May Tigert
+1 CONT b. 1 sept 1896 Titus Co., Tx
+1 CONT d. 2 Jan 1972 Titus Co., Tx
+1 CONT m. Crea Landrum.
+1 CONT 1850 Tippah Co., Miss
+1 CONT John J. 35 farmer born in Alabama
+1 CONT Elizabeth 22  wife  b. in Ga.
+1 CONT Augustus  2 years b, in Ala
+1 CONT John B. 6 Mo. b. in Miss.
+1 CONT
+1 CONT ...
+1 CONT
+1 CONT Lucindy Frances (Fannie) Dooley b. 8 Sept 1857 Tx. d. 9 Sept 1935 Tx. burried at Concord Cem. She is the daughter of John C. Dooley b. ca.1822 in Va. And E.M. Seago b. 10 Sept 1834 S.C. d. 17 Sept 1879 Tx. buried in Concord Cemty,
+1 CONT
+1 CONT Walter Rhet is buried in Concord Cemty. Titus Co., Tx.
+1 CONT
+1 CONT The DEMOCRAT abstracts published at Huntsville, Ala April 18,1828  Died Captain William,m Jeffries at the residence of James A Wall in Morgan County in his 42nd year. He was a native of Greensville County,Va. and left numerous relati
+2 CONC ons. 1850 Census Madison Co., Ala. Wall, James A. 65 Va.;Rebecca 55 Ala and children
+0 @N00227@ NOTE On Thursday, August 03, 2000 7:14 PM, [email removed] [SMTP:[email removed]] wrote:
+1 CONT
+1 CONT Hi. My name is Thomas J. McDonald and I am looking for information on the family of Robert E. Wall and I think I have made a connection to your posting in World Connect. Here is what I have:
+1 CONT
+1 CONT My great aunt, Parthena Clementine Oxford married Robert E. Wall on August 23, 1883 in Wise County, TX. I have a record for one son, Emmet Emory Wall, born July 12, 1884, in Decatur, Texas.
+1 CONT
+1 CONT I am told that Parthena lived for a while with a niece, Jewel Smith Hunter, in Hardeman County Texas. In a sister's obituary in 1934, Parthena was listed as married to a Yeager and lived in Oklahoma City.  Based on this information, 
+2 CONC I assumed that R. E. Wall probably had died. I was not aware of any siblings of E. E. I can provide more information on P. C.'s family if you desire it.
+1 CONT
+1 CONT I look forward to hearing from you, Tom
+0 @N00228@ NOTE Mellie lived in Logansport, Louisiana. She owned and operated a large boarding house in Logansport, Louisiana. It is believed she died in 1950 and probably buried at Logansport. She visited her nephews and nieces in Oklahoma
+1 CONC  many times. Rex Wall visited with her briefly in 1950. She still had the boarding house in Logansport in 1950. She had no children.
+0 @N00229@ NOTE Ed Wall lived in Elida, New Mexico for many years. He owned and operated a large cattle ranch. The ranch may still be owned by descendents.
+0 @N00230@ NOTE Served in the War of 1812 as a Captian in the company of Colonel Constand Freemen and Lt. Colonel William Lindsay of the U. S. Army, Butler, Virginia Militia Unit.
+1 CONT
+1 CONT ------------------------------
+1 CONT Listed in the 1810 census for Greensville County, VA. One male under 10, 1 male 16-26, 1 female 16-26. EST DOB 1784-1794. This would give him one male child born circa 1809 based on marriage date and year of census.
+0 @N00231@ NOTE James Augustus Wall and Rebecca Jeffries had 11 children.
+0 @N00232@ NOTE -----Original Message-----
+1 CONT From:	http://www.webkeeper.com/cato/vaa.html
+1 CONT
+1 CONT Sept. 25, 1806, Recieved of Temperence Cato, guardian of Nancy Cato, full satisfaction for her said Guardianship as Witnessed our hands this day and date above. Wit.: John WALL, John THORP, James CAIN, Nancy (X) Cain. Test.: P. PELHA
+2 CONC M CGC (Nancy apparently married a Cain, probably the James who signed with her.)
+0 @N00233@ NOTE -----Original Message-----
+1 CONT From:	Ed & Freda Bates [SMTP:[email removed]]
+1 CONT Sent:	Saturday, January 01, 2000 2:23 PM
+1 CONT Subject:	James Wall and John Fullilove
+1 CONT
+1 CONT Yesterday (12-31-99 we finally received in the mail the two application for membership in the DAR for the named subjects!
+1 CONT
+1 CONT As I may have told you, we are getting ready to move (not far) and my material is packed away, so please send me your mailing address again.  But here is the essence:
+1 CONT
+1 CONT DAR National #360061 A Mrs. Mary Holt Snobarger of El Paso Texas filed in 1946 for James Wall. She shows James Wall born in Virginia about 1715 and died at Greesville County, Va. about 1788   His wife was Sarah born about 1718 and wh
+2 CONC o died in Greenville Co. Va. also, about 1794 (Will dated 3-12-1794. She shows that the children of the Revolutionary Ancestor are as follows:
+1 CONT James who married Gray first then Shore
+1 CONT Mary, probably unmarried
+1 CONT Martha,   m. Madill
+1 CONT Lucy, prob. unmarried
+1 CONT Sarah Elizabeth
+1 CONT Edwin
+1 CONT John married Elizabeth Scarborough
+1 CONT
+1 CONT (from Will of James Wall dated Mary 15, 1788 and probated cOct 23, 1788 in Greensville Co. Va.
+1 CONT
+1 CONT James Wall was listed as Public Service, since he provided beef for the use of the Army in Greensville Co. Va. in 1781 (Archives, Virginia State Library, Richmond, Va) Also for a horse, wheat, flour, etc)
+1 CONT
+1 CONT ...
+1 CONT Best regards and happy New Year!
+1 CONT Ed Bates
+1 CONT [address removed]
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Kathy Casagranda [SMTP:[email removed]]
+1 CONT Sent:	Sunday, October 29, 2000 7:02 PM
+1 CONT To:	David R Wilson
+1 CONT Subject:	Re: "Wall married to a Sarah"
+1 CONT
+1 CONT I have been in touch also with Tim Walls on the lines you have listed below.  It appears that you may have some of them mixed up.  I do not believe that the DAR Application of 1949 is correct.  It appears that they have mixed a coupl
+2 CONC e of different families into one.  I have these families per Wills and deeds and although the person who did the DAR application may not agree I have to amicably disagree.  I do not believe the lines below to be correct.
+1 CONT Kathy
+1 CONT
+1 CONT -------------------------------
+1 CONT 1753-Major James Wall resided in the County of Brunswick now Greensville. He married Sarah Gray, daughter of Col. Joseph Gray. They had many children.
+1 CONT 1779-James Wall-Qualifies as Justice of the Peace, Brunswick County, VA October 25, 1779.
+1 CONT 1782-James Wall-listed as prov. Goods for use in Greensville Co., VA November 28, 1782
+1 CONT 1788-James Wall Will listed in Greensville County, Virginia
+1 CONT
+1 CONT -------------------------------
+1 CONT Will of James Wall, Book 1, Page 119
+1 CONT In the name of God Amen. I James Wall of the Parish of Meherrin and County of Greensville do make this my last Will and Testament. I resign my soul to its Creator in humble hopes of its future happiness as in the disposal of a Being 
+2 CONC infinitely good. As to my Body I desire it may be buried in a decent manner and as to what Estate it hath pleased God to bless me with. I dispose of it in the manner and form following. First it is my will an desire that my Execut
+2 CONC or hereafter mentioned sell to the best advantage all the Lands I now possess together with my grist mills, containing by estimation three thousand acres more or less and after paying my just debts it is my will that the surplus o
+2 CONC r remainder be equally divided between my beloved wife Sarah Wall and my Daughters, Jane Gray, Mary, Martha, Lucy, Sarah Elizabeth Wall and Edwin share and share alike to them and the Survivors of them and their heirs forever. Sec
+2 CONC ondly, I give and bequeath to my beloved wife Sarah Wall, during her life the following slaves to wit. Charles, Isaac, Jacob, Tom, Lewis, Jack, David, Sue, Charlotte, Hannah, Nan, Prince, Frank, Arthur and Liddy and after the deat
+2 CONC h of my said wife it is my will and desire that the aforesaid Negroes with their increase be equally divided among my five Daughters above named and my Son Edwein Wall share and share alike to them and the survivors of them and th
+2 CONC eir heirs forever. Thirdly, I give and bequeath to my said wife all my household and kitchen furniture and a sufficiency of plantation utensils, thirty head of my best cattle twenty sheep, fifty hogs, five of my best horses and my
+2 CONC  Coach. Fourthly, I give and bequeath to my Grand children, John, James and Elizabeth Wall, children of my son John Wall the following slaves to wit. Phillis and her four children, Cato, Suckey and Jacob, also Hercules, Moll and S
+2 CONC awney to be with their increase equally divided among them when ever either of them come of age or marry to them their hairs and assigns forever. Fifthly, I give and bequeath unto my son James Wall the following Negores to wit. Do
+2 CONC ll and her three children, Sam, Toney and Maria, also Dick and Jess to him his Heirs and Assigns forever. Sixthly I give and bequeath to my Daughter Jane Gray Wall, the Negro girls Peggy to her her Heirs and Assigns forever. Seven
+2 CONC thly, I give and bequeath to my daughter Mary Wall, my Negro girl Judy to her Heirs and Assigns forever. Ninthly I give an bequeath to my Daughter Lucy Wall the Negro girl Hetty to her, her Heirs and Assigns forever. Tenthly, I gi
+2 CONC ve and bequeath to my Daughter Sarah Elizabeth Wall the Negro Girl Phebe to her her Heirs and Assigns forever. Eleventhly, I give and bequeath to my son Edwin Wall, the following slaves to wit. Ned, Moses, Scipio and Abram to him 
+2 CONC his Heirs and Assigns forever. Twelthly, My will and desire is that after the payment of my just Debts and Legacies all the remainder of my Estate not herein before given away or disposed of, of what nature or kind so ever, be equ
+2 CONC ally divided among my five daughters above named and my Son Edwin or the survivors of them and their Heirs and it is my will and desire that there be no sale or appraisement of my Estate but that the Court of Greensville appoint t
+2 CONC hree persons on their opinion proper for the occasion whose division being returned to Court shall be good and valid. And Lastly, I do hereby constitute and appoint my loving wife Sarah Wall Executor and my friends John Edmunds an
+2 CONC d John Lucas Executors of this my last Will and Testament hereby revoking all others and first heremore? I do appoint my fried John Flood Edmunds, guardian of my son Edwin Wall. It witness whereof I have hereunto set my hand and S
+2 CONC eal this fifteenth day of May Anno Dom. 1788. James Wall Signed Sealed published and declared by the Testator as his last Will in the presence of Mary Jones, Margaret Watson and Allen Jones. At a Court held for Greensville County 
+2 CONC the 23 day of October 1788 This Will was proved according to law by the Oaths of Margaret Watson and Allen Jones witnesses thereto and ordered to be recorded and on the motion of John Lucas one of the Executors therein named who m
+2 CONC ade oath thereto and together with Edmund Wilkins, Benjamin Jones and John Turner his securities entered into and acknowledged Bond in the penalty of Ten Thousand Pounds conditioned as the Law directs. Certificate was granted him 
+2 CONC for obtaining a probate there of in due form, Liberty being reserved for the other Executors to join in the said probate when they may think fit. P. 67-Decmeber 5, 1793 Benjamin Hicks sheweth that on 10th January Major James Wall 
+2 CONC of the State of VA was employed to Remove the Records of the State form Rev. William Fanning of Greenville...to Burkley County, Va. That the said James Wall employed two wagons Teams and Drivers of your Petitioner to assist in rem
+2 CONC oving the said Records, that in the year 1792-3 Major James Walls account including the amount of your Petitioners account was passed to an Indent, that the said Major Wall is dead, As well as Colonel Edwin Gray and Col. John Luca
+2 CONC s who were the Exors of the said Major Wall so the said indent still remains in the Treasury of this State. Will Book 1, p. 119-120
+0 @N00234@ NOTE Information provided by Rex L. Wall, [address removed], [email removed].
+1 CONT
+1 CONT M. A. WALL and his wife, Minnie TOTTY, with 4 small children came to Old Greer County, Oklahoma Territory, in 1901.  They moved via wagon and teams from Montague County (Forrestburg) Texas.
+1 CONT
+1 CONT Notes from Rex Wall February 13, 1999:
+1 CONT
+1 CONT M. A. and Minnie Wall moved from Forrestburg, Texas to Willow, Oklahoma Territory in 1901 to a farm in Beckham County -- located 1/2 mile E; 4-1/2 miles N; 2 miles E; 1/2 mile N of present Willow, OK. The land description is: Lots 1,
+2 CONC  2, 3, and 4; Section 31; Tn 8; Rg 21, W.I.M. They began house-keeping in a half-dugout with four small children. Later, they acquired 200 more acres -- a total of 360 acres. Melville and Minnie Wall raised their children on this 
+2 CONC farm.
+0 @N00237@ NOTE John Wall and Mary Turner had 6 children.
+0 @N00239@ NOTE Notes from Rex Wall February 13, 1999:
+1 CONT
+1 CONT Walter's son, John Commie, lived in Snyder, Texas. His sons, Grover and Walter, were farming in that area in 1980. I met them at a family reunion at Quartz Mountain Lodge near Altus in 1980.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Liz Leavell [SMTP:[email removed]]
+1 CONT Sent:	Wednesday, July 19, 2000 4:43 PM
+1 CONT Subject:	John Commie Wall
+1 CONT
+1 CONT Dear [submitter],
+1 CONT Thanks for the information. My mother is excited.
+0 @N00240@ NOTE Notes from Rex Wall February 13, 1999:
+1 CONT
+1 CONT Walter Ret Wall had a daughter, Lillie, who married a Hinson. She lived in Mount Pleasant, Texas when she died. Her son owned and operated a hardware or lumber company in Mount Pleasant and may still live there. He has two sons who w
+2 CONC ere and may be living in Dallas. One is a doctor and the other is a lawyer, I believe. I met Lillie and son at a family reunion near Altus, Oklahoma, in the 1970's, probably 1974.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Rex Wall [SMTP:[email removed]]
+1 CONT Sent:	Thursday, September 23, 1999 11:52 AM
+1 CONT Subject:	About Wall Genealogy
+1 CONT
+1 CONT ...You were trying to find some of the Hinsons in Mt. Pleasant, Texas several months ago.  I ran across a note in an old address book which says:  A grandson of Gus Wall is Delton C. Hinson---836 S. Jefferson -- Mt. Pleasant, TX 7545
+2 CONC 5.  Delton C. Hinson would be a son of Lillie Wall (daughter of Walter Ret Wall).  This note was dated August 1971. (I think the note should have read---son of Walter Ret Wall instead of Gus Wall). My records show Lillie Wall marr
+2 CONC ied a Willie Hinson and they had a son named Alvin---do not know if another son was named Delton C. Hinson.  I talked with this Hinson in 1971 and he told me he had two sons living in Dallas. One was a doctor and the other a lawye
+2 CONC r.  They may be listed in the Dallas directory.
+1 CONT
+1 CONT Rex
+0 @N00241@ NOTE -----Original Message-----
+1 CONT From:	Liz Leavell [SMTP:[email removed]]
+1 CONT Sent:	Friday, August 11, 2000 3:48 PM
+1 CONT Subject:	James Grover Wall
+1 CONT
+1 CONT [submitter],
+1 CONT Here is  the family line of J.G. Wall and Hattie E. Ball.
+0 @N00242@ NOTE On Friday, August 04, 2000 6:59 AM, [email removed] [SMTP:[email removed]] wrote:
+1 CONT
+1 CONT Hi again.
+1 CONT
+1 CONT I contacted David R. Wilson who had also posted information on R. E. Wall.  His listing said that Emmitt died in Wynoka OK and Eddie died in Shamrock TX.
+1 CONT
+1 CONT He said all the information he has came from you. Do you have any information on these deaths? Tom
+0 @N00243@ NOTE -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Saturday, March 10, 2001 5:12 PM
+1 CONT Subject:	Willie Wall
+1 CONT
+1 CONT Hi [submitter]. Thought you might like to know that Willie Wall was a female. I found her living with her mother in Beckham County in 1920. She was listed as a photographic artist. She married a Murphy at some time. She is buried in Buffalo
+2 CONC  Cemetery in Beckham. Her listing is:
+1 CONT
+1 CONT Murphy, Willie A. 1888-1971, Sister of Eddie Wall
+0 @N00244@ NOTE Died in auto accident.
+0 @N00247@ NOTE Doctor in Tennessee.
+0 @N00349@ NOTE -----Original Message-----
+1 CONT From:	Liz Leavell [SMTP:[email removed]]
+1 CONT Sent:	Thursday, July 20, 2000 8:07 PM
+1 CONT Subject:	Joseph Gray
+1 CONT
+1 CONT Mr and Mrs Tazwell had 2 sons and 1 daughter, Mary. She married the Rev. Wm. Fanning,an Episcopal Clergy, March 7,1782[1772?]; had one child Mary Smith Fanning b. 25 Sept 1775. She married Mr. John Eickham 24 Dec 1791. She had 2 sons
+2 CONC  William Fanning & Edmund Fanning Wickham. Wm F was born 23 Nov 1793. Edmund was born 30 July 1796. Mrs Mary Smith Fanning  d. 1 Feb 1799. John Wickham d. 22 Jan 1839 - age 76. Henry, son of Mary Gray and Littleton Tazewell b. 27 
+2 CONC Nov 1753 d. 4 Jan 1799 in Philadelphia, where he was Senator U.S. L Littleton Waller Tazewell b. 17 Dec. 1744 d. 6 May 1860. He was Senator of U.S. and Gov. of Va.
+1 CONT
+1 CONT Major and Mrs Wall had 5 daughters and 4 sons. Mary married Mr. Grayson of England, had a large Family.
+1 CONT
+1 CONT Endnotes 1&2 Electronic Southside Virginia Families Volume 1 by John Bennett Boddie Genealogical Publishing Co.,1966
+1 CONT
+1 CONT Liz Leavell
+0 @N00472@ NOTE ----- Original Message -----
+1 CONT From: [email removed]
+1 CONT Sent: Sunday, June 23, 2002 4:07 PM
+1 CONT Subject: Coggins
+1 CONT
+1 CONT I am Becky Coggins Thompson and I think you are related to me.  My gg grandfather was George D. Coggin who married Lucy Jane Woods.  George D. was born Nov. 26, 1829.  His son, John Wesley married Mellisa Wilkerson. His son James Art
+2 CONC hur married Ida Charles.  His son Grover is my father.   Does this match your records?  I have some photos of the grave markers at Mt. Zion cemetary in Tallapoosa, Ga. if you are interested.
+1 CONT Becky
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: [email removed]
+1 CONT Sent: Tuesday, July 30, 2002 8:09 PM
+1 CONT Subject: George D Coggins
+1 CONT
+1 CONT Hi [submitter],Did George and Lucy have just one son or three.Did Lucy pass away during thier marriage or were they divorced.When George Married Eliza Jane, He had 13 children listed on his Civil War Pension Papers on his application. I got
+2 CONC  them from the state of Georgia Archives.Also di you know that George is buried in Polk County Ga,in the City Cemetery at Aragon Ga along with Eliza Jane and some of my other relatives.He has a Confederate Marker.He was in the 28t
+2 CONC h Inf,Co E.He enlisted in Greenville Ga,Meriwether co.  Thanks
+1 CONT Elizabeth
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: [email removed]
+1 CONT Sent: Saturday, July 27, 2002 9:04 PM
+1 CONT Subject: George D Coggins
+1 CONT
+1 CONT Hi [submitter], My name is Elizabeth Jackson,George D was my gr grandfather.He later married Eliza Jane Dunahoo in 1874. Their daughter Margaret Esther married my grandfather Walter Marcus Wolfe.Their children were Cora Belle, Gladys, Willi
+2 CONC am E which is my father. Also there was Walter A. Paul Ladell and Omie Ruth. I didn't know until this week that he was married twice.Thought you might be interested.
+1 CONT Elizabeth
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From: LaSala John J NNSY [email removed]
+1 CONT Sent: Monday, May 12, 2003 7:19 AM
+1 CONT Subject: Coggins Family Tree
+1 CONT
+1 CONT Hi kent,
+1 CONT
+1 CONT I was doing some research on my wife's family tree and came up with your name in Ancestry World Tree.  I am Not sure how you are connected but this
+1 CONT is how my wife is. The person that connects you and my wife is George D. and his 1st wife Lucy Lane Woods. This is my wife's line.
+1 CONT
+1 CONT George D. & Lucy Jane Woods
+1 CONT Their son George Alexander and his wife Ola Jane Dunahoo.
+1 CONT Their  son Perry Lee and his wife Della Charles
+1 CONT Their son Amos and his wife Lillian Pointer
+1 CONT My wife Angela Coggins.
+1 CONT
+1 CONT How do you fit in?
+1 CONT John LaSala
+0 @N00473@ NOTE Information on the children of Robert Woods supplied by Mildred A. Jones, [address removed].
+0 @N00474@ NOTE ----- Original Message -----
+1 CONT From: "lhaack" [email removed]
+1 CONT Sent: Thursday, January 31, 2002 6:22 PM
+1 CONT Subject: Mary (Polly) White 1770-1845
+1 CONT
+1 CONT I am researching the descendants of Joseph and Martha Lusk White of Burke County, NC.  They had a daughter Mary born 1770 who married a WOOD in Burke County prior to 1793.
+1 CONT
+1 CONT I was very interested in the information for Robert and Mary WOODS that you posted on RootsWeb.com.  I think this might be the daughter
+1 CONT of Joseph White.  The names of the children are a very close match to the names of the children of Joseph.
+1 CONT
+1 CONT Any information would be very much appreciated.
+1 CONT
+1 CONT Thank you.
+1 CONT Loretta Haack
+1 CONT [email removed]
+0 @N00475@ NOTE --------------------------------------------------------------------------------
+1 CONT From: Linda Aldrich [mailto:[email removed]]
+1 CONT Sent: Tuesday, September 25, 2007 3:16 PM
+1 CONT To: [email removed]
+1 CONT Subject: woods family
+1 CONT
+1 CONT I descend from Abraham Denton Woods,  I have the ancestry for his wife, Eleanor Manery.  If you  are interested, please contact me at [email removed].
+1 CONT
+1 CONT Linda
+0 @N00476@ NOTE -----Original Message-----
+1 CONT From:	Wanda Ham [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, December 07, 1999 1:05 AM
+1 CONT Subject:	Pictures
+1 CONT
+1 CONT [submitter],
+1 CONT I received the pictures you returned today.  I know there are a lot of children, but each family has only two parents and most families had from 9 to 12 or more children.  Can't have as many parents as children. ha......I think I pro
+2 CONC mised to send you the names of Simeon Denton Woods' children.  When I promise to send you something and you do not get it for a while, please remind me about it.  It is difficult for me to keep up on all my e-mail.   Simeion was a
+2 CONC  son of Wyatt Woods:
+1 CONT
+1 CONT Simeon Denton Woods        b. Dec. 7, 1853    d. July 21, 1906        pb. Warden Cem.---Grayson Co., TX
+1 CONT married
+1 CONT Sarah Alice Dabbs               b. March 11, 1858    d. June 16, 1899   pb. Warden Cem----Grayson Co. TX
+1 CONT
+1 CONT children of Simeon and Sarah Woods
+1 CONT 1. Mary Harriett (Molly)        b. August 16, 1877
+1 CONT 2. Susan Alice                    b. Oct. 30, 1879
+1 CONT 3. Amanda Elizabeth           b.April 7, 1880                      d. Jan. 22, 1917
+1 CONT 4. James Calaway               b. August 17, 1882
+1 CONT 5. Ollis Gray / Grey             b. Feb. 24, 1884                    d. June 5, 1943                pb, Whitesboro, TX
+1 CONT 6. Dora                               b. Feb. 28, 1886
+1 CONT 7. John Wyatt                     b. June 21, 1888                    d.Aug. 8, 1933
+1 CONT 8. Lillie                               b. Feb. 4, 1890                      d.Jjan. 23,  1961
+1 CONT 9. Charles Denton                b. Feb. 20, 1892                    d. Feb 22, 1955
+1 CONT 10. Alfred  Lee                     b. March 10, 1894                d. March 12, 1941                pb.Macomb Cem., Grayson Co.,TX
+1 CONT 11. Dora Z.                          b.Feb.___, 1896
+1 CONT 12. Addie Annie                   b. March 9, 1898                  d. August 20, 1898                pb. Warden Cem., Grayson Co.,TX
+1 CONT 13. Willie Edgar (half-brother) b.Oct ____,1903
+1 CONT
+1 CONT Simeon's second marriage to a Cox.  She was a sister of my Dad's first wife's father.  In other words my Dad's father-in-law's sister.  I cannot think of her name but think she was known as Aunt Sallie.
+1 CONT
+1 CONT Children of Ollis Grey Woods
+1 CONT
+1 CONT Ollis Grey Woods            b. Feb. 24, 1884   Jefferson Co., AL  d. June 5, 1943  pb. Macomb Cem., Grayson Co., TX married Mary Mathilda Phemister  b. Nov. 29, 1889  Grayson Co., TX    d. Aug. 17, 1965  pb. Macomb Cem., Grayson Co. 
+2 CONC TX
+1 CONT
+1 CONT children of Ollis Grey and Mary Woods
+1 CONT 1. Nora Gerdine                b. Oct. 23, 1905              d.  Oct. 26, 1964
+1 CONT 2. Dennard Huse               b.Jan. 19, 1911                d. May 5, 1912
+1 CONT 3. Gertrude Nona               b.Dec. 8, 1914
+1 CONT 4. Woodrow Foy                b.Nov.11, 1921                d. June___, 1986
+1 CONT 5. Raymond Gray              b.Aug.17, 1925
+1 CONT __________________________________________________________________________________
+1 CONT
+1 CONT children of Thomas O'Neal and Vandella Woods
+1 CONT (daughter of Wyatt Woods)
+1 CONT 1. Marcus D. Lafayett           b.March 17, 1882
+1 CONT 2. Oscar                              b.April 6, 1883
+1 CONT 3. Anna                                b.June 22, 1884
+1 CONT Vandella died during childbirth.  The baby lived 7 days.  No one knows what happened to Thomas and son Marcus.  Oscar came to Texas, Probably with William Franklin and Martha.  Oscar O'Neal and one of Franklin and Martha's daughters 
+2 CONC (Epsa) married.
+1 CONT
+1 CONT I hope I do not have you too terribly confused.  I have studied my information for so many years it is clear to me, but when I get something from someone else I really have to study it to get it down and in place.  Gotta get in bed. 
+2 CONC  It has been a long day.  We had our Historical and Genealogy Society Party tonight.  I have been corresponding secretary since we organized in 1993, except for one year when I served as President.  Keep in touch.
+1 CONT
+1 CONT Wanda
+0 @N00477@ NOTE ----- Original Message -----
+1 CONT From: "Chuck Standerfer" [email removed]
+1 CONT Cc: [email removed]
+1 CONT Sent: Monday, April 01, 2002 6:03 PM
+1 CONT Subject: Woods Family
+1 CONT
+1 CONT [submitter]:
+1 CONT
+1 CONT I ran across your data on the Woods family on Ancestry.com today.  Young A Woods is my great-grandfather.   I would love to contact you and swap information on the Woods family.
+1 CONT
+1 CONT I live in Castle Rock CO.  My mother Ida Mae Woods Standerfer and my brother Wayne live in Duncanville TX.
+1 CONT
+1 CONT If you would be kind enough to send me your phone number, I would love to give you a call.
+1 CONT
+1 CONT Chuck Standerfer
+1 CONT Evaluator Group
+1 CONT [phone removed]
+0 @N00478@ NOTE -----Original Message-----
+1 CONT From:	Liz Leavell [SMTP:[email removed]]
+1 CONT Sent:	Thursday, July 20, 2000 8:07 PM
+1 CONT Subject:	Joseph Gray
+1 CONT
+1 CONT Mr and Mrs Tazwell had 2 sons and 1 daughter, Mary. She married the Rev. Wm. Fanning,an Episcopal Clergy, March 7,1782[1772?]; had one child Mary Smith Fanning b. 25 Sept 1775. She married Mr. John Eickham 24 Dec 1791. She had 2 sons
+2 CONC  William Fanning & Edmund Fanning Wickham. Wm F was born 23 Nov 1793. Edmund was born 30 July 1796. Mrs Mary Smith Fanning  d. 1 Feb 1799. John Wickham d. 22 Jan 1839 - age 76. Henry, son of Mary Gray and Littleton Tazewell b. 27 
+2 CONC Nov 1753 d. 4 Jan 1799 in Philadelphia, where he was Senator U.S. L Littleton Waller Tazewell b. 17 Dec. 1744 d. 6 May 1860. He was Senator of U.S. and Gov. of Va.
+1 CONT
+1 CONT Major and Mrs Wall had 5 daughters and 4 sons. Mary married Mr. Grayson of England, had a large Family.
+1 CONT
+1 CONT Endnotes 1&2 Electronic Southside Virginia Families Volume 1 by John Bennett Boddie Genealogical Publishing Co.,1966
+1 CONT
+1 CONT Liz Leavell
+1 CONT
+1 CONT --------------------------------
+1 CONT Greensville Probate Records, Book 1, Page 356
+1 CONT In the name of God Amen. I Sarah Wall of the Parish of Meherrin and County of Greensville make this my last Will and Testament. I assign my soul to its Creator in humble hopes of its future happiness in the disposal of a being infini
+2 CONC tely good, as to my Body I desire it may be buried in a decent manner and as to what Estate it hat pleased God to bless me with I dispose of it in the manner and form following. First, it is my will and desire that my Executors he
+2 CONC reafter mentioned sell to the best advantage all my Stock of Cattle, Sheep and Hogs. For hed of Horses and one Mule. Two feather Beds, one negor man by the name of George and all my household and  Kitchen furniture except six Beds
+2 CONC  and furniture and the money arising form the sale to be applied to the payment of my just debts the surplus or remainder to be equally divided between my Three Daughtes Polly Wall, Lucy Wall and Sarah Elizabeth Wall to them and t
+2 CONC heir heirs forever. Secondly, I give and bequeath to my Daughter Jane Gray Shore the following Slave to wit. Carter, Patty and Aaron and their increase also one feather Bed and furniture to here and her heirs forever. Thirdly I gi
+2 CONC ve and bequeath to my Daughter Polly Wall the following Slaves to wit. Isham, Leah, and little Sarah and their increase and one feather bed and furniture to her and her heirs forever. Fourthly I give and bequeath to my Daughter Ma
+2 CONC rtha Madill the following Slaves to wit. Hayas and Moses and their increase to her and her heirs forever. Fifthly I give and bequeath to my Daughter Lucy Wall the following Slave to wit. Jacob, Sarah, Amy her Child Francis and Els
+2 CONC y and their increase and one feather Bed to her and her heirs forever. Sixthly I give and bequeath to my Daughter Sarah Elizabeth Wall the following Salves to wit. Betty Austin and Bobby their increase and one feather Bed to her a
+2 CONC nd her heirs forever. Seventhly I give and bequeath to my grandson Joseph Gray Wall one negro girl by the name of Beck Daughter of G Sarah to him his heirs forever. Eighthly my Will and desire is that the remainder of my Estate no
+2 CONC t before mentioned may be divided between my children agreeable to the Last Will and Testament of my late Husband James Wall deced. Lastly I do hereby appoint my friends Henry Tazwell, John Goodwyn and Gershom Watson Executors of 
+2 CONC this my last Will and Testament hereby revoking all others. In witness thereof I have hereunto set my Hand and seal this Twelfth Day of March one Thousand Seven Hundred and Ninety Four. Signed Sealed and Delived in the presence of
+2 CONC  ? Jones, Margaret Watson, William Watson
+1 CONT Signed Sarah Wall
+0 @N00479@ NOTE Not listed in his mothers Will.  Seems like he would still be a minor. May have died young?
+0 @N00480@ NOTE 1793-Jane Gray Wall marries Thomas Shore June 27, 1793 in Greensville Co., Va.  Mother Sarah Wall consents.
+0 @N00481@ NOTE died young
+0 @N00528@ NOTE -----Original Message-----
+1 CONT From:	Kathy Casagranda [SMTP:[email removed]]
+1 CONT Sent:	Sunday, October 29, 2000 11:35 PM
+1 CONT To:	[email removed]
+1 CONT Subject:	[WALL] James Wall Jr., Greensville VA
+1 CONT
+1 CONT I believe that this refers to James Wall Jr., son of Michael Wall as listed below in the outline.  He was consistantly named as James Wall Jr., in records.  This is not the same James Wall of Greensville that married Sarah Gray.
+1 CONT
+1 CONT Descendants of James Wall,. Jr
+1 CONT
+1 CONT 1       James Wall,. Jr b: Abt. 1739 in Virginia d: Abt. November 15, 1777 in Brunswick County, Virginia
+1 CONT ..              +Mary Mason b: Abt. 1750 d: Abt. February 1810 in Greensville County, Virginia
+1 CONT ........        2       James M. Wall b: Abt. 1760 d: Bet. February 04 - April, 1805 in Greensville County, Virginia
+1 CONT ........        2       Mary Wall b: Abt. 1760
+1 CONT ............            +Nelson Jones
+1 CONT ........                *2nd Husband of Mary Wall:
+1 CONT ............            +Richard Allen m: December 27, 1792 in Greensville County, Virginia
+1 CONT ........        2       Michael Wall    b: Abt. 1760 in Virginia d: Bet. April 10 - July, 1808 in Greensville County, Virginia
+1 CONT ............            +Elizabeth Mason m: May 05, 1798 in Sussex County, Virginia d: November 13, 1843 in Hinds County, Mississippi
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	http://www.webkeeper.com/cato/vaa.html
+1 CONT
+1 CONT Greensville Co., vol. 2, pg.214, 9/24/1795. This indenture made this 24 day of September, in the year of our Lord 1795 Between Daniel Cato of the county of Greensville, St. of VA of the one part & Rowland Cato Son of the said Daniel 
+2 CONC of the other part. Witnesseth that the said Daniel Cato for the natural affection which he bears to his son the said Rowland Cato as well as for the consideration of one dollar to him in hand paid by the said Rowland the receipt w
+2 CONC herefore hereby acknowleged by these presents...Have given granted & confirmed and by the presents do give...to the said Rowland Cato his heirs and assigns forever a certain tract or parcel of land situate, lying, & being in the a
+2 CONC foresaid County of Greensville and bounded as follows by the lands of said Daniel on the North and part of the west side and by the lands belonging to the estate of James WALL Jr. dec'ed on the South East & West sides containing i
+2 CONC n estimation 240 acres more or less being now in the possession of Rowland (and part of a tract 455 ac. whereon the said Daniel now lives) together w/ all rights...Signed Daniel (X) Cato; Wit: (Says "Signed, sealed & Delivered & b
+2 CONC eing first truly read to the said Daniel Cato in the presence of)William WALKER Snr., William WALKER Jr., Ben H. WALKER
+0 @N00587@ NOTE -----Original Message-----
+1 CONT From:	Rudy Cvetkovic [SMTP:[email removed]]
+1 CONT Sent:	Wednesday, March 01, 2000 7:23 PM
+1 CONT To:	Chester Powell
+1 CONT Subject:	Your Teel GenForum Posting
+1 CONT
+1 CONT Chester,
+1 CONT
+1 CONT The birth of William Teel is approximately 1802, and I didn't document the source.  I would not be surprised if it weren't Anson Co. NC.  I should explain that a couple of years ago I was too gullible, and was misled by another resea
+2 CONC rcher (that I previously didn't know).  He tried to link our William, who I'm certain is of Irish ancestry to a father that was of German ancestry, and located in another state (NC).  William died 7/12/1870 in Dadeville, Tallapoos
+2 CONC a Co., Ala.
+1 CONT
+1 CONT My records show that William married only Mary Griffin Campbell (aka Polly Campbell).  Perhaps I could dig thru my paper files and find where I came across the specific date.  I recall that her family, a brother named Griffin Campbel
+2 CONC l (Scottish, and lived in Savannah GA), was not pleased with her choice of a husband.  I show their children to be:
+1 CONT Amanda Melvina 8/14/1830 (note how close to marriage ) [This is the line I'm working on]
+1 CONT Thomas Allen 7/1833
+1 CONT Saymantha 6/15/1834
+1 CONT Robert 1837
+1 CONT Greenberry 6/4/1839
+1 CONT Mary abt 1841
+1 CONT Sarah abt 1843
+1 CONT George Washington abt 1847
+1 CONT
+1 CONT you mention Mary Ann Harden in your posting.  My records show a Mary Harden married to Greenberry Teel in 2/23/1858 in Tallapoosa Co. Ala.
+1 CONT
+1 CONT I'm cc'ing Suzie (Vaughan) Sanders who is also working these lines.  Also [submitter], he had some postings you had responded to.
+1 CONT
+1 CONT I would welcome the opportunity to exchange more info with you, if I appear to not be responding timely enuf, just drop a e-mail reminder, working on too many different lines...
+1 CONT
+1 CONT Rudy
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	lgcah [SMTP:[email removed]]
+1 CONT Sent:	Wednesday, March 01, 2000 9:50 PM
+1 CONT Subject:	Teel  Family
+1 CONT
+1 CONT I have received an e-mail from Rudy Cvetkovic in which he indicates cc sent to you.  As he pointed out, I had responded to your genforum message of Jan. 13, 2000.  I had hoped to receive a response from you.  I have researched the Te
+2 CONC els and Guthries for many years and have much data on them.  Based on  information from Rudy, I now believe that Mary (Polly) Campbell was William Guthrie's only wife and mother of all of his children, even though Ethylene Collins
+2 CONC  insists that the mother of William's son, Thomas Allen Guthrie, was Mary Ann Harden (as Ethylene's mother had informed her).  In your Jan. 13  message, you show James Fletcher Teel's wife as Josephine Christian Woods, which agree
+2 CONC s with other records which I have.  In a previous message, July 23, 1999, you had his wife as Melissa Woods.  Apparently, you were correcting this in your later message, in which you have Melissa Teel as a
+1 CONT child of James Fletcher and Josephine Woods.  Melissa Haseltine Guthrie married Thomas Allen Teel, the oldest child of William Teel. James Fletcher Teel is their child.  I would be glad to supply any other data which I have.
+1 CONT Chester
+1 CONT
+1 CONT -----Original Message-----
+1 CONT Re: James Fletcher Teel, b. 7Sep1860 in AL
+1 CONT Posted by: Suzie Sanders [email removed]
+1 CONT Date: May 09, 2001 at 20:23:50
+1 CONT In Reply to: James Fletcher Teel, b. 7Sep1860 in AL by [submitter]  of 535
+1 CONT
+1 CONT Saw Chester's posting & wanted to add my 2 cents worth.
+1 CONT
+1 CONT My 3g-g'parents Wm. Teel m. Mary Campbell (her bro in Savannah, GA - my G-Aunt Kate's notes ref him as Griffin? Campbell) also had dau. Amanda Melvina who m. James Madison Vaughan on April 8, 1854, in Dadeville, AL. James killed @@ B
+2 CONC attle of Shiloh 4/6/1862. I decend from Amanda's son, James Madison Coleman Vaughan.
+1 CONT
+1 CONT Apparently Mary's parents (he's ref'd to in notes as Larid fm Scotland) objected to her marriage to Irishman who drank. Just as their dau.'s in-laws obj. to her marriage to their son James Madison Vaughan - ref'd to in notes as wild 
+2 CONC eldest son.
+0 @N00630@ NOTE -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Thursday, August 03, 2000 7:14 PM
+1 CONT Subject:	Robert E. Wall
+1 CONT
+1 CONT Hi. My name is Thomas J. McDonald and I am looking for information on the family of Robert E. Wall and I think I have made a connection to your posting in World Connect. Here is what I have:
+1 CONT
+1 CONT My great aunt, Parthena Clementine Oxford married Robert E. Wall on August 23, 1883 in Wise County, TX. I have a record for one son, Emmet Emory Wall, born July 12, 1884, in Decatur, Texas.
+1 CONT
+1 CONT I am told that Parthena lived for a while with a niece, Jewel Smith Hunter, in Hardeman County Texas. In a sister's obituary in 1934, Parthena was listed as married to a Yeager and lived in Oklahoma City.  Based on this information, 
+2 CONC I assumed that R. E. Wall probably had died. I was not aware of any siblings of E. E. I can provide more information on P. C.'s family if you desire it.
+1 CONT
+1 CONT I look forward to hearing from you, Tom
+0 @N00633@ NOTE ----- Original Message -----
+1 CONT From: [email removed]
+1 CONT Sent: Friday, June 21, 2002 10:04 PM
+1 CONT Subject: Help!! Looking for my relatives!!!!
+1 CONT
+1 CONT Hi, My name is Christine Mclean and I am searching for information or relatives of my great aunt Lindel Jewel Teel. She was born in 1908 in Oklahoma and married Milton Moody Berry. She died in 1994 in Texas. I am searching everywhere
+2 CONC  for my cousins and can't seem to locate them...Ronald James Berry and Stanley Gordon Berry, Lindel's children. Can you please help me? I saw Lindel listed on a site posted by you on Ancestry.com. Please, if you can, respond eithe
+2 CONC r way. Thanks in advance, Christine
+1 CONT [email removed]
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: <[email removed] <mailto:[email removed]>
+1 CONT Sent: Saturday, June 22, 2002 9:22 PM
+1 CONT Subject: Re: Help!! Looking for my relatives!!!!
+1 CONT
+1 CONT Hi, Thanks for the info. Here is what I have for information......
+1 CONT
+1 CONT Milton Moody Berry was born December 14, 1907 in Paul's Valley, Okalhoma. He married Lindel Jewel Teel February 10, 1929 in Davis, Murray County, Oklahoma, daughter of Monroe Teel and Daisey Decker. Lindel was Born January 2, 1908 in
+2 CONC  Sulphur, Oklahoma and died in 1994 in Grapevine, Tarrant County, Texas.
+1 CONT
+1 CONT Children of Milton and Lindel are:
+1 CONT i. Stanely Gordon Berry born February 1, 1933 in Tucson, Pima County, Arizona. He married Gladys Virginia Doherty on August 1, 1959 in Denver Colorado.
+1 CONT Stanley and Gladys' children:
+1 CONT a. Laura Jean Berry was born May 24, 1960
+1 CONT b. David Lee Berry was born January 9, 1963.
+1 CONT
+1 CONT ii. Ronald James Berry was born April 3, 1945 in Tucson, Pima County, Arizona. He married Charlene C. Harry December 27, 1968 in Andrews, Texas.
+1 CONT
+1 CONT That is all that I have as of now. Hope that this will be useful to you and thank you again for your help. Should I find any more info. I will be sure to pass it along to you.
+1 CONT Sincerely, Christine
+0 @N00634@ NOTE Named as grandchild of Sarah Wall in her Will.
+0 @N00723@ NOTE Rev. George Wall, Wife Married 70 Years
+1 CONT April 22, 1967
+1 CONT
+1 CONT Rev. and Mrs. George Wall will quietly observe their 70th wedding anniversary Saturday at Wilson N. Jones Hospital.  A party for their friends and relatives had been planned for Saturday afternoon at the Chapel of Care, where the for
+2 CONC mer Denison couple have lived for more than a year.  After the flooding conditions of Thursday evening the couple was evacuated to Wilson N. Jones Hospital.
+1 CONT Mrs. Wall is the former Epsy Addie Teel.  Her parents were Mr. and Mrs. J.F. Teel.  Rev. and Mrs. Wall were married April 22, 1897 at Elmont.  The Rev. J.M. Lawhorn read the ceremony.
+1 CONT Mrs. Wall born July 30, 1881 and Rev. Wall was born Sept. 22, 1879.  He has been a minister since 1911.  His first church was the Bethel Baptist Church, where he was pastor for 15 years.  His last active missionary work was at Mt. Pl
+2 CONC easant Baptist Church of Denison.
+1 CONT The couple made their home at [address removed], Denison before coming to the Chapel of Care more than a year ago.
+1 CONT Rev. and Mrs. Wall are the parents of three sons, Rev. A.F. Wall, pastor of the First Baptist Church of Vandervoort, Ark; Elder J.F. Wall of the Pottsboro Church of Christ and S.C. Wall of Corona, Calif.; and two daughters, Mrs. Onet
+2 CONC a Ansley of Oakland, Calif.; and Mrs. Alene Buford of Yuba City, Calif.  There are 14 grandchildren, 28 great-grandchildren and one great-great-grandchild.
+0 @N27588@ NOTE Source Medium: Other
+1 CONT
+0 @N27589@ NOTE Source Medium: Other
+1 CONT
+0 @N28409@ NOTE HAZEL FRANCES WALL, Born: July 1, 1919, Death: November 8, 2010
+1 CONT
+1 CONT BIOGRAPHY
+1 CONT Hazel Frances Wall died at the age of 91 on November 8, 2010 at the home of her son, John Wall in Farmington, Arkansas. Hazel was preceded in death by her husband, the Reverend Augusta Freeman Wall by 30 years. She is followed in lif
+2 CONC e by her son John and his wife Nancy, her daughter Clara and her husband Lonnie Taylor, her son George and his wife Sherri, and her son Ron and his wife Debbie. Hazel had 14 grandchildren and 15 great grandchildren. 
+1 CONT
+1 CONT Hazel was born Hazel Frances Fullilove to John Henry Fullilove and Hettie Jane (Abbott) Fullilove on July 1, 1919 in Pittsberg, Texas. Hazel's father John was formerly a widower, and her half brothers were John and Luther. Hazel marr
+2 CONC ied the Reverend Augusta Freeman Wall on July 4, 1939 in Sherman, Texas. Together they served in churches in Pilot Point, Texas; Milburn, Oklahoma; Wapanucka, Oklahoma; Arkansas City, Kansas; Winslow, Arkansas; Dutch Mills, Arkans
+2 CONC as; Vandervoort, Arkansas; and Bentley, Oklahoma. The Reverend Wall died on June 12, 1980 in Atoka, Oklahoma. Hazel will join him in burial at the Georgetown Cemetery in Pottsboro, Texas. 
+1 CONT
+1 CONT Hazel was always a kind, patient, and virtuous woman who loved her family and was loved by all who knew her. For years following the Reverend Wall's death, she taught Sunday School, and played the organ and piano at Bentley Baptist C
+2 CONC hurch and Hillcrest Baptist Church in Atoka, Oklahoma. In life she served the Lord. In death, it can truly be said of Hazel that, "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of
+2 CONC  the Lord forever." (Psalm 23:6) 
+1 CONT
+1 CONT FUNERAL SERVICE
+1 CONT Saturday November 13, 2010, 11:00 - am at Brown's Funeral Chapel 
+1 CONT
+0 @N28420@ NOTE Sherman Democrat
+1 CONT August 2, 1993
+1 CONT
+1 CONT DENISON - Funeral for J. F. "Dandy" Wall, 78, of Denison, who died July 31, 1993, will be at 10:30 a.m. Tuesday in the Bratcher Funeral Home with Noel Wall, Everett Hodges and Bob Sholl officiating. Burial will be in the Georgetown C
+2 CONC emetery. Wall was born Nov. 2, 1914 in Gunter, son of Mr. and Mrs. George Walter Wall. He married Mildred Goff Dec. 5, 1936 in Antlers, Okla. A farmer and dairyman, he was a member of the Central Church of Christ and longtime memb
+2 CONC er of Pottsboro Church Christ. Surviving are a son, Noel D. Wall of Parker; daughter, Dana Beth Schleuse of Denison; sister, Allene Buford of Yuba City, Ariz.; six grandchildren; four great-grandchildren. Pallbearers will be Tommy
+2 CONC  Hoard, Tommy Chasteen, Rick Fawcett, Dewey Griffith, Bob Monroe and Bill Parks.
+1 CONT
+0 @N28421@ NOTE Sherman Democrat
+1 CONT October 26, 1992
+1 CONT
+1 CONT DENISON - Funeral for Mildred Wall, 75, of Denison, who died Oct. 26, 1992 in Texoma Medical Center will be at 2 p.m. Tuesday in Bratcher Funeral Home. Everett Hodges and Bob Sholl will officiate. Burial will be in the Georgetown Cem
+2 CONC etery. Mrs. Wall was born July 27, 1917 in Woodville, daughter of Ernest and Tennie Goff. She married J.F. "Dandy" Wall Dec. 5, 1936 in Antlers. A homemaker, she was a longtime member of the Pottsboro Church of Christ and at the t
+2 CONC ime of her death was a member of the Central Church of Christ. Surviving are her husband; son, Noel of Parker; daughter, Danna Beth Schleuse of Denison; six grandchildren; and four great-grandchildren.
+0 @S09008@ SOUR
+1 TITL Muster Roll of the 34th Miss. Infantry (Tippah County MS Confederates)
+1 PUBL Online: https://www.msgw.org/confederate/muster34.html
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 @S09012@ SOUR
+1 TITL Grayson County TXGenWeb - Georgetown Cemetery transcription
+1 PUBL Online: https://usgenwebsites.org/TXGrayson/Georgetown/gtcem1035.html
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 TRLR

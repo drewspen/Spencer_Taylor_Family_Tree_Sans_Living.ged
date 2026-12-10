@@ -1,0 +1,3608 @@
+﻿0 HEAD
+1 SOUR CLAUDE-GEDCOM-CLEANUP
+2 NAME Claude AI genealogy clean-up
+2 VERS 1.0
+1 DEST ANY
+1 DATE 10 DEC 2026
+2 TIME 13:30:00
+1 SUBM @SUBM@
+1 FILE Sans_Living_Taylor_Louie.ged
+1 NOTE Privacy version: individuals in the generation of the tree's two root individuals' parents and all younger generations (plus anyone born 1935 or later) have been removed.
+1 NOTE Excerpt of the privacy version of the Spencer-Taylor family tree: Louie Taylor, their ancestors, the siblings of those ancestors, and the spouses and children of those siblings.
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG English
+1 NOTE Consolidated from Spencer_Taylor_Family.GED (FTW export, 11 Nov 2007) and Spencer_Taylor_Family_24Nov2014.ged (Gramps export). Base = 2014 file. Corrections and additions made 14 Nov 2026 carry a source citation and a note beginning 
+2 CONC "[Claude AI research 14 Nov 2026]".
+0 @SUBM@ SUBM
+1 NAME Withheld
+0 @I01083@ INDI
+1 NAME Mary Ellen /Tice/
+2 GIVN Mary Ellen
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 26 MAR 1865
+2 PLAC Peirce Township, Texas, Missouri, USA
+1 DEAT
+2 DATE 2 NOV 1950
+2 PLAC Boggy Depot, Atoka, Oklahoma, USA
+2 ADDR
+3 CITY Boggy Depot
+3 STAE OK
+3 CTRY USA
+1 BURI
+2 PLAC Rose Hill Cemetary, Wapanucka, Oklahoma, USA
+1 EVEN
+2 TYPE Marriage
+2 DATE 18 OCT 1879
+2 PLAC Kentucky Town, Grayson, Texas, USA
+2 ADDR
+3 CITY Kentucky Town
+3 STAE TX
+3 CTRY USA
+1 FAMC @F00887@
+1 FAMS @F00459@
+1 NOTE @N00080@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 22:25:23
+0 @I01086@ INDI
+1 NAME Louie /Taylor/
+2 GIVN Louie
+2 SURN Taylor
+1 SEX M
+1 BIRT
+2 DATE 18 OCT 1916
+2 PLAC Bentley, Atoka, Oklahoma, USA
+1 DEAT
+2 DATE 29 MAR 1984
+2 PLAC Atoka Hospital, Atoka, Atoka, Oklahoma, USA
+1 BURI
+2 DATE 1 APR 1984
+2 PLAC Rose Hill Cemetary, Wapanucka, Oklahoma, USA
+1 EVEN
+2 TYPE Health
+2 NOTE Description: Rheumatoid Arthritis
+1 SSN ssn# XXX-XX-XXXX
+1 FAMC @F00469@
+1 FAMS @F00461@
+1 NOTE @N00081@
+1 CHAN
+2 DATE 2 OCT 2012
+3 TIME 21:52:03
+0 @I01097@ INDI
+1 NAME Mildred Lenora /McBryde/
+2 GIVN Mildred Lenora
+2 SURN McBryde
+1 SEX F
+1 BIRT
+2 DATE 18 JAN 1919
+2 PLAC Holdenville, Hughes, Oklahoma, USA
+1 DEAT
+2 DATE 11 NOV 2007
+2 PLAC Atoka Memorial Hospital, Atoka, Atoka, Oklahoma, USA
+1 BURI
+2 DATE 15 NOV 2007
+2 PLAC Rose Hill Cemetary, Wapanucka, Oklahoma, USA
+1 EVEN
+2 TYPE Health
+2 NOTE Description: Emphysema
+1 SSN Ssn# XXX-XX-XXXX
+1 FAMS @F00461@
+1 NOTE @N00083@
+1 NOTE @N28410@
+1 CHAN
+2 DATE 19 JAN 2013
+3 TIME 21:05:00
+0 @I01108@ INDI
+1 NAME Melton Maurer "Man" /Taylor/
+2 GIVN Melton Maurer "Man"
+2 SURN Taylor
+1 NAME Man Taylor //
+2 GIVN Man Taylor
+1 SEX M
+1 BIRT
+2 DATE 30 SEP 1882
+2 PLAC Texas, Missouri, USA
+1 DEAT
+2 DATE 6 JAN 1978
+2 PLAC Wapanucka, Johnston, Oklahoma, USA
+1 BURI
+2 PLAC Rose Hill Cemetary, Wapanucka, Oklahoma, USA
+1 SSN Ssn# XXX-XX-XXXX
+1 FAMC @F00459@
+1 FAMS @F00469@
+1 NOTE @N00085@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @I01119@ INDI
+1 NAME Gertrude Ann /Smith/
+2 GIVN Gertrude Ann
+2 SURN Smith
+1 SEX F
+1 BIRT
+2 DATE 24 JAN 1888
+2 PLAC Fort Smith, Sebastian, Arkansas, USA
+1 DEAT
+2 DATE 7 OCT 1964
+1 BURI
+2 PLAC Rose Hill Cemetary, Wapanucka, Oklahoma, USA
+1 FAMC @F03275@
+1 FAMS @F00469@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:19
+0 @I01130@ INDI
+1 NAME Zachariah /Taylor/
+2 GIVN Zachariah
+2 SURN Taylor
+1 SEX M
+1 BIRT
+2 DATE 2 FEB 1860
+2 PLAC Shelby, Illinois, USA
+2 ADDR
+3 STAE Illinois
+3 CTRY USA
+1 DEAT
+2 DATE 16 JUL 1920
+2 PLAC Bromide, Coal, Oklahoma, USA
+1 BURI
+2 PLAC Rose Hill Cemetary, Wapanucka, Oklahoma, USA
+1 EVEN
+2 TYPE Marriage
+2 DATE 18 OCT 1879
+2 PLAC Kentucky Town, Grayson, Texas, USA
+2 ADDR
+3 CITY Kentucky Town
+3 STAE TX
+3 CTRY USA
+1 FAMC @F04715@
+1 FAMS @F00459@
+1 NOTE @N00093@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:32:21
+0 @I02115@ INDI
+1 NAME Perry C. "Bub" /Taylor/
+2 GIVN Perry C. "Bub"
+2 SURN Taylor
+1 NAME Bub Taylor //
+2 GIVN Bub Taylor
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1896
+2 PLAC Missouri, USA
+1 DEAT
+2 DATE 25 SEP 1967
+1 BURI
+2 PLAC Boggy Depot Cemetery, Atoka, Oklahoma, USA
+1 FAMC @F00459@
+1 FAMS @F00835@
+1 NOTE @N00203@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @I02116@ INDI
+1 NAME Roy Ellis /Taylor/
+2 GIVN Roy Ellis
+2 SURN Taylor
+1 NAME Bub Taylor //
+2 GIVN Bub Taylor
+1 SEX M
+1 BIRT
+2 DATE 1911
+2 PLAC Missouri, USA
+1 FAMC @F00459@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @I02117@ INDI
+1 NAME Maudie L. /Taylor/
+2 GIVN Maudie L.
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 1909
+2 PLAC Missouri, USA
+1 DEAT
+2 PLAC Johnson County, Oklahoma, USA
+1 FAMC @F00459@
+1 FAMS @F00836@
+1 NOTE @N00204@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @I02118@ INDI
+1 NAME John /Phillips/
+2 GIVN John
+2 SURN Phillips
+1 SEX M
+1 FAMS @F00836@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:51
+0 @I02119@ INDI
+1 NAME Lilly //
+2 GIVN Lilly
+1 SEX F
+1 FAMS @F00835@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:19:52
+0 @I02120@ INDI
+1 NAME Leana May "Lillie Mae" /Smith/
+2 GIVN Leana May "Lillie Mae"
+2 SURN Smith
+1 NAME Lillie Mae Smith //
+2 GIVN Lillie Mae Smith
+1 SEX F
+1 BIRT
+2 DATE 2 APR 1892
+2 PLAC Fort Smith, Sebastian, Arkansas, USA
+1 DEAT
+2 DATE 18 SEP 1951
+1 BURI
+2 PLAC Rose Hill Cemetery, Wapanucka, Oklahoma, USA
+1 FAMC @F03275@
+1 FAMS @F00837@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:20
+0 @I02129@ INDI
+1 NAME Alvie Herbert /Taylor/
+2 GIVN Alvie Herbert
+2 SURN Taylor
+1 SEX M
+1 DEAT
+2 DATE 5 JUN 1984
+2 PLAC Atoka County, Oklahoma, USA
+1 FAMC @F00469@
+1 FAMS @F00842@
+1 FAMS @F00841@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:30
+0 @I02130@ INDI
+1 NAME Luther McCoy "Buck" /Taylor/
+2 GIVN Luther McCoy "Buck"
+2 SURN Taylor
+1 NAME Buck Taylor //
+2 GIVN Buck Taylor
+1 SEX M
+1 DEAT
+2 PLAC Atoka County, Oklahoma, USA
+1 FAMC @F00469@
+1 FAMS @F00843@
+1 NOTE @N00205@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:34
+0 @I02131@ INDI
+1 NAME Cora Belle /Taylor/
+2 GIVN Cora Belle
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 6 FEB 1910
+2 PLAC Wilson Community, Atoka, Oklahoma, USA
+1 DEAT
+2 DATE 11 APR 1997
+2 PLAC Pushmataha County Hospital, Antlers, Oklahoma, USA
+1 BURI
+2 DATE 14 APR 1997
+2 PLAC Rose Hill Cemetery, Wapanucka, Oklahoma, USA
+1 FAMC @F00469@
+1 FAMS @F00844@
+1 NOTE @N00206@
+1 CHAN
+2 DATE 10 FEB 2013
+3 TIME 21:41:18
+0 @I02132@ INDI
+1 NAME Ora Bell /Taylor/
+2 GIVN Ora Bell
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 6 FEB 1910
+1 DEAT
+2 DATE 26 SEP 1996
+2 PLAC Bromide, Coal, Oklahoma, USA
+1 BURI
+2 PLAC Rose Hill Cemetary, Wapanucka, Oklahoma, USA
+1 FAMC @F00469@
+1 FAMS @F00845@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:36
+0 @I02133@ INDI
+1 NAME Elsie /Taylor/
+2 GIVN Elsie
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 6 JUN 1914
+2 PLAC Lane (Wilson Community), OK
+1 DEAT
+2 DATE 4 FEB 1996
+2 PLAC McAlester Regional Hospital, McAlester, Oklahoma, USA
+1 BURI
+2 DATE 9 FEB 1996
+2 PLAC Boggy Depot Cemetery, Boggy Depot, Oklahoma, USA
+1 FAMC @F00469@
+1 FAMS @F00846@
+1 FAMS @F00847@
+1 FAMS @F00848@
+1 FAMS @F00849@
+1 NOTE @N00207@
+1 CHAN
+2 DATE 29 JAN 2013
+3 TIME 21:55:20
+0 @I02134@ INDI
+1 NAME Ruby May /Taylor/
+2 GIVN Ruby May
+2 SURN Taylor
+1 SEX F
+1 DEAT
+2 PLAC Atoka County, Oklahoma, USA
+1 FAMC @F00469@
+1 FAMS @F00850@
+1 FAMS @F00851@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:37
+0 @I02135@ INDI
+1 NAME Ruthie /Taylor/
+2 GIVN Ruthie
+2 SURN Taylor
+1 SEX F
+1 FAMC @F00469@
+1 FAMS @F00853@
+1 FAMS @F00852@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:37
+0 @I02136@ INDI
+1 NAME Sally L. /Taylor/
+2 GIVN Sally L.
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 7 AUG 1926
+1 DEAT
+2 DATE 20 APR 2012
+1 FAMC @F00469@
+1 FAMS @F00854@
+1 FAMS @F00855@
+1 FAMS @F00856@
+1 NOTE @N28413@
+1 CHAN
+2 DATE 29 JAN 2013
+3 TIME 21:45:17
+0 @I02137@ INDI
+1 NAME Velma Elizabeth /Lowe/
+2 GIVN Velma Elizabeth
+2 SURN Lowe
+1 SEX F
+1 BIRT
+2 DATE 14 AUG 1914
+2 PLAC Daisy, Oklahoma, USA
+1 DEAT
+2 DATE 4 SEP 1996
+2 PLAC Southwestern Convalescent Hospital, Oklahoma City, Oklahoma, USA
+1 BURI
+2 DATE 7 SEP 1996
+2 PLAC Boggy Depot Cemetery, Atoka, Oklahoma, USA
+1 FAMS @F00842@
+1 NOTE @N00208@
+1 CHAN
+2 DATE 29 JAN 2013
+3 TIME 21:55:58
+0 @I02138@ INDI
+1 NAME Lulla Pearl /Wilson/
+2 GIVN Lulla Pearl
+2 SURN Wilson
+1 SEX F
+1 DEAT
+2 PLAC Atoka County, Oklahoma, USA
+1 FAMS @F00843@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:30
+0 @I02139@ INDI
+1 NAME Oscar Alton /Dewberry/
+2 GIVN Oscar Alton
+2 SURN Dewberry
+1 SEX M
+1 DEAT
+2 DATE 5 FEB 1976
+2 PLAC Bromide, Coal, Oklahoma, USA
+1 FAMS @F00844@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:05
+0 @I02140@ INDI
+1 NAME Lee /Plumley/
+2 GIVN Lee
+2 SURN Plumley
+1 SEX M
+1 BIRT
+2 DATE 11 FEB 1910
+1 DEAT
+2 DATE 14 JUL 1988
+2 PLAC Bromide, Coal, Oklahoma, USA
+1 BURI
+2 PLAC Rose Hill Cemetary, Wapanucka, Oklahoma, USA
+1 FAMS @F00845@
+1 NOTE @N00209@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:02
+0 @I02141@ INDI
+1 NAME Ben /Jones/
+2 GIVN Ben
+2 SURN Jones
+1 SEX M
+1 DEAT
+2 PLAC Atoka County, Oklahoma, USA
+1 FAMS @F00846@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:31:03
+0 @I02142@ INDI
+1 NAME Harvey /Brumley/
+2 GIVN Harvey
+2 SURN Brumley
+1 SEX M
+1 DEAT
+2 PLAC Atoka County, Oklahoma, USA
+1 FAMS @F00850@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:27
+0 @I02143@ INDI
+1 NAME Francis Marion /Smith/
+2 GIVN Francis Marion
+2 SURN Smith
+1 SEX M
+1 BIRT
+2 DATE 2 OCT 1915
+2 PLAC Near Clayton, Oklahoma, USA
+1 DEAT
+2 DATE 11 SEP 1997
+2 PLAC Johnston Memorial Hospital, Tishomingo, Oklahoma, USA
+1 BURI
+2 DATE 14 SEP 1997
+2 PLAC Rose Hill Cemetery, Wapanucka, Oklahoma, USA
+1 FAMS @F00853@
+1 NOTE @N00210@
+1 CHAN
+2 DATE 10 FEB 2013
+3 TIME 21:43:10
+0 @I02144@ INDI
+1 NAME  /McCurry/
+2 SURN McCurry
+1 SEX M
+1 FAMS @F00854@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:35:05
+0 @I02145@ INDI
+1 NAME Walter /Smith/
+2 GIVN Walter
+2 SURN Smith
+1 SEX M
+1 BIRT
+2 PLAC Fort Smith, Sebastian, Arkansas, USA
+1 FAMC @F03275@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:21
+0 @I02180@ INDI
+1 NAME Pearl Melvina /Taylor/
+2 GIVN Pearl Melvina
+2 SURN Taylor
+1 NAME "Pearl/Pearlie" Taylor /Pearlie" Taylor/
+2 GIVN "Pearl/Pearlie" Taylor
+2 SURN Pearlie" Taylor
+1 NAME Ola Melvina /Taylor/
+2 GIVN Ola Melvina
+2 SURN Taylor
+1 NAME Pearlie /Taylor/
+2 GIVN Pearlie
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 7 APR 1888
+2 PLAC Missouri, USA
+1 DEAT
+2 DATE 15 APR 1915
+1 BURI
+2 PLAC Rose Hill Cemetery, Wapanucka, Oklahoma, USA
+1 FAMC @F00459@
+1 FAMS @F00877@
+1 FAMS @F00876@
+1 NOTE @N00215@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @I02181@ INDI
+1 NAME  /Wallis/
+2 SURN Wallis
+1 SEX M
+1 FAMS @F00876@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:01
+0 @I02238@ INDI
+1 NAME Perry G. /Tice/
+2 GIVN Perry G.
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 22 SEP 1839
+2 PLAC Tyler County, West Virginia, USA
+1 DEAT
+2 DATE AFT 1910
+1 FAMC @F03646@
+1 FAMS @F00887@
+1 NOTE @N00216@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:00
+0 @I02239@ INDI
+1 NAME Sarah E. /Terry/
+2 GIVN Sarah E.
+2 SURN Terry
+1 SEX F
+1 BIRT
+2 DATE 1845
+2 PLAC Tennessee, USA
+1 FAMS @F00887@
+1 NOTE @N00217@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:43
+0 @I02240@ INDI
+1 NAME Josie L. /Taylor/
+2 GIVN Josie L.
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 1883
+2 PLAC Missouri, USA
+1 FAMC @F00459@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @I02241@ INDI
+1 NAME Amanda E. /Taylor/
+2 GIVN Amanda E.
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 1884
+2 PLAC Missouri, USA
+1 FAMC @F00459@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @I02242@ INDI
+1 NAME D. C. /Taylor/
+2 GIVN D. C.
+2 SURN Taylor
+1 SEX M
+1 FAMC @F00837@
+1 NOTE @N00218@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:31
+0 @I02243@ INDI
+1 NAME Willie I. /Taylor/
+2 GIVN Willie I.
+2 SURN Taylor
+1 SEX M
+1 BIRT
+2 DATE 1894
+2 PLAC Missouri, USA
+1 FAMC @F00459@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @I02244@ INDI
+1 NAME Syliva C. /Taylor/
+2 GIVN Syliva C.
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 1901
+2 PLAC Texas, USA
+1 FAMC @F00459@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @I04234@ INDI
+1 NAME Mary //
+2 GIVN Mary
+1 SEX F
+1 FAMS @F01954@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:20:42
+0 @I06797@ INDI
+1 NAME Sarah B. /Tice/
+2 GIVN Sarah B.
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE ABT 1798
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 DEAT
+2 DATE 21 APR 1889
+2 PLAC Washington County, Ohio, USA
+1 BURI
+2 PLAC Lawrence Twp., Washington, Ohio, USA
+1 FAMC @F03474@
+1 FAMS @F02895@
+1 NOTE @N00314@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:02
+0 @I07386@ INDI
+1 NAME John /Tice/
+2 GIVN John
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1780
+2 PLAC New York, New York, USA
+1 DEAT
+2 DATE ABT 1860
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 BURI
+2 PLAC Tice Cemetery, Ludlow Twp., Washington, Ohio, USA
+1 FAMC @F03474@
+1 FAMS @F03116@
+1 FAMS @F03117@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:54
+0 @I07459@ INDI
+1 NAME Catherine /Cline/
+2 GIVN Catherine
+2 SURN Cline
+1 SEX F
+1 BIRT
+2 DATE 1788
+2 PLAC Fort Henry, [Wheeling, WV] Ohio, Virginia, USA
+1 DEAT
+2 DATE 2 JUL 1819
+2 PLAC Washington County, Ohio, USA
+1 BURI
+2 PLAC Tice Cemetery, Ludlow Twp., Washington, Ohio, USA
+1 FAMS @F03116@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:15
+0 @I07825@ INDI
+1 NAME James /Smith/
+2 GIVN James
+2 SURN Smith
+1 SEX M
+1 FAMS @F03275@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:19
+0 @I07826@ INDI
+1 NAME Robert /Smith/
+2 GIVN Robert
+2 SURN Smith
+1 SEX M
+1 FAMC @F03275@
+1 NOTE @N00351@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:21
+0 @I08369@ INDI
+1 NAME Mary Ann /Collier/
+2 GIVN Mary Ann
+2 SURN Collier
+1 SEX F
+1 BIRT
+2 DATE ABT 1760
+1 DEAT
+2 DATE 14 AUG 1837
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 BURI
+2 PLAC Tice Cemetery, Ludlow, Washington, Ohio, USA
+1 FAMS @F03474@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:20
+0 @I08818@ INDI
+1 NAME David /Tice/
+2 GIVN David
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE ABT 1793
+2 PLAC New Jersey, USA
+1 DEAT
+2 DATE 17 MAR 1875
+2 PLAC Fort Smith, Arkansas, USA
+1 OCCU Farmer
+1 FAMC @F03474@
+1 FAMS @F03646@
+1 NOTE @N00464@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:48
+0 @I08819@ INDI
+1 NAME Reuben David /Tice/
+2 GIVN Reuben David
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 14 SEP 1832
+2 PLAC Tyler County, Virginia, USA
+1 DEAT
+2 DATE 8 APR 1925
+2 PLAC Hollis, Harmon, Oklahoma, USA
+1 BURI
+2 PLAC McKnight Cemetery, Hollis, Harmon, Oklahoma, USA
+1 FAMC @F03646@
+1 FAMS @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:00
+0 @I08827@ INDI
+1 NAME David Perry /Tice/
+2 GIVN David Perry
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 11 MAR 1870
+2 PLAC Hutton Valley Twp., Howell, Missouri, USA
+1 DEAT
+2 DATE 27 FEB 1972
+2 PLAC Corpus Christi, Nueces, Texas, USA
+1 BURI
+2 PLAC Rose Hill Cemetery, Corpus Christi, Nueces, Texas, USA
+1 SSN XXX-XX-XXXX
+1 FAMC @F03648@
+1 NOTE @N00467@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:49
+0 @I08829@ INDI
+1 NAME Dorcas /Piggett/
+2 GIVN Dorcas
+2 SURN Piggett
+1 NAME Dorcas Piggot //
+2 GIVN Dorcas Piggot
+1 SEX F
+1 BIRT
+2 DATE 24 AUG 1824
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE 15 DEC 1897
+2 PLAC Mallard, Montague, Texas, USA
+1 BURI
+2 PLAC Mallard Cemetery, Forestburg, Montague, Texas, USA
+1 RELI
+2 PLAC Baptist
+1 FAMS @F03656@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:58
+0 @I08831@ INDI
+1 NAME Mary Elizabeth /Black/
+2 GIVN Mary Elizabeth
+2 SURN Black
+1 SEX F
+1 BIRT
+2 DATE 25 AUG 1839
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE 6 OCT 1910
+2 PLAC Hollis, Harmon, Oklahoma, USA
+1 BURI
+2 PLAC McKnight Cemetery, Hollis, Harmon, Oklahoma, USA
+1 FAMS @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:23:55
+0 @I08833@ INDI
+1 NAME Samuel C. /Tice/
+2 GIVN Samuel C.
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 3 DEC 1857
+2 PLAC Hannibal, Missouri, USA
+1 DEAT
+2 DATE 14 NOV 1916
+2 PLAC Fort Worth, Texas, USA
+1 BURI
+2 PLAC Mallard Cemetery, Mallard, Texas, USA
+1 RELI
+2 PLAC Baptist
+1 FAMC @F03656@
+1 NOTE @N00469@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:01
+0 @I08836@ INDI
+1 NAME Nelly /Oliver/
+2 GIVN Nelly
+2 SURN Oliver
+1 NAME Elindes Oliver //
+2 GIVN Elindes Oliver
+1 NAME Elindes /Oliver/
+2 GIVN Elindes
+2 SURN Oliver
+1 SEX F
+1 BIRT
+2 DATE ABT 1803
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE BEF 1855
+2 PLAC Virginia or Missouri
+1 FAMS @F03646@
+1 NOTE @N00471@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:08
+0 @I08841@ INDI
+1 NAME Martin /Tice/
+2 GIVN Martin
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 17 FEB 1820
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 DEAT
+2 DATE 25 DEC 1897
+2 PLAC Mallard, Montague, Texas, USA
+1 BURI
+2 PLAC Mallard Cemetery, Forestburg, Montague, Texas, USA
+1 RELI
+2 PLAC Baptist
+1 FAMC @F03646@
+1 FAMS @F03656@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:57
+1 NOTE Merged duplicate record @@I11182@@ into this one (clean-up, Nov 2026).
+0 @I08983@ INDI
+1 NAME James /Tice/
+2 GIVN James
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1775
+2 PLAC Ulster, New York, USA
+1 DEAT
+2 DATE 1851
+2 PLAC on the way to Oregon
+1 FAMC @F03474@
+1 FAMS @F03704@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:53
+0 @I09014@ INDI
+1 NAME Solomon /Tice/
+2 GIVN Solomon
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE ABT 1750
+2 PLAC Ulster, New York, USA
+1 DEAT
+2 DATE 14 NOV 1838
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 BURI
+2 PLAC Tice Cemetery, Ludlow, Washington, Ohio, USA
+1 _MILT
+2 PLAC Revolutionary War Soldier
+1 OCCU Blacksmith, Farmer, and Hunter
+1 FAMC @F01954@
+1 FAMS @F03474@
+1 NOTE @N00489@
+1 EVEN
+2 TYPE Military service
+2 NOTE Revolutionary War patriot (SAR Patriot Index P-305013); died 14 NOV 1838, buried Tice Cemetery, Ludlow Township, Washington Co., Ohio
+2 SOUR @S09009@
+3 PAGE Solomon Tice (patriot) b. abt 1745, d. 14 Nov 1838 bur Ludlow Twp, Washington, OH; wife Mary Collier b. abt 1756 Ulster NY, d. 14 Aug 1837
+2 NOTE [Claude AI research 14 Nov 2026] Added. Death date 14 Nov 1838, Ludlow Twp, Washington Co. OH and wife Mary Collier's death 14 Aug 1837 match the file exactly. SAR index gives no service details (rank/unit) and its own caveat says it
+3 CONC  is a research aid; the link Solomon -> David Tice (b. abt 1793) is from the file, not verified here.
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:02
+0 @I09056@ INDI
+1 NAME Martin /Tice/
+2 GIVN Martin
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE ABT 1730
+2 PLAC Ulster, New York, USA
+1 FAMS @F01954@
+1 NOTE @N00497@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:57
+0 @I09110@ INDI
+1 NAME Jacob /Newlen/
+2 GIVN Jacob
+2 SURN Newlen
+1 SEX M
+1 BIRT
+2 DATE 15 MAY 1787
+2 PLAC New York, USA
+1 DEAT
+2 DATE 10 FEB 1875
+2 PLAC Newell's Run, Washington, Ohio, USA
+1 BURI
+2 PLAC Family Plot, Lawrence Twp., Ohio, USA
+1 FAMS @F02895@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:35
+0 @I10968@ INDI
+1 NAME Solomon /Tice/
+2 GIVN Solomon
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 16 NOV 1783
+2 PLAC Ulster, New York, USA
+1 DEAT
+2 DATE 26 NOV 1864
+2 PLAC Rinard Mills, Washington, Ohio, USA
+1 BURI
+2 PLAC Tice Cemetery, Ludlow, Washington, Ohio, USA
+1 FAMC @F03474@
+1 FAMS @F04272@
+1 NOTE @N00517@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:02
+0 @I10969@ INDI
+1 NAME Jacob /Tice/
+2 GIVN Jacob
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1785
+2 PLAC Ulster, New York, USA
+1 DEAT
+2 DATE 1810
+2 PLAC Ohio, USA
+2 CAUS shot himself trying to kindle fire with loaded gun at a sugar camp
+1 EVEN
+2 TYPE
+2 NOTE Description: shot himself trying to kindle fire with loaded gun at a sugar camp
+1 FAMC @F03474@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:52
+0 @I10970@ INDI
+1 NAME Martin /Tice/
+2 GIVN Martin
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1792
+2 PLAC Ulster, New York, USA
+1 DEAT
+2 PLAC died young
+1 FAMC @F03474@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:57
+0 @I10971@ INDI
+1 NAME Mary /Tice/
+2 GIVN Mary
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1795
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 DEAT
+2 PLAC died in infancy
+1 FAMC @F03474@
+1 NOTE @N00518@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:57
+0 @I10972@ INDI
+1 NAME John G. /Tice/
+2 GIVN John G.
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 5 FEB 1831
+2 PLAC Tyler County, West Virginia, USA
+1 FAMC @F03646@
+1 FAMS @F04273@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:54
+0 @I10973@ INDI
+1 NAME Nancy C. /Tice/
+2 GIVN Nancy C.
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1835
+2 PLAC Tyler County, West Virginia, USA
+1 FAMC @F03646@
+1 FAMS @F04274@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:59
+0 @I10977@ INDI
+1 NAME Eliza Jane /Tice/
+2 GIVN Eliza Jane
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE ABT 1843
+2 PLAC Wirt, Virginia, USA
+1 DEAT
+2 DATE ABT 1883
+1 FAMC @F03656@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:50
+0 @I10978@ INDI
+1 NAME James Knox /Tice/
+2 GIVN James Knox
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 3 OCT 1845
+2 PLAC McKims Fork on Neuses River, Wirt, Virginia, USA
+1 DEAT
+2 DATE 21 FEB 1913
+2 PLAC Algire, Washington, Missouri, USA
+1 FAMC @F03656@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:53
+0 @I10979@ INDI
+1 NAME David Lawrence /Tice/
+2 GIVN David Lawrence
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 29 JUL 1847
+2 PLAC Wirt County, Virginia, USA
+1 DEAT
+2 DATE 24 FEB 1914
+2 PLAC Balko, Beaver, Oklahoma, USA
+1 BURI
+2 PLAC Pleasant Hill Cemetery, Balko, Oklahoma, USA
+1 FAMC @F03656@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:49
+0 @I10980@ INDI
+1 NAME Cummins J. /Tice/
+2 GIVN Cummins J.
+2 SURN Tice
+1 NAME Butch /Tice/
+2 GIVN Butch
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 6 MAR 1850
+2 PLAC Virginia, USA
+1 DEAT
+2 DATE 5 MAY 1915
+2 PLAC Hollis, Harmon, Oklahoma, USA
+1 BURI
+2 PLAC McKnight Cemetery, Hollis, Oklahoma, USA
+1 FAMC @F03656@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:48
+0 @I10981@ INDI
+1 NAME Nancy Ellen /Tice/
+2 GIVN Nancy Ellen
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1853
+2 PLAC Virginia, USA
+1 FAMC @F03656@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:59
+0 @I10982@ INDI
+1 NAME Elija /Tice/
+2 GIVN Elija
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE DEC 1859
+2 PLAC Missouri, USA
+1 FAMC @F03656@
+1 NOTE @N00519@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:50
+0 @I10983@ INDI
+1 NAME Mary Elizabeth /Tice/
+2 GIVN Mary Elizabeth
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1862
+2 PLAC Missouri, USA
+1 FAMC @F03656@
+1 NOTE @N00520@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:58
+0 @I10984@ INDI
+1 NAME George W. /Tice/
+2 GIVN George W.
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1866
+2 PLAC Missouri, USA
+1 FAMC @F03656@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:51
+0 @I10994@ INDI
+1 NAME Lydia Josephine /Tice/
+2 GIVN Lydia Josephine
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1864
+2 PLAC Hutton Valley, Missouri, USA
+1 DEAT
+2 DATE (13 MAR)
+2 PLAC Hollis, Harmon, Oklahoma, USA
+1 BURI
+2 PLAC McKnight Cemetery, Hollis, Harmon, Oklahoma, USA
+1 FAMC @F03648@
+1 NOTE @N00522@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:56
+0 @I11177@ INDI
+1 NAME Reuben N. B. /Tice/
+2 GIVN Reuben N. B.
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1868
+2 PLAC Missouri, USA
+1 FAMC @F00887@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:00
+0 @I11178@ INDI
+1 NAME Fanney E. /Tice/
+2 GIVN Fanney E.
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1870
+2 PLAC Missouri, USA
+1 FAMC @F00887@
+1 FAMS @F04348@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:50
+0 @I11179@ INDI
+1 NAME Jacob Hardy /Tice/
+2 GIVN Jacob Hardy
+2 SURN Tice
+1 NAME Jake /Tice/
+2 GIVN Jake
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 22 DEC 1880
+2 PLAC Missouri, USA
+1 DEAT
+2 DATE 28 DEC 1969
+2 PLAC Durant, Bryan, Oklahoma, USA
+1 BURI
+2 DATE 31 DEC 1969
+2 PLAC Highland Cemetery, Durant, Bryan, Oklahoma, USA
+1 SSN XXX-XX-XXXX
+1 FAMC @F00887@
+1 FAMS @F04349@
+1 NOTE @N00529@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:53
+0 @I11180@ INDI
+1 NAME  /Tice/
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE BEF 1820
+2 PLAC Ohio, USA
+1 DEAT
+2 DATE BEF 1830
+2 PLAC Ohio, USA
+1 FAMC @F03646@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:47
+0 @I11181@ INDI
+1 NAME  /Tice/
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE AFT 1820
+1 DEAT
+2 DATE BEF 1840
+1 FAMC @F03646@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:47
+0 @I11183@ INDI
+1 NAME Joseph /Tice/
+2 GIVN Joseph
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE ABT 1748
+2 PLAC New York, USA
+1 FAMC @F01954@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:55
+0 @I11184@ INDI
+1 NAME Sarah /Strimback/
+2 GIVN Sarah
+2 SURN Strimback
+1 SEX F
+1 FAMS @F03704@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:58
+0 @I11185@ INDI
+1 NAME Margaret /Tice/
+2 GIVN Margaret
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 24 MAY 1818
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 DEAT
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 FAMC @F03704@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:56
+0 @I11189@ INDI
+1 NAME George /Tice/
+2 GIVN George
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1811
+2 PLAC Washington County, Ohio, USA
+1 FAMC @F03116@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:51
+0 @I11190@ INDI
+1 NAME Susannah /Tice/
+2 GIVN Susannah
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 19 APR 1817
+2 PLAC Washington County, Ohio, USA
+1 DEAT
+2 DATE 14 MAY 1901
+1 FAMC @F03116@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:03
+0 @I11191@ INDI
+1 NAME John J. /Tice/
+2 GIVN John J.
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1819
+2 PLAC Washington County, Ohio, USA
+1 FAMC @F03116@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:55
+0 @I11192@ INDI
+1 NAME Christina /Cline/
+2 GIVN Christina
+2 SURN Cline
+1 SEX F
+1 BIRT
+2 DATE 1794
+2 PLAC Maryland, USA
+1 DEAT
+2 DATE 12 MAY 1866
+1 BURI
+2 PLAC Tice Cemetery, Ludlow, Washington, Ohio, USA
+1 FAMS @F03117@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:15
+0 @I11193@ INDI
+1 NAME Catherine /Tice/
+2 GIVN Catherine
+2 SURN Tice
+1 SEX F
+1 FAMC @F03117@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:47
+0 @I11194@ INDI
+1 NAME Mary Ann /Tice/
+2 GIVN Mary Ann
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1827
+2 PLAC Washington County, Ohio, USA
+1 FAMC @F03117@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:58
+0 @I11195@ INDI
+1 NAME Margaret /Tice/
+2 GIVN Margaret
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1838
+2 PLAC Washington County, Ohio, USA
+1 FAMC @F03117@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:56
+0 @I11196@ INDI
+1 NAME Elizabeth /Tice/
+2 GIVN Elizabeth
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1841
+2 PLAC Washington County, Ohio, USA
+1 FAMC @F03117@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:50
+0 @I11197@ INDI
+1 NAME Martin V. /Tice/
+2 GIVN Martin V.
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1843
+2 PLAC Washington County, Ohio, USA
+1 FAMC @F03117@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:57
+0 @I11198@ INDI
+1 NAME Noah /Tice/
+2 GIVN Noah
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1844
+2 PLAC Washington County, Ohio, USA
+1 FAMC @F03117@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:59
+0 @I11199@ INDI
+1 NAME Rosannah /Cline/
+2 GIVN Rosannah
+2 SURN Cline
+1 SEX F
+1 BIRT
+2 DATE 4 APR 1793
+2 PLAC Fort Henry, Virginia, USA
+1 DEAT
+2 DATE 1 FEB 1873
+2 PLAC Washington County, Ohio, USA
+1 BURI
+2 PLAC Tice Cemetery, Ludlow, Washington, Ohio, USA
+1 FAMS @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:25:15
+0 @I11200@ INDI
+1 NAME David /Tice/
+2 GIVN David
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1810
+1 DEAT
+2 DATE 2 JUN 1893
+2 PLAC Independence, Washington, Ohio, USA
+1 BURI
+2 PLAC Tice Cemetery, Ludlow, Washington, Ohio, USA
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:48
+0 @I11201@ INDI
+1 NAME Catherine /Tice/
+2 GIVN Catherine
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 8 FEB 1811
+2 PLAC Fort Henry, Ohio, Virginia, USA
+1 DEAT
+2 DATE 12 DEC 1889
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:47
+0 @I11202@ INDI
+1 NAME Susan /Tice/
+2 GIVN Susan
+2 SURN Tice
+1 SEX F
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:03
+0 @I11203@ INDI
+1 NAME John Joseph /Tice/
+2 GIVN John Joseph
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1818
+2 PLAC Washington County, Ohio, USA
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:55
+0 @I11204@ INDI
+1 NAME Mary /Tice/
+2 GIVN Mary
+2 SURN Tice
+1 SEX F
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:57
+0 @I11205@ INDI
+1 NAME Solomon /Tice/
+2 GIVN Solomon
+2 SURN Tice
+1 SEX M
+1 FAMC @F04272@
+1 NOTE @N00530@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:02
+0 @I11206@ INDI
+1 NAME Lavina /Tice/
+2 GIVN Lavina
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1831
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:55
+0 @I11207@ INDI
+1 NAME Louis M. /Tice/
+2 GIVN Louis M.
+2 SURN Tice
+1 NAME Lewis M. /Tice/
+2 GIVN Lewis M.
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1833
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:56
+0 @I11208@ INDI
+1 NAME Amaziah /Tice/
+2 GIVN Amaziah
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1834
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 DEAT
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:47
+0 @I11209@ INDI
+1 NAME George /Tice/
+2 GIVN George
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 1829
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 DEAT
+2 DATE 4 OCT 1865
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:51
+0 @I11210@ INDI
+1 NAME Cynthia /Tice/
+2 GIVN Cynthia
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1836
+2 PLAC Ludlow Township, Washington, Ohio, USA
+1 FAMC @F04272@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:48
+0 @I11327@ INDI
+1 NAME Henry T. /Newlen/
+2 GIVN Henry T.
+2 SURN Newlen
+1 SEX M
+1 BIRT
+2 DATE 18 FEB 1830
+1 DEAT
+2 DATE 21 APR 1875
+1 FAMC @F02895@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:35
+0 @I11328@ INDI
+1 NAME David /Newlen/
+2 GIVN David
+2 SURN Newlen
+1 SEX M
+1 BIRT
+2 DATE 7 MAR 1832
+1 DEAT
+2 DATE 10 DEC 1898
+1 FAMC @F02895@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:34
+0 @I11329@ INDI
+1 NAME Rebecca /Newlen/
+2 GIVN Rebecca
+2 SURN Newlen
+1 SEX F
+1 BIRT
+2 DATE 1834
+1 FAMC @F02895@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:37
+0 @I11330@ INDI
+1 NAME Martin P. /Newlen/
+2 GIVN Martin P.
+2 SURN Newlen
+1 SEX M
+1 BIRT
+2 DATE 1834
+1 FAMC @F02895@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:36
+0 @I11331@ INDI
+1 NAME Ira /Newlen/
+2 GIVN Ira
+2 SURN Newlen
+1 SEX M
+1 BIRT
+2 DATE 1836
+1 DEAT
+2 DATE 21 SEP 1900
+1 FAMC @F02895@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:35
+0 @I11332@ INDI
+1 NAME George /Newlen/
+2 GIVN George
+2 SURN Newlen
+1 SEX M
+1 FAMC @F02895@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:35
+0 @I11375@ INDI
+1 NAME Sarah /Hammons/
+2 GIVN Sarah
+2 SURN Hammons
+1 SEX F
+1 FAMS @F04273@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:29:31
+0 @I11376@ INDI
+1 NAME John Frank /Tice/
+2 GIVN John Frank
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 3 SEP 1857
+2 PLAC Missouri, USA
+1 DEAT
+2 DATE 1910
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:54
+0 @I11377@ INDI
+1 NAME Isabel /Tice/
+2 GIVN Isabel
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1859
+2 PLAC Missouri, USA
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:52
+0 @I11378@ INDI
+1 NAME Rachel M. /Tice/
+2 GIVN Rachel M.
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 17 FEB 1862
+2 PLAC Missouri, USA
+1 DEAT
+2 DATE 1885
+2 PLAC Montague County, Texas, USA
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:00
+0 @I11379@ INDI
+1 NAME Suddie G. /Tice/
+2 GIVN Suddie G.
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 1865
+2 PLAC Missouri, USA
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:03
+0 @I11380@ INDI
+1 NAME Francis Eleanor /Tice/
+2 GIVN Francis Eleanor
+2 SURN Tice
+1 NAME Fannie Tice //
+2 GIVN Fannie Tice
+1 SEX F
+1 BIRT
+2 DATE 6 OCT 1866
+2 PLAC Springfield, Greene, Missouri, USA
+1 DEAT
+2 DATE 6 AUG 1931
+2 PLAC Hollis, Harmon, Oklahoma, USA
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:51
+0 @I11381@ INDI
+1 NAME Mary Abigail /Tice/
+2 GIVN Mary Abigail
+2 SURN Tice
+1 NAME Abbie Tice //
+2 GIVN Abbie Tice
+1 SEX F
+1 BIRT
+2 DATE 8 MAY 1873
+2 PLAC Howell County, Missouri, USA
+1 DEAT
+2 DATE 4 SEP 1900
+2 PLAC Montague County, Texas, USA
+1 BURI
+2 PLAC Mallard Cemetery, Forestburg, Montague, Texas, USA
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:58
+0 @I11382@ INDI
+1 NAME Reuben Ross /Tice/
+2 GIVN Reuben Ross
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 11 JAN 1875
+2 PLAC Willow Springs, Howell, Missouri, USA
+1 DEAT
+2 DATE 1 APR 1914
+2 PLAC Ardmore, Carter, Oklahoma, USA
+1 BURI
+2 PLAC McKnight Cemetery, Hollis, Harmon, Oklahoma, USA
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:00
+0 @I11383@ INDI
+1 NAME Nancy Cora /Tice/
+2 GIVN Nancy Cora
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 12 AUG 1876
+2 PLAC Howell County, Missouri, USA
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:59
+0 @I11384@ INDI
+1 NAME Dora Alice /Tice/
+2 GIVN Dora Alice
+2 SURN Tice
+1 NAME Dorie Tice //
+2 GIVN Dorie Tice
+1 SEX F
+1 BIRT
+2 DATE 12 FEB 1879
+2 PLAC Howell County, Missouri, USA
+1 DEAT
+2 DATE 1 AUG 1965
+2 PLAC Hollis, Harmon, Oklahoma, USA
+1 BURI
+2 PLAC Fairmont Cemetery, Hollis, Harmon, Oklahoma, USA
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:49
+0 @I11385@ INDI
+1 NAME Emily /Tice/
+2 GIVN Emily
+2 SURN Tice
+1 SEX F
+1 FAMC @F03648@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:50
+0 @I11386@ INDI
+1 NAME William L. /Sims/
+2 GIVN William L.
+2 SURN Sims
+1 SEX M
+1 BIRT
+2 DATE 1830
+1 FAMS @F04274@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:13
+0 @I11524@ INDI
+1 NAME Pulaski L. /Pierce/
+2 GIVN Pulaski L.
+2 SURN Pierce
+1 SEX M
+1 FAMS @F04348@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:57
+0 @I11525@ INDI
+1 NAME Mary Elizabeth /Gentry/
+2 GIVN Mary Elizabeth
+2 SURN Gentry
+1 SEX F
+1 BIRT
+2 DATE 8 JUL 1884
+2 PLAC Arkansas, USA
+1 DEAT
+2 DATE 6 SEP 1934
+2 PLAC Durant, Bryan, Oklahoma, USA
+1 FAMS @F04349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:28:29
+0 @I11528@ INDI
+1 NAME Cuba Florance /Tice/
+2 GIVN Cuba Florance
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 26 NOV 1905
+1 FAMC @F04349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:48
+0 @I11529@ INDI
+1 NAME Effie /Tice/
+2 GIVN Effie
+2 SURN Tice
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1901
+1 FAMC @F04349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:49
+0 @I11530@ INDI
+1 NAME Fred D. Warren /Tice/
+2 GIVN Fred D. Warren
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 10 NOV 1909
+1 FAMC @F04349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:51
+0 @I11531@ INDI
+1 NAME J. C. /Tice/
+2 GIVN J. C.
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 18 SEP 1926
+1 FAMC @F04349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:52
+0 @I11532@ INDI
+1 NAME Lee Sullivan /Tice/
+2 GIVN Lee Sullivan
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 10 JAN 1904
+1 FAMC @F04349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:55
+0 @I11534@ INDI
+1 NAME Perry Cecil /Tice/
+2 GIVN Perry Cecil
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 8 AUG 1907
+1 FAMC @F04349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:00
+0 @I11535@ INDI
+1 NAME Roy Ellis /Tice/
+2 GIVN Roy Ellis
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 10 DEC 1911
+1 FAMC @F04349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:01
+0 @I11536@ INDI
+1 NAME Ernest Dalebert /Tice/
+2 GIVN Ernest Dalebert
+2 SURN Tice
+1 SEX M
+1 BIRT
+2 DATE 7 MAR 1918
+1 FAMC @F04349@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:50
+0 @I11616@ INDI
+1 NAME Archie /DeWitt/
+2 GIVN Archie
+2 SURN DeWitt
+1 SEX M
+1 FAMS @F00847@
+1 NOTE @N00590@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:05
+0 @I12006@ INDI
+1 NAME Truman C. /Taylor/
+2 GIVN Truman C.
+2 SURN Taylor
+1 SEX M
+1 BIRT
+2 DATE 4 MAY 1919
+1 DEAT
+2 DATE 8 DEC 1999
+1 FAMC @F00835@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:38
+0 @I12406@ INDI
+1 NAME William M. /Taylor/
+2 GIVN William M.
+2 SURN Taylor
+1 SEX M
+1 FAMC @F04722@
+1 FAMS @F04715@
+1 NOTE @N00704@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:38
+0 @I12425@ INDI
+1 NAME S. W. /Taylor/
+2 GIVN S. W.
+2 SURN Taylor
+1 SEX M
+1 BIRT
+2 PLAC Kentucky, USA
+1 FAMS @F04722@
+1 NOTE @N00705@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:37
+0 @I12426@ INDI
+1 NAME  //
+1 SEX F
+1 BIRT
+2 PLAC South Carolina, USA
+1 FAMS @F04722@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:16:58
+0 @I12431@ INDI
+1 NAME Margret E. /Taylor/
+2 GIVN Margret E.
+2 SURN Taylor
+1 SEX F
+1 DEAT
+2 DATE 1944
+2 PLAC Monette, Arkansas, USA
+1 FAMC @F04715@
+1 FAMS @F04724@
+1 NOTE @N00706@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:34
+0 @I12432@ INDI
+1 NAME George Washington /Brown/
+2 GIVN George Washington
+2 SURN Brown
+1 SEX M
+1 FAMS @F04724@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:23
+0 @I12433@ INDI
+1 NAME William Richard /Brown/
+2 GIVN William Richard
+2 SURN Brown
+1 SEX M
+1 FAMC @F04724@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:24
+0 @I12434@ INDI
+1 NAME Charles Monroe /Brown/
+2 GIVN Charles Monroe
+2 SURN Brown
+1 SEX M
+1 FAMC @F04724@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:22
+0 @I12435@ INDI
+1 NAME James /Brown/
+2 GIVN James
+2 SURN Brown
+1 SEX M
+1 FAMC @F04724@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:23
+0 @I12436@ INDI
+1 NAME Edward Franklin /Brown/
+2 GIVN Edward Franklin
+2 SURN Brown
+1 SEX M
+1 FAMC @F04724@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:23
+0 @I12437@ INDI
+1 NAME Blanch /Brown/
+2 GIVN Blanch
+2 SURN Brown
+1 SEX F
+1 FAMC @F04724@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:22
+0 @I12438@ INDI
+1 NAME Beulah /Brown/
+2 GIVN Beulah
+2 SURN Brown
+1 SEX F
+1 FAMC @F04724@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:22
+0 @I12439@ INDI
+1 NAME G. W. /Brown/
+2 GIVN G. W.
+2 SURN Brown
+1 SEX M
+1 FAMC @F04724@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:23
+0 @I12440@ INDI
+1 NAME William D. /Taylor/
+2 GIVN William D.
+2 SURN Taylor
+1 SEX M
+1 FAMC @F04715@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:38
+0 @I12544@ INDI
+1 NAME Cecil Dal /Willeby/
+2 GIVN Cecil Dal
+2 SURN Willeby
+1 SEX M
+1 DEAT
+2 DATE JUN 1971
+1 FAMS @F00848@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:24
+0 @I12545@ INDI
+1 NAME Leroy "Lefty" /Stephens/
+2 GIVN Leroy "Lefty"
+2 SURN Stephens
+1 SEX M
+1 FAMS @F00849@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:52
+0 @I12546@ INDI
+1 NAME David /Sharp/
+2 GIVN David
+2 SURN Sharp
+1 SEX M
+1 FAMS @F00852@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:39:57
+0 @I12547@ INDI
+1 NAME  /Parker/
+2 SURN Parker
+1 SEX M
+1 FAMS @F00855@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:37:29
+0 @I12555@ INDI
+1 NAME Jessie Ray /Taylor/
+2 GIVN Jessie Ray
+2 SURN Taylor
+1 SEX F
+1 BIRT
+2 DATE 6 JUL 1912
+1 DEAT
+2 DATE 30 OCT 1926
+1 BURI
+2 PLAC Boggy Depot Cemetery, Atoka, Oklahoma, USA
+1 FAMC @F00469@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:33
+0 @I12556@ INDI
+1 NAME  /Woods/
+2 SURN Woods
+1 SEX M
+1 FAMS @F00851@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:48
+0 @I12667@ INDI
+1 NAME Hallie Beatrice /Johnson/
+2 GIVN Hallie Beatrice
+2 SURN Johnson
+1 SEX F
+1 BIRT
+2 DATE 2 AUG 1907
+1 DEAT
+2 DATE 18 MAR 1940
+1 BURI
+2 PLAC Boggy Depot Cemetery, Atoka, Oklahoma, USA
+1 FAMS @F00841@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:31:01
+0 @I12686@ INDI
+1 NAME William H. /Arnold/
+2 GIVN William H.
+2 SURN Arnold
+1 SEX M
+1 FAMS @F00877@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:56
+0 @I12687@ INDI
+1 NAME Virgie /Arnold/
+2 GIVN Virgie
+2 SURN Arnold
+1 SEX F
+1 FAMC @F00877@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:56
+0 @I12688@ INDI
+1 NAME Hazel /Arnold/
+2 GIVN Hazel
+2 SURN Arnold
+1 SEX F
+1 FAMC @F00877@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:56
+0 @I12714@ INDI
+1 NAME Nem /Wafford/
+2 GIVN Nem
+2 SURN Wafford
+1 SEX M
+1 FAMS @F00856@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:45
+0 @I12739@ INDI
+1 NAME Calip Hardy "Bow" /Taylor/
+2 GIVN Calip Hardy "Bow"
+2 SURN Taylor
+1 NAME Bow Taylor //
+2 GIVN Bow Taylor
+1 NAME Bow /Taylor/
+2 GIVN Bow
+2 SURN Taylor
+1 SEX M
+1 BIRT
+2 DATE 9 OCT 1886
+2 PLAC Missouri, USA
+1 DEAT
+2 DATE 14 AUG 1964
+1 BURI
+2 PLAC Rose Hill Cemetary, Wapanucka, Oklahoma, USA
+1 FAMC @F00459@
+1 FAMS @F00837@
+1 NOTE @N00722@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @F00459@ FAM
+1 HUSB @I01130@
+1 WIFE @I01083@
+1 CHIL @I02241@
+1 CHIL @I12739@
+1 CHIL @I02240@
+1 CHIL @I02117@
+1 CHIL @I01108@
+1 CHIL @I02180@
+1 CHIL @I02115@
+1 CHIL @I02116@
+1 CHIL @I02244@
+1 CHIL @I02243@
+1 CHAN
+2 DATE 14 JUL 2014
+3 TIME 21:35:44
+0 @F00461@ FAM
+1 HUSB @I01086@
+1 WIFE @I01097@
+1 MARR
+2 DATE 13 MAY 1933
+2 PLAC Durant, Bryan, Oklahoma, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:38
+0 @F00469@ FAM
+1 HUSB @I01108@
+1 WIFE @I01119@
+1 MARR
+2 DATE 14 APR 1904
+1 CHIL @I02129@
+1 CHIL @I02131@
+1 CHIL @I02133@
+1 CHIL @I12555@
+1 CHIL @I01086@
+1 CHIL @I02130@
+1 CHIL @I02132@
+1 CHIL @I02134@
+1 CHIL @I02135@
+1 CHIL @I02136@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:37
+0 @F00835@ FAM
+1 HUSB @I02115@
+1 WIFE @I02119@
+1 CHIL @I12006@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:38
+0 @F00836@ FAM
+1 HUSB @I02118@
+1 WIFE @I02117@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:50
+0 @F00837@ FAM
+1 HUSB @I12739@
+1 WIFE @I02120@
+1 CHIL @I02242@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:31
+0 @F00841@ FAM
+1 HUSB @I02129@
+1 WIFE @I12667@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:35
+0 @F00842@ FAM
+1 HUSB @I02129@
+1 WIFE @I02137@
+1 MARR
+2 DATE 25 DEC 1942
+2 PLAC Atoka, Oklahoma, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:38
+0 @F00843@ FAM
+1 HUSB @I02130@
+1 WIFE @I02138@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:36
+0 @F00844@ FAM
+1 HUSB @I02139@
+1 WIFE @I02131@
+1 MARR
+2 DATE 1925
+2 PLAC Bromide, Oklahoma, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:05
+0 @F00845@ FAM
+1 HUSB @I02140@
+1 WIFE @I02132@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:38:02
+0 @F00846@ FAM
+1 HUSB @I02141@
+1 WIFE @I02133@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:50
+0 @F00847@ FAM
+1 HUSB @I11616@
+1 WIFE @I02133@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:26:06
+0 @F00848@ FAM
+1 HUSB @I12544@
+1 WIFE @I02133@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:43:24
+0 @F00849@ FAM
+1 HUSB @I12545@
+1 WIFE @I02133@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:50
+0 @F00850@ FAM
+1 HUSB @I02142@
+1 WIFE @I02134@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:27
+0 @F00851@ FAM
+1 HUSB @I12556@
+1 WIFE @I02134@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:50
+0 @F00852@ FAM
+1 HUSB @I12546@
+1 WIFE @I02135@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:51
+0 @F00853@ FAM
+1 HUSB @I02143@
+1 WIFE @I02135@
+1 MARR
+2 DATE 9 JAN 1935
+2 PLAC Atoka, Oklahoma, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:21
+0 @F00854@ FAM
+1 HUSB @I02144@
+1 WIFE @I02136@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:51
+0 @F00855@ FAM
+1 HUSB @I12547@
+1 WIFE @I02136@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:51
+0 @F00856@ FAM
+1 HUSB @I12714@
+1 WIFE @I02136@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:45
+0 @F00876@ FAM
+1 HUSB @I02181@
+1 WIFE @I02180@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:44:51
+0 @F00877@ FAM
+1 HUSB @I12686@
+1 WIFE @I02180@
+1 CHIL @I12688@
+1 CHIL @I12687@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:22:56
+0 @F00887@ FAM
+1 HUSB @I02238@
+1 WIFE @I02239@
+1 MARR
+2 DATE 1864
+1 CHIL @I11178@
+1 CHIL @I11179@
+1 CHIL @I01083@
+1 CHIL @I11177@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:00
+0 @F01954@ FAM
+1 HUSB @I09056@
+1 WIFE @I04234@
+1 CHIL @I11183@
+1 CHIL @I09014@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:02
+0 @F02895@ FAM
+1 HUSB @I09110@
+1 WIFE @I06797@
+1 MARR
+2 DATE 1817
+2 PLAC Lawrence Twp., Washington, Ohio, USA
+1 CHIL @I11328@
+1 CHIL @I11332@
+1 CHIL @I11327@
+1 CHIL @I11331@
+1 CHIL @I11330@
+1 CHIL @I11329@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:36:37
+0 @F03116@ FAM
+1 HUSB @I07386@
+1 WIFE @I07459@
+1 MARR
+2 DATE 1810
+2 PLAC Washington County, Ohio, USA
+1 CHIL @I11189@
+1 CHIL @I11191@
+1 CHIL @I11190@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:03
+0 @F03117@ FAM
+1 HUSB @I07386@
+1 WIFE @I11192@
+1 MARR
+2 DATE MAY 1820
+2 PLAC Marietta, Washington, Ohio, USA
+1 CHIL @I11193@
+1 CHIL @I11196@
+1 CHIL @I11195@
+1 CHIL @I11197@
+1 CHIL @I11194@
+1 CHIL @I11198@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:59
+0 @F03275@ FAM
+1 HUSB @I07825@
+1 CHIL @I01119@
+1 CHIL @I02120@
+1 CHIL @I07826@
+1 CHIL @I02145@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:40:21
+0 @F03474@ FAM
+1 HUSB @I09014@
+1 WIFE @I08369@
+1 MARR
+2 DATE 1773
+2 PLAC Ulster, New York, USA
+1 CHIL @I08818@
+1 CHIL @I10969@
+1 CHIL @I08983@
+1 CHIL @I07386@
+1 CHIL @I10970@
+1 CHIL @I10971@
+1 CHIL @I06797@
+1 CHIL @I10968@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:02
+0 @F03646@ FAM
+1 HUSB @I08818@
+1 WIFE @I08836@
+1 MARR
+2 DATE 3 SEP 1818
+2 PLAC Marietta, Washington, Ohio, USA
+1 MARR
+2 DATE 3 SEP 1818
+2 PLAC Washington County, Ohio, USA
+1 CHIL @I11180@
+1 CHIL @I11181@
+1 CHIL @I10972@
+1 CHIL @I08841@
+1 CHIL @I10973@
+1 CHIL @I02238@
+1 CHIL @I08819@
+1 NOTE @N00739@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:00
+0 @F03648@ FAM
+1 HUSB @I08819@
+1 WIFE @I08831@
+1 MARR
+2 DATE 23 APR 1857
+2 PLAC Adair, Missouri, USA
+1 CHIL @I08827@
+1 CHIL @I11384@
+1 CHIL @I11385@
+1 CHIL @I11380@
+1 CHIL @I11377@
+1 CHIL @I11376@
+1 CHIL @I10994@
+1 CHIL @I11381@
+1 CHIL @I11383@
+1 CHIL @I11378@
+1 CHIL @I11382@
+1 CHIL @I11379@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:03
+0 @F03656@ FAM
+1 HUSB @I08841@
+1 WIFE @I08829@
+1 MARR
+2 DATE 14 FEB 1843
+2 PLAC Tyler County, Virginia, USA
+1 CHIL @I10980@
+1 CHIL @I10979@
+1 CHIL @I10982@
+1 CHIL @I10977@
+1 CHIL @I10984@
+1 CHIL @I10978@
+1 CHIL @I10983@
+1 CHIL @I10981@
+1 CHIL @I08833@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:01
+0 @F03704@ FAM
+1 HUSB @I08983@
+1 WIFE @I11184@
+1 CHIL @I11185@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:56
+0 @F04272@ FAM
+1 HUSB @I10968@
+1 WIFE @I11199@
+1 MARR
+2 DATE 16 MAY 1809
+2 PLAC Marietta, Washington, Ohio, USA
+1 CHIL @I11208@
+1 CHIL @I11201@
+1 CHIL @I11210@
+1 CHIL @I11200@
+1 CHIL @I11209@
+1 CHIL @I11203@
+1 CHIL @I11206@
+1 CHIL @I11207@
+1 CHIL @I11204@
+1 CHIL @I11205@
+1 CHIL @I11202@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:03
+0 @F04273@ FAM
+1 HUSB @I10972@
+1 WIFE @I11375@
+1 MARR
+2 DATE 4 JUL 1869
+2 PLAC Texas, Missouri, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:22
+0 @F04274@ FAM
+1 HUSB @I11386@
+1 WIFE @I10973@
+1 MARR
+2 DATE 9 MAR 1854
+2 PLAC Wirt, West Virginia, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:14
+0 @F04348@ FAM
+1 HUSB @I11524@
+1 WIFE @I11178@
+1 MARR
+2 DATE 21 DEC 1882
+2 PLAC Howell, Missouri, USA
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:48:17
+0 @F04349@ FAM
+1 HUSB @I11179@
+1 WIFE @I11525@
+1 CHIL @I11528@
+1 CHIL @I11529@
+1 CHIL @I11536@
+1 CHIL @I11530@
+1 CHIL @I11531@
+1 CHIL @I11532@
+1 CHIL @I11534@
+1 CHIL @I11535@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:42:01
+0 @F04715@ FAM
+1 NOTE [Claude AI research 15 Nov 2026] PARENTAGE ~75% CONFIDENCE (best lead, not proven): William "Bill" Taylor and Amanda, 1860 census Shelby Co., Illinois. Basis: name and birth month match Zachariah (5/12 in June 1860); Bible pages of A
+2 CONC manda "Manda" Taylor Phillips name "Bill Taylor" as his father; Zac named a daughter Amanda E.
+1 HUSB @I12406@
+1 WIFE @I12911@
+1 CHIL @I12431@
+1 CHIL @I12440@
+1 CHIL @I01130@
+1 CHIL @I12912@
+1 CHIL @I12913@
+1 CHIL @I12914@
+1 CHIL @I12915@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:38
+0 @F04722@ FAM
+1 HUSB @I12425@
+1 WIFE @I12426@
+1 CHIL @I12406@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:41:38
+0 @F04724@ FAM
+1 HUSB @I12432@
+1 WIFE @I12431@
+1 MARR
+2 DATE BET 1876 AND 1880
+2 PLAC Wright County, Missouri, USA
+1 CHIL @I12438@
+1 CHIL @I12437@
+1 CHIL @I12434@
+1 CHIL @I12436@
+1 CHIL @I12439@
+1 CHIL @I12435@
+1 CHIL @I12433@
+1 CHAN
+2 DATE 16 DEC 2009
+3 TIME 06:24:24
+0 @N00080@ NOTE She left her husband to become a rancher and bootlegger in Bromide Oklahoma.  Around the age of 50, she had a daughter, possibly by a young ranch hand.  The daughter never married.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT On Saturday, December 19, 1998 11:11 AM, Sherry Pollard [SMTP:[email removed]] wrote:
+1 CONT
+1 CONT I live in Longview, Texas about 2 hours away from you. Have you looked at any census records?  I remember seeing your Zac listed on the census but I guess I finally threw that info away because I didn't think there was a connection. 
+2 CONC  I am pretty sure I found him in 1900 and in 1910.  I haven't looked at 1920 yet.  I believe in 1910 he and Ellen were not living in the same household, I can't remember for sure.
+1 CONT
+1 CONT Sherry
+0 @N00081@ NOTE AREA DEATHS
+1 CONT Louie Taylor
+1 CONT Services were Sunday for Louie Taylor, 67-year-old farmer-rancher who passed way March 29 at Atoka Hospital. Mr. Taylor died of complications of Arthritis, which he suffered from for 20 years. Atoka Funeral Home and the Rev.?s Eddie 
+2 CONC Cook, Tom Caldwell, and Bud Pitts were in charge at the Wilson Baptist Church. Interment was in Rose Hill Cemetery, Wapanucka. Music provided by Dr. Ellis Couch, New Jersey son-in-law; Frances Taylor, Atoka, daughter-in-law; Rev. 
+2 CONC & Mrs. Claude Buie, Atoka niece & husband; the Wilson Baptist Choir, with piano music by Roberta Jones. Mr. Taylor was born October 18, 1916 at Bentley, the son of Melton M and Gertrude Smith Taylor. Mr. Taylor was married May 13,
+2 CONC  1933 to Mildred MrBryde at Durant. Survivors include his wife, of the home; six daughters - Thelma McWater, Norman; Cassie Reed, Stillwater; Donna Sue Couch. North Field, New Jersey; Ginger Inman, Garland, Texas; Judy Lee, Port A
+2 CONC ransas, Texas; Vicki Taylor, Atoka. Two sons - Lonnie and Raymond Taylor, both of Atoka. Sixteen grandchildren, and 2 great-grandchildren. Five sisters - Ora Plumley, Bromide; Cora Dewberry, Bromide; Elsie Jones,. Atoka; Ruthie Sm
+2 CONC ith, and Sally McCurry, both of Atoka. One brother - Alvie Taylor of Atoka. Pallbearers were Boyd Jones, Roe James, Ben Williams, Don Jones, Henry DeWitt, and L.L. (Shorty) Riley.
+1 CONT
+1 CONT *******************
+1 CONT The Indian Citizen
+1 CONT Volume 97, Number 48
+1 CONT Atoka, Oklahoma
+1 CONT Thursday May 19th, 1983
+1 CONT 50th Wedding Anniversary
+1 CONT
+1 CONT Louie and Mildred Taylor celebrated their 50th Wedding Anniversary last Saturday with a party given in their honor by their eight children. The party was held, in the Wilson Baptist Church Fellowship Hall. The grandchildren greeted t
+2 CONC he guests. The gold and white color scheme was beautifully displayed throughout the affair. The centerpiece was a floral arrangement of gold and white carnations. A five-tiered gold and white anniversary cake with bride and groom 
+2 CONC ornament completed the arrangement. Mildred wore a gold georgette dress with ruffled trim and corsage of golden carnations and baby?s breath. Louie?s boutonniere was single golden carnation which was most attractive on his blue su
+2 CONC it.
+1 CONT
+1 CONT More than 200 people attended the festive event. The afternoon began with the golden anniversary song sung by Dr. Ellis V. Couch. son-in-law, songs of yester-year sung by Mrs. Sally McCurry, sister of Louie, and a religious ensemble 
+2 CONC by Mrs. Fran Taylor, daughter-in-law. Mr. James Smith?s band entertained with golden oldies the remainder of the afternoon. Friends relived memories by reciting funny incidents that happened with Mildred and Louie during their yrs
+2 CONC  together. As the party progressed the grandchildren entertained with a variety of musical presentations. The guests were served anniversary cake and golden punch. The children of Louie and Mildred presented them with an antique g
+2 CONC randfather clock in honor of this very special occasion. Also, given them was a commemorative gift of gold picture frame with each child's picture surrounding their parents picture. Friends and relatives showered them with many th
+2 CONC oughtful gifts and acknowledgements.
+1 CONT
+1 CONT Mildred was born in Holdenville, Oklahoma and moved to Atoka County at the age of eleven. Her father was Walter C. McBryde, who resided in Atoka County many years. Her mother was Mrs. ma M. Layton, who lived at Hartshorne prior to he
+2 CONC r death. Mildred is their only child. Mildred devoted her life to rearing her children. She enjoys gardening, .anning and picking up pecans. Mildred is also known for her excellent cooking.
+1 CONT
+1 CONT Louie the son of the late Melton and Gurtie Taylor was born in Atoka county at Bentley. He is one of nine children. Louie has lived in Atoka County for his entire life except for a brief stay in Southwest Texas during the depression.
+2 CONC  Louie was an active farmer/rancher until forced to retire several years ago due to his arthritis. His favorite sport of early years was coon hunting and nothing pleases him more than seeing a good boxing match.
+1 CONT
+1 CONT Their children are Mrs. Thelma L. McWater (Mr. James D.), Norman; Mr. Lonnie M. Taylor (Clara J.), Lane: Mr. Raymond R. Taylor (Fran M.) Atoka; Mrs. Cassie D. Reed (Dr. Troy ) Stillwater; Mrs. Donna S. Couch (Dr. Ellis V.) , New Jers
+2 CONC ey; Mrs. Ginger M. Inman (Mr. Howard A.). Texas; Mrs. Judy I. Lee (Dr. Phillip G.), Texas; and Ms. Vicki L. Taylor. Florida. They have five grandsons and eleven granddaughters, and one great granddaughter and one great grandson.
+1 CONT
+1 CONT Mildred and Louie were honored to have in attendance several guests from a distance. These included Ova Dell Prince and family from Oklahoma City; Mr. and Mrs. A.T. Moore and Mr. and Mrs. Leonard Moore, from Texas; Charlene Hammersle
+2 CONC y of California; the Couches from Arizona; Mr. and Mrs. Ben Sullivan of Texas; Mr. and Mrs. Bill Seiter of Norman; and Letha Cook of Indiana.
+1 CONT
+1 CONT Louie and Mildred wish to thank all the friends and relatives who made this such a memorable occasion.
+0 @N00083@ NOTE Atoka Times
+1 CONT 14 Nov 2007
+1 CONT Mildred Lenora McBryde Taylor
+1 CONT Mildred Taylor, Atoka, died at 2:50 pm November 11, 2007 at Atoka Memorial Hospital. She was 88 years old. A mother and homemaker she was born in Holdenville, Oklahoma January 18, 1919 and was the daughter of Ina Mae Layton and Walte
+2 CONC r Cincinnati McBryde.
+1 CONT Funeral services are planned for Thursday, November 15, 2007 at the Wilson Baptist Church at 11:00 a.m. The Reverend Eddy Cooke will officiate.
+1 CONT Music will be provided by Carmen Maria Couch of New York City, NY, a granddaughter; Pianist and accompanist, Betty Sullivan, of Atoka; and our Mother?s special music of Jimmie Rogers, Bill Monroe and Kenny G. Burial will be in the Ro
+2 CONC se Hill Cemetery at Wapanucka under the direction of the Atoka Funeral Home.
+1 CONT Survivors include her children, two sons, Lonnie McCoy Taylor and wife Clara of Ada, Oklahoma; Raymond Ray Taylor of Atoka; 5 daughters; Cassie Dell Reed and husband Troy of Allen; Donna Sue Couch and husband Ellis of Tulsa; Ginger M
+2 CONC ae Inman and husband Howard of Rowlett, Texas; Judy Irene Lee and husband Phillip of Galveston, Texas; Vicki Laree Jones and husband Jon of McAlester. 21 Grandchildren, David McWater, of New York City; Mary Cochran of Oklahoma. Ci
+2 CONC ty; [name removed] of Flower Mound, Texas; Cynthia Turner of Ada, Ok. ; Sheila Hayden of Elmore City, Ok.; Gwinda Peteet of Ada, Ok; Malisa Sweeney of Atoka, Ok.; Tammy Hatter of Sherman, Texas; Cristy Johnson of Wapanucka; Shon R
+2 CONC eed of Ada, Ok.; Craig Reed of Virginia Beach, Va.; Maria Couch of New York City; Jill Olthouse of Sachse, Tx.; Lisa Baez of Sachse, Tx.; Diana Inman of Sachse, Tx.; Christina Lee of Norman, Ok; Elizabeth Lee of Galveston, Tx; And
+2 CONC rew Lee of Galveston, Tx.; Jacob Jones of Norman, Ok.; Donavan Jones of Oklahoma. City, Ok.; Micah Jones of McAlester, Ok.; 16 Great Grandchildren and 4 Great Great Grandchildren; a special sister-in-law Sally Parker of Atoka; cou
+2 CONC sins; Paul McBryde of Kansas; Raymond McBryde of Oregon; Clayton Prince of Oklahoma and Shelby Prince of Oklahoma; in addition to many nieces and nephews and a host of friends.
+1 CONT Pallbearers will be grandsons Shon, David, Craig, Jacob, Donavan and Andrew with Honorary Pallbearer Micah. Mildred was proceeded in death by her Mother, Ina Mae Layton; Father, Walter Cincinnati McBryde; Husband, Louie Taylor; Daugh
+2 CONC ter; Thelma Lucy McWater; Daughter-in- Law; Frances Taylor; Grandsons, Derek Taylor Reed and Bradley Taylor Couch.
+1 CONT Mama often spoke of her fond memories growing up. She talked about all of her pretty clothes, such as her pretty velvet coat her mother had made for her, and toys that she received as an only child. She remembered her mother?s cranbe
+2 CONC rry and pumpkin pies. She lived through the roaring twenties and recalled watching her aunt Ova Dell do the Charleston as Uncle Frank played the fiddle. She moved to Atoka County at age hand was now doing all the cooking and maint
+2 CONC aining the household for her and her Dad.
+1 CONT Mama survived a terrible accident when their horse drawn wagon went off the road and turned over on top of her. She told how her daddy calmed the horses so they didn?t take off running. He talked to the horses constantly until he cou
+2 CONC ld unhook them from the wagon and save her from being dragged to death.
+1 CONT Mama was so proud of her children, especially the education they all received. She always regretted never finishing high school like her dad wanted. Instead, at a very young age she married her sweetheart Louie on the street in Duran
+2 CONC t, Oklahoma in 1933. Our Daddy told how he met our Mama. He asked his cousin, "Who was that girl he saw saw run across the road to the mailbox?" Then he announced, "I?m going to marry her because I like a girl with some spunk."
+1 CONT Mama was a valuable partner to our dad and the two made quite a team. She washed clothes with a rub board, ironed them with a cast iron, and canned food in a pressure cooker on a wood stove. She made our clothes, planted a huge garde
+2 CONC n and canned a cellar full of food every year.
+1 CONT Mama and daddy?s family began with Thelma in 1935, followed by Lonnie, Raymond, Cassie, Donna Sue, Ginger, Judy and finally baby Vicki in 1955. At age 5 Thelma developed a life threatening illness which required Mama?s special care a
+2 CONC nd attention for many years. Lonnie weighed only 2 lbs at birth and slept in a shoe box. He contracted pneumonia when only a few weeks old. They laid him out to die three times.
+1 CONT Her ambition as a Farmers wife was to care for her husband and children, cook good food, raise chickens, make a garden, and can the harvest for winter. Each fall she dearly loved picking up pecans to earn her Christmas money which sh
+2 CONC e and daddy used to provide a wonderful Christmas for all their children. We celebrated Christmas with much joy and food galore - from wrapped apples and pears in the cellar, to tables overflowing with home baked pies, cakes and c
+2 CONC andy.
+1 CONT Mama also cooked for the many men in the community who helped us harvest peanuts, cotton and other crops. Her good friend and neighbor Cleo Underwood taught her to cook for all the men.
+1 CONT Our Mama often told of their log cabin home that caught fire and burned down while she was home with our sister Thelma unable to walk due to illness, toddler Lonnie and newborn Raymond. Mama got them all safely into the barn by herse
+2 CONC lf that cold winter night because Daddy was gone helping a disabled war veteran neighbor who had no firewood.
+1 CONT Mama?s formal education was limited; nonetheless she was one of the smartest women of her time. She and our Daddy Louie Taylor provided us 8 children the best home one could wish for. We always had plenty of fresh home grown vegetabl
+2 CONC es, fresh fruit from our orchard, which was envied throughout the neighborhood, milk, butter, eggs, pork, beef and chicken all raised on our farm. While growing up she made biscuits every morning and cornbread almost every night. 
+2 CONC On Sunday she made yeast rolls and enough fresh vegetables and other food to fill a large table. She was a very creative cook who never used a recipe. She was never happier than when she saw all her children and grandchildren enjo
+2 CONC ying her cooking. Many of them developed special requests as they joined the Taylor family and became familiar with our mom?s excellent cooking. She never let anything go to waste, a trait which served her and her young husband we
+2 CONC ll during the great depression.
+1 CONT Mama and daddy had some interesting experiences. In 1934 the gangster "Pretty Boy Floyd," leaving the boggy bottom, asked daddy for directions. Daddy didn?t recognize him but mama did, As a little girl she recalled hearing Alfalfa Bi
+2 CONC ll Murray, longtime governor of Oklahoma speak. She enjoyed the autographed picture of Michael Bolton singing with her granddaughter Maria Couch. Perhaps her most memorable event was their surprise 50th anniversary party.
+1 CONT These last few days we have recalled memories both amusing and sad. For instance, Mama was always on, the run. She never walked anywhere. Most of us knew she could outrun us. However, 7 year old Vicki challenged mama! Over the cellar
+2 CONC  and across the yard she went, but Mama was gaining at every step. Storms always scared Mama. After Daddy died, his sister Elsie stayed with her on stormy nights in the country and in Atoka, Daddy?s sister Sally brought Mama to he
+2 CONC r house. Sally called Mama every night at bedtime to check on her. Mama never liked snakes which were all too common when picking berries. Her sister-in-law Sally told the funny story of Mama and her finding a snake when they were
+2 CONC  kids. Mama told little Sally to stay and watch that snake until Louie got home to kill it. Then mama left - quickly! In her later years Daddy occasionally tested her spunk, and speed, by threatening to throw a snake on her. The l
+2 CONC ast time was not long before Daddy died and Mama could still cover ground when you mentioned snakes.
+1 CONT Mama loved attending all her children?s weddings but especially Thelma?s because it was the first and the most ideal with all her sisters as bridesmaids and her brother as groomsman. Mama had exquisite taste and strived for perfectio
+2 CONC n in whatever she undertook. She always recognized quality. She loved pretty dishes and was meticulous - to the very end - about how things were to be kept in her home.
+1 CONT Mama was a great historian for her family and community. Her detailed and accurate memory of almost every event in her life was very important to her, and renowned by all who knew her. We admired Mama not just as we were growing up, 
+2 CONC but throughout her life as she served as matriarch of our family after our dad?s early death in 1984.
+1 CONT Everyone who knew Mama knows she had a very close relationship with her owtt daddy,
+1 CONT Walter McBryde, who provided her stability as a young child and in her early married life. Mama?s only surviving McBryde family are cousins Paul and Raymond McBryde. When Mama, as a child, told her Dad she couldn?t understand things 
+2 CONC in life, he always said,
+1 CONT "Not in this old world, but maybe in the-one to come we will understand.
+0 @N00085@ NOTE Melton played the fiddle for local events, and married Gertrude Smith, sister of Leana May Smith.  Note that earlier census records show Melton's name as Milton.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT On Monday, December 14, 1998 9:47 PM, Sherry Pollard [SMTP:[email removed]] wrote:
+1 CONT
+1 CONT Kent,
+1 CONT
+1 CONT Left this out of last e-mail.
+1 CONT
+1 CONT Rose Hill Cemetery:
+1 CONT
+1 CONT Melton M. Taylor, b. 30 Sept 1882, d. 6 Jane 1978
+1 CONT Annie Gurite Taylor, b. 24 Jan 1888, d. 7 Oct 1964, m. 14 April 1904
+1 CONT
+1 CONT Sherry
+1 CONT
+1 CONT *******************************
+1 CONT
+1 CONT Milton and Gertrude Taylor
+1 CONT by Jean Brumley Roberts
+1 CONT
+1 CONT My name is Clara Jean Brumley Roberts. I was born near a small community called Wilson, in Atoka County, on October 29, 1934. My two brothers were also born there; so was my mother and most of my sisters and brothers. I do not know f
+2 CONC ather?s parents first moved to Atoka County, but I do know they were there in 1932. I don?t know much about my paternal grandparents, as my parents where divorced when I was about five years. They were of German-Dutch descent, and
+2 CONC  my grandparents' names were Torn and Minnie Brumley. My father was Harvey Brumley. I?ve heard the story many times about how how the infamous Pretty Boy Floyd got directions from my Grandpa Brumley at the Wilson store.
+1 CONT
+1 CONT My mother?s maiden name was Ruby May Taylor. Her parents' names were Milton and Gertrude Taylor, better known as Man and Gertie Taylor, They came to Atoka in 1910, maybe earlier than that. I have many fond memories of my grandparents
+2 CONC , especially my Grandma Taylor. I loved her so much, everyone who met her did. She shared so many stories with me. One of my favorite stories was about the time the family made a trip back to Arkansas. Grandpa was born there. Anyw
+2 CONC ay, my mother?s youngest brother, my Uncle Buck, was a little boy and they would stop at stores and buy bologna, light-bread and watermelons. Grandma Taylor said she would save the seeds to plant the next season.
+1 CONT
+1 CONT When Grandma planted the spring garden, Uncle Buck wanted to know what she was planting. Grandma said, ?Do you remember the watermelons we bought on the trip to Arkansas?" Uncle Buck thought a minute and asked, ?Mama, where are you g
+2 CONC oing to plant the bologna and light-bread?"
+1 CONT
+1 CONT Grandpa Taylor played a pretty mean fiddle, and my mother learned to play the guitar, when she was seven years old. I was raised around lots of music, and can remember country dances held at someone?s house, where they would clear ou
+2 CONC t a couple of rooms. I also remember the times when the colored people would build a wooden platform out in the country and have barbeque and soda pop. Everyone was invited, Mama and Grandpa Taylor provided the music. The blacks w
+2 CONC ould dance a while, then the whites would take a turn. I believe that was the best barbeque and soda pop I ever had.
+1 CONT
+1 CONT Folks had hard times back then, and didn?t have many luxuries, if any. They worked very hard just to get by. But neighbor helped neighbor. It seems like people were just closer then. My parents and grandparents are gone now. Most of 
+2 CONC my kinfolk still live in Oklahoma, and many in Atoka County. I still have three uncles living in Atoka County, I want to mention: Alva and Louie Taylor, Charley Brumley; four aunts, Cora Miller, Elsie Jones, Ruthy Smith and Sally 
+2 CONC Jones; and two aunts who live at Bromide, Oklahoma, Ora Plumley and Cora Dewberry. My oldest brother lives in nearby Wapanucka, Oklahoma. My other brother lives in Malvern, Arkansas, and my sister lives in Martinez, California.
+1 CONT
+1 CONT My husband and I have just bought a place in Wapanucka, and plan to move back soon. It will be good to get back home; we now lives at Grandfalls, Texas.
+0 @N00093@ NOTE One of Zac's brothers killed a man in Missouri.  The Taylor brothers may have been part of Confederate bandits/raiders after the Civil War.  Zac and his brother walked to Fort Smith Arkansas, then turned west to walk into In
+1 CONC dian Territory.  The brothers met up with another brother at Boggy Depot.
+1 CONT
+1 CONT For a number of years the brothers traveled back and forth between Missouri and Oklahoma.  Rumor is that a photograph was published in an Indian Territory newspaper showing the brothers on horseback and heavily armed.
+1 CONT
+1 CONT Zac Taylor became a farmer, living in a dug out in Boggy Depot.  Zac's wife, Ellen Tice, left him.  Many years later, upon learning he had stomach cancer, Zac walked to Bromide, Oklahoma where Mary Ellen took care of him until he die
+2 CONC d. He was buried in Rose Hill Cemetary, Wapanucka, Oklahoma.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Barbara Lawrence [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, January 05, 1999 4:13 AM
+1 CONT To:	[email removed]
+1 CONT Subject:	Re: [TAYLOR-L] Zac Taylor from MO to OK late 1800's
+1 CONT
+1 CONT Hi [submitter], I first pick up Mary E. Taylor (Tice) in Texas county, Peirce TWP, MO. she is living with her father Perry Tice wife Sara. I have a copy this federal census. Mary E. Taylor son Perry C. Taylor was with her at this time. This
+2 CONC  was the 1900 Federal census.
+1 CONT
+1 CONT In the 1910 Federal census Johnston county, Brogden TWP, OK, I pick up Zac, Milton, and Hardy Taylor, Perry was living with ZAC.
+1 CONT
+1 CONT Zachariah Taylor         B: 1860  IL
+1 CONT wife Marry Ellen Tice   B: 1865  MO (they spelled her name one time as Mary and another as Marry)
+1 CONT
+1 CONT Children:
+1 CONT 1. Milton M.              B: 1882 MO
+1 CONT 2. Josie L. Taylor    B: 1883 MO
+1 CONT 3. Amanda E.          B: 1884 MO
+1 CONT 4. Calip H.               B: 1888 MO
+1 CONT 5. Ola Melvina (Pearl) B: 1890 MO-----my line
+1 CONT 6. Willie I.                B: 1894 MO
+1 CONT 7. Perry C.              B: 1896 MO
+1 CONT 8. Syliva C.              B:  1901 TX
+1 CONT 9. Maudie L.             B:  1909 MO
+1 CONT 10. Roy E.                 B:  1911 MO
+1 CONT
+1 CONT If you have a fax number I can fax copies to you.
+1 CONT Barbara
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Sherry Pollard [SMTP:[email removed]]
+1 CONT Sent:	Monday, December 14, 1998 9:44 PM
+1 CONT To:	[email removed]
+1 CONT Subject:	Re: [TAYLOR-L] Zac Taylor from MO to OK late 1800's
+1 CONT
+1 CONT Kent,
+1 CONT
+1 CONT I don't know who Stephen's brothers and sisters were or if he had any. I thought you might know who Zac's brothers were.  I kinda doubt it, because Stephen was living in Bradley Co, TN 1860-1879 and the best I can tell, there were no
+2 CONC  other Taylor's living near him. I always try to check out other Taylor names living in the same area, hoping one of them will be related and have more info than I do.
+1 CONT
+1 CONT This was taken from notes last time I visited Rose Hill Cemetery:
+1 CONT
+1 CONT Pearlie Wallis daughter of Zachery & Ellen Taylor, b. April 7, 1888, d. April 13, 1915
+1 CONT Z. Taylor, b. 2 Feb 1860, d. 16 Jul 1920
+1 CONT Ellen Z. Taylor mother, b. 26 Mar 1865, d. 2 Nov 1950
+1 CONT
+1 CONT These people were also listed.  Do you know them?
+1 CONT
+1 CONT Lillie Mae Taylor, b. 2 Apr 1892, d. 18 Sept 1951
+1 CONT C. H. Taylor, b. 9 Oct 1886, d. 14 Aug 1964
+1 CONT
+1 CONT My Dad, my Grandparents, my GG-Grandparents are all buried at Rose Hill. Hope this info helps you some.
+1 CONT
+1 CONT Sherry
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: [email removed]
+1 CONT To: [email removed]
+1 CONT Sent: Tuesday, June 11, 2002 11:58 PM
+1 CONT Subject: zack taylor
+1 CONT
+1 CONT Biggest argument yet, I have come across that I have the right Zack Taylor. There is NOT ONE Zack Taylor in the 1880 census that is born between 1858 and 1862 in Illinois. None, not a one in the entire country. Our Zack, we know, was
+2 CONC  in Indian Territory, getting married in Fort Gibson, Cherokee Nation. If there were other Zack's born in Illinois during that time, doesn't it seem highly unlikely that they would also miss the 1880 census?
+1 CONT
+1 CONT Food for thought.
+1 CONT MAC
+0 @N00203@ NOTE I suspect that this is "Bub" Taylor because my father-in-law says "Bub" was the baby of the family, but am not sure. "Bub" played the fiddle for local events, and married Leana May Smith, sister of Gertrude Smith.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Larry Taylor [SMTP:[email removed]]
+1 CONT Sent:	Friday, October 27, 2000 8:06 PM
+1 CONT Subject:	Zac. Taylor Family
+1 CONT
+1 CONT Hi [submitter], I just came across your posted messages about Zac Taylor.  I also posted a reply to you but decided to drop you an email also.  It looks like Zac was my great grandfather, my grandfather was Perry C. Taylor and my father was
+2 CONC  Thurman, C. Taylor, Perry's oldest son.  I own the home place at Boggy Depot and would like to talk with you more.  I am new at this, so please help me.  Your posting stated your wife was from this family... can you tell how.  I 
+2 CONC am just getting into my family so I am very interested in
+1 CONT everyone.
+1 CONT
+1 CONT I live in Plano, Tx. ... where are you located?  I look forward to hearing from you soon.
+1 CONT
+1 CONT Larry D. Taylor
+0 @N00204@ NOTE I suspect that Maudie was the sister of Melton who was married to John Phillips.
+0 @N00205@ NOTE -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Monday, June 18, 2001 3:53 PM
+1 CONT Subject:	zachariah taylor
+1 CONT
+1 CONT my grandmother is trying to remember zachariah parents names for me if she finds where she has put these things i will contact you. i am the granddaughter of luther taylor. i live in wapanucka and know all the taylors you have mentio
+2 CONC ned.
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Kim [SMTP:[email removed]]
+1 CONT Sent:	Wednesday, November 14, 2001 7:28 PM
+1 CONT Subject:	Taylor family
+1 CONT
+1 CONT Hello:
+1 CONT My daughter was searching the net and came upon the genealogy site. She sent this to me and I noticed you were searching for information on the Taylor family. I am a granddaughter of Luther McCoy and Lula Pearl Taylor, the daughter o
+2 CONC f Ella Joy Taylor. I know all of these folks that you have posted about and if you have any questions I will be happy to help you. I live in Tushka, Oklahoma and my grandmother Lula Pearl still lives in the Wilson Community near B
+2 CONC oggy Depot which is where Luther McCoy "Buck" Taylor is buried. The Taylor's just had a family reunion at the Boggy Depot State Park about 2 months ago. I look forward to  hearing from you.
+1 CONT
+1 CONT Kim "Dillard" Eberl
+0 @N00206@ NOTE Name: Cora Belle (Taylor) Dewbery , Age 87, Of Antlers And Former Longtime Bromide Resident.
+1 CONT  
+1 CONT Born: February 6, 1910 At Wilson Community In Atoka County, Ok To Melton M. And Gertrude (Smith) Taylor.
+1 CONT  
+1 CONT Passed Away: Early Friday, April 11, 1997 At Pushmataha County Hospital, Antlers, Ok.
+1 CONT Age: 87 Years 2 Months 5 Days.
+1 CONT  
+1 CONT Education: Attended Schools At Wilson In Atoka County.
+1 CONT  
+1 CONT Married: Oscar Alton Dewbery In 1925 At Bromide, Ok.
+1 CONT  
+1 CONT Occupation: Housewife And Homemaker.
+1 CONT  
+1 CONT Church Affiliation: Longtime Member (over 50 Years) Of First Baptist Church In Bromide.
+1 CONT  
+1 CONT Cora Was Reared In The Wilson Community. Lived Most Of Her Adult Life In The Bromide Area Until Moving To Antlers To Be Near Her Daughters A Few Years Ago.
+1 CONT
+1 CONT  
+1 CONT  
+1 CONT  Survived By
+1 CONT  
+1 CONT Sons: Lester Dewbery And Wife Marilyn Of Bromide, Ok.
+1 CONT  Arthur Dewbery And Wife Linda Of Bromide, Ok.
+1 CONT  Jesse Dewbery And Wife Jo Ann Of Bromide, Ok.
+1 CONT  
+1 CONT Daughters: Nelda Henry Of Antlers, Ok.
+1 CONT  Jannette Mciver Of Antlers, Ok.
+1 CONT  Zelda Pate And Husband Terry Of Antlers, Ok.
+1 CONT  
+1 CONT 23 Grandchildren, 38 Great Grandchildren, 4 Great Great Grandchildren.
+1 CONT  
+1 CONT Sisters: Ruthie Sharp And Husband David Of Atoka, Ok.
+1 CONT  Sally Parker Of Atoka, Ok.
+1 CONT  
+1 CONT  
+1 CONT  Preceded In Death By
+1 CONT  
+1 CONT Parents: Melton And Gertrude Taylor.
+1 CONT Husband: Oscar Dewbery On February 5, 1976.
+1 CONT Sons: Robert, Thurman, And Victor Dewbery.
+1 CONT Daughters: Joy Marie Dewbery And Annette Nichols.
+1 CONT Grandchildren: Craig Nichols, Glen Allen Shone, Neitha Jane Hensley, Connie Mcgee, And Cheryl Dewbery.
+1 CONT Brothers: Alvie, Louie, And Buck Dewbery.
+1 CONT Sisters: Elsie, Ruby And Ora.
+1 CONT  
+1 CONT  
+1 CONT Date Of Services: Monday, April 14, 1997 At 2 :00 P.M.
+1 CONT Place Of Services: First Baptist Church ~ Bromide, Ok.
+1 CONT  
+1 CONT Interment: Rose Hill Cemetery ~ Wapanucka, Ok.
+1 CONT  
+1 CONT Officiating: Rev. Claude Buie.
+1 CONT  
+1 CONT Casketbearers: (grandsons) Vince Mciver, Rick Mciver, Todd Shone, Jackie Nichols, Mike Brooks, Donnie Brooks, Bobby Brooks, Victor Dewbery, Mark Dewbery, Johnny Dewbery, Lester Alton Dewbery Jr, Russell Dewbery, Steve Dewbery, Doug D
+2 CONC ewbery, Thurman Dewbery, Troy Dewbery.
+0 @N00207@ NOTE Name: Elsie (Taylor) Jones, Age 81, Life Long Atoka Area Resident.
+1 CONT
+1 CONT Born: June 6, [address removed] (Wilson Community), Ok To Milton M. And Annie Gurtrue (Smith) Taylor.
+1 CONT
+1 CONT Passed Away: Sunday, February 4, 1996 At Mcalester Regional Hospital, Mcalester, Ok.
+1 CONT Age: 81 Years 7 Months And 28 Days.
+1 CONT
+1 CONT Education: Attended School At Wilson, Ok.
+1 CONT
+1 CONT Married: Archie Dewitt.; Cecil Dal Willeby.; Leroy "Lefty" Stephens.; Ben Jones.
+1 CONT
+1 CONT Occupation: She Was A Housewife.
+1 CONT
+1 CONT Church Affiliation: Member Of Assembly Of God In Wapanucka, Ok.
+1 CONT
+1 CONT She Enjoyed Sewing, Canning, Raising Her Garden, Playing Dominos And Penny-Ante Poker, And Fishing.
+1 CONT
+1 CONT Survived By
+1 CONT Sons: Leon Dewitt And Wife Connie Of Wichita, Ks.; Curtis Willeby And Wife Jane Of Athens, Tn.
+1 CONT Daughters: Edith Shelton Of Atoka, Ok.; Rosetta Metcalf Of Atoka, Ok.
+1 CONT Sisters: Cora Dewberry Of Bromide. Ok.; Ora Plumley Of Bromide, Ok.; Ruthie Sharp Of Wapanucka, Ok.; Sally Parker Of Atoka, Ok.
+1 CONT 10 Grandchildren, 14 Great Grandchildren, 2 Great Great Grandchildren.
+1 CONT
+1 CONT Preceded In Death By
+1 CONT Parents: Milton And Annie Taylor.
+1 CONT Husbands: Archie Dewitt.; Cecil Willeby In June, 1971.; Leroy Stephens.; Ben Jones.
+1 CONT Son: Cecil Dewitt.
+1 CONT Grandson: Mark Jeffries.
+1 CONT Brothers: Alvie, Louie, And Luther "Buck" Taylor.
+1 CONT Sisters: Jessie Taylor And Ruby Woods.
+1 CONT
+1 CONT Date Of Services: Friday, February 9, 1996 At 2:00 P.M.
+1 CONT Place Of Services: Brown's Funeral Chapel ~ Atoka, Ok.
+1 CONT
+1 CONT Interment: Boggy Depot Cemetery ~ Boggy Depot, Ok.
+1 CONT
+1 CONT Officiating: Rev. James Crowson.
+1 CONT
+1 CONT Casketbearers: Lonnie Coy Taylor, Raymond Taylor, Dewayne Wofford, Tommy Johnson, Lonnie Ford, Edgar Smith.
+0 @N00208@ NOTE Name: Velma Elizabeth (Lowe) Taylor, Age 82, Of Oklahoma City And Former Long Time Atoka Resident.
+1 CONT
+1 CONT Born: August 14, 1914 At Daisy, Ok To Esau And Ollie (newkirk) Lowe.
+1 CONT
+1 CONT Passed Away: Wednesday, September 4, 1996 At Southwestern Convalescent Hospital In Oklahoma City.
+1 CONT Age: 82 Years 8 Months And 20 Days.
+1 CONT
+1 CONT Education: Attended Schools At Daisy, Ok.
+1 CONT
+1 CONT Married: Alvie H. Taylor On December 25, 1942 At Atoka, Ok.
+1 CONT
+1 CONT Occupation: Velma Was A Housewife.
+1 CONT
+1 CONT Church Affiliation: Harvest Time Pentecostal And Abner Pentecostal Church In Oklahoma City.
+1 CONT
+1 CONT She Loved To Listen To Gospel Music. She Enjoyed Gardening And Playing Bingo.
+1 CONT
+1 CONT Survived By
+1 CONT Daughters: Elaine Houser Of Oklahoma City.; Wilma Lowe Of Atoka, Ok.; Bobbie Fisher And Husband William Of Byars, Ok.; Lorena Dunn And Husband Jimmy Of Byars, Ok.; Irene Hearrell And Husband James Of Armore, Ok.; Joyce Weldon Of Okla
+2 CONC homa City.; Susie Harris And Husband John Of Oklahoma City.
+1 CONT Son: Sam Taylor And Wife Fern Of Lindsay, Ok.
+1 CONT Sisters-In-Law: Alene Lowe And Tressie Lowe Of Atoka, Ok.
+1 CONT 42 Grandchildren, Numerous Great Grandchildren.
+1 CONT
+1 CONT Preceded In Death By
+1 CONT Parents: Esau And Ollie Lowe.
+1 CONT Husband: Alvie Taylor On June 5, 1984.
+1 CONT Daughter: Maxine Huntyer.
+1 CONT Son: Junior Ernest Taylor.
+1 CONT Granddaughter: Ruth Elene Cole.
+1 CONT 3 Great Grandchildren.
+1 CONT Brothers: John, Frank, Marvin, Ray, And Sam Lowe.
+1 CONT Sister: Barzella Ross.
+1 CONT
+1 CONT Date Of Services: Saturday, September 7, 1996 At 2:00 P.M.
+1 CONT Place Of Services: Brown'S Funeral Chapel ~ Atoka, Ok.
+1 CONT Interment: Boggy Depot Cemetery ~ Atoka County, Ok.
+1 CONT Officiating: Rev. James Hearrell.
+1 CONT Casketbearers: George Ross, Charles Maxey, Jason Hearrell, Raymond Taylor, Jamie Hearrell.
+1 CONT Honorary Casketbearers: Eddie Maxey, Bo Hunter, Harvey Fisher.
+0 @N00209@ NOTE ----- Original Message -----
+1 CONT From: Kim Wood [email removed]
+1 CONT Sent: Monday, March 04, 2002 5:22 PM
+1 CONT Subject: lee plumley children
+1 CONT
+1 CONT Edna Gertrude Inman - Plumley
+1 CONT Edward Curtis Plumley
+1 CONT Ethel Margie Foster Plumley  - born 12.18.36 - married
+1 CONT Medford Lee (Pete) Foster dob 5.30.31 on  12.08.54
+1 CONT Joe Carl  Plumley                           09.27.39
+1 CONT Gene Leray Plumley
+1 CONT Ronald Lynn Plumley                      04.04.50
+0 @N00210@ NOTE Name: Francis Marion Smith, Age 81, Of Tishomingo And Former Longtime Atoka County Resident Of The Wilson Community. 
+1 CONT  
+1 CONT Born: October 2, 1915 Near Clayton, Oklahoma To Byrd And Maudie (McCollough) Smith. 
+1 CONT  
+1 CONT Passed Away: Thursday, September 11, 1997 At Johnston Memorial Hospital In Tishomingo, Ok. 
+1 CONT Age: 81 Years 11 Months And 9 Days 
+1 CONT  
+1 CONT Education: Attended School At Wilson In Atoka County, Ok. 
+1 CONT  
+1 CONT Married: Ruthie Ola Taylor On January 9, 1935 At Atoka, Ok. They Later Divorced. 
+1 CONT  
+1 CONT Occupation: He Was A Farmer And Rancher For Many Years. 
+1 CONT  
+1 CONT Church Affiliation: Member Of The Full Gospel Church In Wapanucka, Ok. 
+1 CONT  
+1 CONT  Survived By 
+1 CONT  
+1 CONT Children: Ed Smith Of Wapanucka, Ok. 
+1 CONT  Cecil Smith Of Atoka, Ok. 
+1 CONT  Carl Smith And Wife Brenda Of Atoka, Ok. 
+1 CONT  Linda Bilbrey And Husband Gary Of Wagoner, Ok. 
+1 CONT  Ann Johnson And Husband Greg Of Ardmore, Ok. 
+1 CONT  
+1 CONT 3 Grandchildren, 7 Great Grandchildren. 
+1 CONT  
+1 CONT Sisters: Della Hicks And Husband Herbert Of Tishomingo, Ok. 
+1 CONT  Lurtie Desken And Husband Eugene Of Hartshorn, Ok. 
+1 CONT  
+1 CONT Brothers: Fred Smith Of Parker, Az. 
+1 CONT  Cletus Smith And Wife Pearl Of Denver, Co. 
+1 CONT  
+1 CONT  
+1 CONT  Preceded In Death By 
+1 CONT  
+1 CONT Parents: Byrd And Maudie Smith. 
+1 CONT Sons: Richard “glen” And Donald Dewayne Smith. 
+1 CONT Brothers: Eugene And Albert Smith. 
+1 CONT  
+1 CONT  
+1 CONT Date Of Services: Sunday, September 14, 1997 At 2:00 P.M. 
+1 CONT Place Of Services: Wapanucka Full Gospel Church. 
+1 CONT  
+1 CONT Interment: Rosehill Cemetery ~ Near Wapanucka, Ok. 
+1 CONT  
+1 CONT Officiating: Rev. Claude Buie. 
+1 CONT  
+1 CONT Casketbearers: Bill Hicks, Kenneth Hicks, Doyle Desken. David Pritchard, J. D. Smith, Ray Baxter. 
+0 @N00215@ NOTE The information I got from Barbara Lawrence indicates that Ola was born in 1890 in Missouri and went by the name Pearl or Pearlie.  In an insane series of emails (the only one without vulgarities from Barabara is below), she
+1 CONC  accused me of adding her to the wrong line.  But all information I have on Pearl's descandants was provided by Barbara...
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Barbara Lawrence [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, January 05, 1999 11:49 AM
+1 CONT To:	[submitter]
+1 CONT Subject:	Re: Pearl Wallis/Ola Melvina Taylor
+1 CONT
+1 CONT Pearls first husband was William H. Arnold. Children from that marriage was two girls 1. Virgie Arnold and 2. Hazel Arnold. Virgie married a Dewberry and Hazel married 1. Johnson 2. Lewis.
+1 CONT
+1 CONT I stem from Hazel and Alton Johnson. They had about five children and my father was one of the  children. Auburey L. Johnson married Nancy L. Smith. They had three children, which is where I fall in. I married Buck T. Lawrence and ha
+2 CONC d two children.
+1 CONT Barbara
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	Barbara Lawrence [SMTP:[email removed]]
+1 CONT Sent:	Tuesday, January 05, 1999 10:29 AM
+1 CONT To:	[submitter]
+1 CONT Subject:	Re: Pearl Wallis/Ola Melvina Taylor
+1 CONT
+1 CONT My line stems from Ola Melvina Taylor she first married a William H. Arnold and second husband was Wallis, the unknown may be her son I understand he died in infancy.  Barbara
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: barbara  [SMTP:[email removed]]
+1 CONT Sent: Saturday, August 10, 2002 1:13 PM
+1 CONT Subject: TAYLORS
+1 CONT
+1 CONT THANKS DREW FOR ADDING MY LINE TO PEARLS FIRST MARRIAGE- WRONG!!!!!!!
+0 @N00216@ NOTE Descendant report provided by Claudia Kunz, 1998.
+1 CONT Aug 1870 Census, Pierce Twp., Texas Co., MO
+0 @N00217@ NOTE Descendant report provided by Claudia Kunz, 1998.
+1 CONT Aug 1870 Census, Pierce Twp., Texas Co., MO
+0 @N00218@ NOTE D.C. Taylor was superintendent of Caney Oklahoma schools for several years.
+0 @N00314@ NOTE >From jrshelton
+1 CONT
+1 CONT Sarah B. Tice
+1 CONT
+1 CONT Her story of love, as recorded by the Marietta Times
+1 CONT
+1 CONT The following articles appeared in a column called Northwest Territory Tales in the Marietta Times.  Both were written by Louise Zimmer who was on the staff of the Washington County Public Library.  Her column (published during the l
+2 CONC ate 1980's to the early 1990's) was based on historical fact.
+1 CONT
+1 CONT It was love at first sight when Tice met Newland
+1 CONT
+1 CONT It's not often that I have the opportunity to write about love and romance -- even in June. Unfortunately, stories of hard times and dangerous adventures seem to be the ones that make their way into newspapers and court records and, 
+2 CONC eventually, into our history books.
+1 CONT
+1 CONT And I'm sure romance wasn't on the mind of newspaper editor Eli Alderman when he started out on a summer morning in 1883 to interview surviving veterans of the War of 1812.
+1 CONT
+1 CONT After a nerve-racking trip up Newell's Run, he arrived at the home of the third man on his list of veterans, Jacob Newland -- only to discover that he had missed his chance for that interview. Newland had been dead for over 11 years.
+2 CONC  True gentleman that he was, Alderman tried to hide his great disappointment as he and his traveling companion accepted George Newland's invitation to "sit awhile and talk to Mother."
+1 CONT
+1 CONT He was impressed by the old lady. "Her face was thoroughly seamed with every variety of wrinkle imaginable," he wrote, "but despite those wrinkles, one could not help but note that her chin was a determined one, and that her blue eye
+2 CONC s were kind and merry ... she help tightly in her mouth a clay pipe, upon which she puffed vigorously ..."
+1 CONT
+1 CONT The "innumerable children" gathering around them impressed him even more. Perhaps it should be pointed out that Eli Reynolds Alderman was 40 years old, a gently reared son of a wealthy family. By nature a quiet, orderly man, he lived
+2 CONC  a quiet, orderly life in his home at [address removed] in a household consisting of only himself, his wife and two nearly grown sons.
+1 CONT
+1 CONT This background may have influenced the way the Newland children affected him: "They swarmed through the doors, they come from behind furniture, up and down the steps, through the windows, under our feet, over all the floor ... none 
+2 CONC of them were quiet and they were all eating ..."
+1 CONT
+1 CONT Actually, there were only seven of them, ranging in age from 1 to 14, but to the nervous Alderman they seemed like an invading pestilence of flying food crumbs and sticky fingers.
+1 CONT
+1 CONT Grandma Newland was oblivious to his distress, however, and her bright blue eyes twinkled with friendliness as she peered out at him from a halo of pipe smoke. She began the conversation by calling him "Honey" -- something to which A
+2 CONC lderman was not accustomed, certainly not from ladies he had only just met.
+1 CONT
+1 CONT "Ah, Honey," she said, "if you want to talk about my man Jakey, let me tell about the very first time I ever saw him. I tell you, I was that dumfounded, I fainted clear away!" "You see," she continued, "this is how it happened. My Pa
+2 CONC p, he went to bore for salt up the Little Muskingum, -- that was some 67 year ago, I swear -- and I went with him to take care o'th' shanty and cook for him and Soloman and Hezekiah Mitchell."
+1 CONT
+1 CONT "Pap" was Solomon Tice, pioneer settler of the Archer's Fork community in Independence township. Solomon and his wife, Rosanna, had 11 children, including Sarah, Solomon Jr. and David [The writer has confused Solomon II and his fathe
+2 CONC r Governor Solomon Tice.. The Solomon who married Rosanna (Cline) and was the son of "Governor" Solomon was born in 1783 making him only 13 years of age when Sarah was born. There were many decendants of Solomon and Mary Ann Tice 
+2 CONC with the names of Solomon and Sarah]
+1 CONT
+1 CONT Hezekiah must have been a neighbor, and he was "sweet on" Sarah, who wasn't at all interested. "I knowed I could have him if'n I as much as looked sideways at him," she remembered, and now, as then poor Hezekiah was granted no more t
+2 CONC han a passing thought as Sarah hurried on with her story.
+1 CONT
+1 CONT "Well, Honey, ole Miz Newland, she lived only a mile from our shanty and I used often to go over and see her -- a kind, cheery short of chunky woman, she wuz, and she wuz allers talkin' about her boy Jakie, who was off ter the eastfo
+2 CONC rk of Duck Creek, workin' for Uriah Stebbins. "And she sez to me, "Sairy, I'll give ye thet boy when he come home, fer sure I will!" I kinder laffed and said "Oh, Miz Mewland, I think I'll look before I'll buy!"
+1 CONT
+1 CONT "Sairy" chuckled, shifted her pipe to the other side of her mouth and continued. "So, Honey, one mornin' as I was standin' in the kitchen a-scourin the mush kettle, I heard a strange voice. And I  tell you, thet voice went straight t
+2 CONC hrough me like a streak of lightenin' and plumb come out at my toes."I knowed somehow that wuz Miz Newland's boy, Jakie! He had jest met up with Hezekiah, and I heared him say, 'Howdy, Stranger, I'd thank ye fer a drink o' water, 
+2 CONC for I'm orful dry!" An just then, he looked right in th' winder, lookin' me straight in the eye, and I tell ye, I purely fainted dead away and fell over on t'a chair!
+1 CONT
+1 CONT "Then him and Hezekiah cum walkin' in and I jumped up, peritte as ya please, and said, 'Oh, mercy, I stubbed my toe!""
+1 CONT
+1 CONT It was a clear and simple ______ of love at first sight, and as _______ Jacob Newland drank that cup of water, he went in search of "Pap" Tice to see if there was need of an extra hand around the salt wells.
+1 CONT
+1 CONT We'll conclude their story in next week's column.
+1 CONT
+1 CONT Local History-minded editor finds tale of true love, In the fall of 1883, newspaper editor Eli Alderman went off on an expedition to search for surviving veterans of the War of 1812. Needless to say, there weren't many around.
+1 CONT
+1 CONT When he finally reached the hilltop home of the Newland family up Newells' Run, he discovered he was 11 years too late for any interview with Jacob. However, Jacob's widow, Sarah, was there, sharing the home place with her son and hi
+2 CONC s family, and she was only too happy to tell the reporter all about her "ole man, Jakie.
+1 CONT
+1 CONT "According to her, their first meeting (about 66 years earlier) "swept over us jest like the measles." Jacob immediately asked Sarah's "Pap," Solomon Tice, if he needed an extra hand at the salt wells there. The unsuspecting father w
+2 CONC as delighted to meet up with a young, strong fellow who was more anxious to work than anybody he had ever seen. The wages agreed upon were $8 a month.
+1 CONT
+1 CONT "Sairy" Tice's other admirer, Hezekiah Mitchell, didn't have a chance after that."He was plain sulky all the time," she remembered, and if his hopes revived when Jacob left suddenly after three months, well, he was "jest plain fooled
+2 CONC ," Sarah said.
+1 CONT
+1 CONT Jacob had collected the $24 due him and "lit out fer somethin' else he had to 'tend to, which were, Honey, to build us a little cabin all to ourselves." Before he left, Jacob told Sarah he would bome to fetch her in three weeks -- th
+2 CONC at would be plenty of time for him to build a proper cabin.
+1 CONT
+1 CONT Sarah began marking off those 21 days carefully -- one at a time. When 19 had gone by, she thought she'd better say something to prepare "Pap" for the event which was now close at hand: "Pat, sez I, I ain't a-goin to stay around thes
+2 CONC e dirty, greasy, nasty ole salt diggns anymore!" The old woman stopped to prelenish the clay pipe she had been smoking, and then leaned toward her interviewer in a a confident manner. "Ya see, Honey, Pap and the boys had come on b
+2 CONC ad times, becuz, ye see, Honey, they weren't gettin no decent salt a=tall! Nothin' but the nastiest, smelliest stuff yer ever did see in all yer borned days!
+1 CONT
+1 CONT "Turned out that's the stuff ever'body's wantin' nowadays, but even if I had knowed that, th' truth is, I wouldn't stayed if they'd been diggin gold dollars, not with Jakie wantin' me!"
+1 CONT
+1 CONT Washington County probate records confirm what happened next: On the day after Christmas, 1817, Jacob Newland and Sarah Tice were married in Independence Township by a justice of the peace. And as she sat across from Alderson, 66 yea
+2 CONC rs later, old Sarah Newland recalled that wonderful day.
+1 CONT
+1 CONT "Jakie, he cum walkin' tn thet door, his eyes shinin' fer me, and we two wuz married an' I never regretted it. Honey, no, not even fer one minute!"The old woman's bright blue yes seemed a little brighter than usual, and Alderson forg
+2 CONC ot his manners and sniffed audibly. Reaching for his handerchief, he mumbled something about dust gettin in his eyes and she continued, "An' ya  know, Honey, it don't seem a bit longer than yesterday, and I kin see myself, a trim 
+2 CONC lass jest come on her 18th year! I do recollect that mornin' in my yeller' calico dress seein' my Jakie smile at me!"
+1 CONT
+1 CONT And now, the interview concluded, Alderson once more was aware of what he referred to as the "innimerable children" who once agin were "swarming" around them. He couldn't help but ask the old lady why she didn't make her home with a 
+2 CONC son who had fewer of them!
+1 CONT
+1 CONT "Ah, Honey," she said with a smile, "Jakie died in this very room, and I sez to him -- like a promise, it were -- Jakie, if yer carried out that door, I'll be carried out thet same door right behind you!" "So you see, Honey, Jakie's 
+2 CONC been gone 11 years now, and my time's almost come.  I'll see him soon, and I mean to keep my word."
+1 CONT
+1 CONT It was to be several more years before Sarah went to join her beloved Jakie. She died on April 21, 1880. She was 93 years old. They had celebrated 58 years together before his death on a February day in 187X. Nine children had been b
+2 CONC orn [to] them.
+1 CONT
+1 CONT Two headstones, side by side mark their graves in a little cemetary along Washington County 9 in Lawrence Twnship. "Jacob Newlen" one stone proclaims, "A soldier of the War of 1812. And by his side, ____ she would want to be, lies "S
+2 CONC arah, wife of Jacob."
+1 CONT
+1 CONT For the original article written by Alderman: See Marietta Register, Volume 21, Number 73
+1 CONT
+1 CONT Return to Page 2
+1 CONT Return to Page 1
+1 CONT Return to Home Page
+1 CONT 1997 [email removed]
+1 CONT
+1 CONT [The 1880 date of death should be 1889 - from pension record. Carolyn G. Smith]
+0 @N00351@ NOTE Robert had considerable land holdings along the Arkansas River near Fort Smith, Arkansas.
+0 @N00464@ NOTE Sep 1850 Census, Seventeenth District, Wirt Co., VA; microfilm 312.097, roll #331
+1 CONT 9 Jun 1860 Census, Grand River Twp., Carroll Co., MO, Page 17; microfilm 312.097, roll #135
+1 CONT Aug 1870 Census, Pierce Twp., Texas Co., MO
+1 CONT Descendant report provided by Claudia Kunz, 1998
+1 CONT
+1 CONT -----Original Message-----
+1 CONT From:	[email removed] [SMTP:[email removed]]
+1 CONT Sent:	Wednesday, December 01, 1999 9:13 PM
+1 CONT To:	[email removed]
+1 CONT Subject:	Re: Perry Tice
+1 CONT
+1 CONT ...Perry G. Tice was born Feb 1838 in Tyler county, VA (now West Virginia) son of David Tice and his 2nd wife, Eleanor (  ?).  His brother Reuben, born 1832 gave Tyler county as his place of birth in his military papers and the famil
+2 CONC y was still in 1840 where David is listed on the census with his family.  Before 1850 the family moved to nearby Wirt county VA.
+1 CONT Sometime during the 1850's Eleanor died and the family moved to Missouri.  David's oldest son, Martin Tice, was married by then and they are all listed on the 1860 census of Carroll County Missouri.
+1 CONT The family spent some time around Sullivan, Missouri as Martin Tice's oldest son married and remained in the Sullivan area.  Some of their descendents are still there. Also Reuben Tice enlisted in the Union Army near Sullivan.  David
+2 CONC  applied for homestead land in Texas county Missouri November 10, 1866.  Reuben settled in Howell county, just south of Texas county.  The townships they lived in bordered each other.
+1 CONT David Tice's homestead application is No. 549, Final Certificate No. 571.  He received 160 acres in Section 36, T28N, R9W on March 17, 1974.  The papers included the following information, House - size 18 x 20, one story and a half h
+2 CONC igh made of good hewn logs.  He has also built a good smoke house and a good stable 20 x 14.  Has about 30 acres under fence and cultivation, an orchard of about 30 young trees.  The papers also include a letter , dated 2 June 187
+2 CONC 3, from David asking permission to sign final papers in Houston, Texas county rather then having to travel to the land office in Ironston which is 100 miles away.  David stated that he was unable to travel because of his age, 77 y
+2 CONC ears, and has a severe rheumatic affection in his back.  That may be why it took so long for his homestead papers to be completed.  They just had to live on the land for 5 years and make improvements.  Also David didn't write the 
+2 CONC letter or sign his name, he made his mark.
+1 CONT I haven't mentioned David's other wifes yet, just the mother of Perry, but there were several.
+1 CONT I have David's death date as 17 Mar 1875.  Another researcher sent me this date and I haven't found out where she found the information.  Also I haven't searched for probate records yet for David...
+1 CONT Carolyn G. Smith
+0 @N00467@ NOTE "Daddy Dave" Will Be 100 Tomorrow
+1 CONT By Margaret Ramage
+1 CONT
+1 CONT Ask David Perry Tice about the past 100 years, and he's likely to tell you a story about Indians or cattle or both.
+1 CONT "Our wagon train was going through the Creek (Indian) Nation," he'll say. "The Indians were on the warpath and an old cowman showed up where the Indians had hung a man the day before."
+1 CONT Or he'll recall that night be slept beside his 2-year-old cow pony in waist-high grass near Red River.  Along came a "thundering herd" of wild Longhorn cattle.  They just missed the youth and his horse by 30 yards, Tice says.
+1 CONT Tomorrow he will have the chance to do a lot or remembering and retelling of bygone days as he celebrates his 100th birthday at a party in his honor.
+1 CONT Most of his 69 living descendants, and many friends, will attend the event at 7 p.m. tomorrow at Lindale Recreation Center.
+1 CONT Tice and his youngest daughter, Mrs. Joe Combs, spend six months in their Corpus Christi home at 2621 Nimitz and the other half of the year at Mrs. Combs' home in Siloam Springs, Ark.
+1 CONT Also here for tomorrow's celebration are two other daughters, Mrs. R.W. Sewell of Huntsville, Ark., and Mrs. Jay Gould of Cayucos, Calif., and there are 20 grandchildren, 38 great- grandchildren and eight great-great-grandchildren.
+1 CONT He is "Daddy Dave" to his many grandchildren.
+1 CONT Mrs. Tice died here in 1947.  The couple had eight children.  Tice has lived here since 1944.
+1 CONT Tice still reads The Caller-Times, plays the fiddle, smokes his pipe, drinks a little beer on Saturday, walks a lot and loves to travel, especially on the expressways.  He has undergone major surgery three times in the past 10 years.
+1 CONT The living room in the Nimitz Street home is decorated with birds and other objects Tice has carved out of horn and wood.
+1 CONT Tice was a cattleman most of his active days and he also was a hotel owner.  About 1910 he shipped the first load of cattle from Hollis, Okla., to Kansas City, aboard the Wichita & Northwestern Rail Road.
+1 CONT He was born in Howell County, Mo., March 11, 1870, the sixth of 12 children.
+1 CONT As a boy in Missouri he thinks he met the famous bank robbers, Frank and Jesse James.  Tice said he tagged along with his own brother, Frank, when the latter went down the road to talk to some men who were camping out. Later they lea
+2 CONC rned that "the James boys" were heading south after having robbed a bank some 50 miles north of the Tice farm.
+1 CONT When he was 13 he and his family headed in a wagon train for Gainesville, Texas.  That's when the Indian stories begin.
+1 CONT "We crossed the river where Muskogee (Okla.) now stands," he recalls.  "There was only an Indian supply store there at the time."
+1 CONT Then he tells about the journey through the Creek Nation and seeing evidence of the hanging on the previous day.  "We were advised to guard our teams.  We did, and nothing happened." he said.
+1 CONT After fording rivers and streams, following Indian trails or rolling across unchartered territory, the four wagons ended the seven-week journey in Montague County.
+1 CONT Montague, county seat of Montague County, is a few miles west of Gainesville, county seat of Cooke County.  There in Montague, Tice lived until he was grown, met Dallie Etta Lain and they were married Aug. 11, 1892.
+1 CONT A few years later, with three children, the Tices moved to Hollis, then part of Indian Territory.
+1 CONT As a successful rancher, Tice not only shipped out the first load of cattle but also owned the first automobile in the area.
+1 CONT In 1926 he Tices moved to Spearman, in the northern part of the Texas Panhandle, and built a hotel, which they owned and managed for 18 years.
+1 CONT When Tice retired in 1944, the couple decided to come to Corpus Christi because three sons lived here - the late Bryant, Puther and Perry Tice. The other daughters were Mrs. Bob Pace of Stonewall, Okla., and Mrs. Sid Board of Amarill
+2 CONC o, whom their father has outlived.
+1 CONT Neither Tice nor his daughter, Mrs. Combs, will give up their homes - here and in Siloam Springs - so they have compromised by "commuting every six months."
+1 CONT Tice has been playing the fiddle for years, and won many prizes at contests.
+1 CONT He has been using tobacco "for about 95 years."  He claims he was 5 years old when he stole his father's chewing tobacco and his mother's corncob pipe, and started practicing.  He was pretty sick at first but soon got used to smoking
+2 CONC  and chewing, he says.
+1 CONT Tice, knowing he would be asked the secret of his longevity, has been thinking along these lines, and has come up with a variety of answers.  They include:
+1 CONT * Riding horseback.  He rode many years, keeping his back straight and strong.
+1 CONT * Eating cornbread.  He has always like to eat, never saw a biscuit until he was almost grown.
+1 CONT * Going barefoot.  He thinks it's healthy for a boy to go without shoes, get next to the earth.
+1 CONT * Taking the weather as it comes.  He walks without a cane and in his younger years spent a great deal of time out of doors.
+1 CONT * And of course, telling Indian stories.
+1 CONT His favorite, one which he will try out on his many grandchildren tomorrow night at his 100th birthday party, goes something like this:
+1 CONT "I was surrounded by Indians and there was no way out."
+1 CONT To the inevitable question as to how he escaped, Tice first will let his audience guess, then reply, with a chuckle, "I didn't." [THEY KILLED ME, is handwritten on the newsclipping by Floyd Tice.  Maybe this had been left out and Flo
+2 CONC yd had heard it before.] A photo is included with the article, showing Dave Tice wearing a cowboy hat and playing a fiddle.  The Corpus Christi Times, Corpus Christi, Texas, Tuesday, March 10, 1970, Section B, page 1.
+1 CONT
+1 CONT [Daddy Dave died 27 Feb. 1972 in Corpus Christi, TX., he was a son of Reuben D. Tice and Mary "Molly" Elizabeth Black]
+0 @N00469@ NOTE "Samuel C. Tice is the owner of four hundred and forty-six  acres of good land in Montague county and in his farming operations has been quite successful.  He is numbered with that class of citizens who owe their advancement
+1 CONC  in the business world to their own efforts and his life record proves the value of industry and enterprise as factors in a prosperour career.  He was born at Hannibal, Missouri, December 3, 1857, his parents being Martin and Dorc
+1 CONC as (Piggett) Tice, both of whom were natives of Virginia.  The paternal grandfather, David Tice, was likewise born in the Old Dominion and at an early day became a farmer and stock raiser of Missouri, where he resided throughout h
+1 CONC is remaining days.  He died [David Tice], however, while on a visit at Fort Smith, Arkansas.  In his family were five children: Martin, John,  Reuben, Mrs. Nancy Sims and Perry.  The family were Baptists in religious faith.  Marti
+1 CONC n Tice spent the days of his boyhood and youth in the state of his nativity and was married there to Miss Dorcas Piggett, after which he began farming in that state. Several children had been born unto them ere their removal to Mi
+1 CONC ssouri.  The father lived at five different places in that state and about 1878 came to Montague county, Texas, having exchanged his Missouri land for a farm in this locality, to which he afterward added, carrying on the work of c
+1 CONC ultivation and improvement until his life's labors were ended in death in 1898.  He met with a fair measure of success in tilling the soil and raising stock and in all of his business dealings was strictly honorable, winning the c
+1 CONC onfidence of his fellow men through his unassailable integrity.  His wife survived him only ten days and was laid by his side in Mallard cemetery.  Both were members of the Baptist church.  In their family were the following child
+1 CONC ren: Eliza, the wife of E. Everman, who served in the Union army;  David and Cummins, who are living in Oklahoma;  Ellen, who became Mrs. Bashurs, and after losing her first husband married John C. Burk; Samuel C.; Mary, deceased;
+1 CONC  and George, who is engaged in the stock business in Missouri.
+1 CONT
+1 CONT Samuel C. Tice was reared in Missouri, remaining under the parental roof until sixteen years of age, when he started out in life on his own account and has since been dependent on his own resources.  He came to Texas in 1875, going f
+2 CONC irst to Clarksburg, in Red River county, where he was employed on a farm for nine months.  He afterward spent three months as a farm hand in Collin county and later went to Sherman, where he again secured employment at farm labor.
+2 CONC   He spent the fall and winter of 1876 in that locality and was married there, the lady of his choice being Miss Margaret Terry, who was born in Missouri in 1854, a daughter of David and Mary (Lee) Terry, both of Missouri.  The fa
+2 CONC ther [David Terry] served as a defender of the Union cause in the Civil war. He was a blacksmith in trade and was detailed to shoe mules and horses and also did service as a miller.  He engaged in the milling business after the wa
+2 CONC r and died in Missouri.  In 1878 his widow came to Texas and while en route to her old home in Missouri she died in the Indian Territory. Both were devoted members of the Methodist church.  They reared a family of seven daughters;
+2 CONC  Elizabeth, the wife of P. Tice; Mrs. Nancy Smith; Mrs. Mary A. Welch; Mrs. Lou Carr; Margaret, the wife of Samuel C. Tice; Mrs. Martha Cox; and Mrs. Melissa Taylor.
+1 CONT
+1 CONT In the spring of 1877 Mr. Tice of this review returned with his wife to his father's old home farm in Missouri, where he remained for about a year, and then again located at Sherman, Texas, where he engaged in the grocery business.  
+2 CONC The father afterward brought his family to this state and settled in Montague county.  Samuel C. Tice admitted J.H. Buff to a partnership in the grocery business, but after four months sold  his interest and removed to Montague co
+2 CONC unty, where he rented a farm and raised a crop.  He then purchased the land on which he now resides and improved the place.  After ten years, however, he sold out, but he again purchased the property.  He had two humdred and forty
+2 CONC  acres and he has since purchased his father's homestead farm, so that his realty holdings aggregate four hundred and forty-six acres.  Much of this land he now rents.  He has given his attention to the tilling of the soil and rai
+2 CONC sing stock and is regarded as an enterprising agriculturist, whose prosperity is attributable entirely to his own efforts.  As stated, much of his land is rented, while he gives his attention to his stock and other interests.  His
+2 CONC  business affairs have been very capably conducted and by perseverance he has overcome all difficulties and obstacles in his path, working his way steadily upward to success.  He is a stanch Democrat and for twelve years has fille
+2 CONC d the office of president of the school board, the cause of education finding in him a warm friend.  He belongs to the Modern Woodman camp and in fraternal, political and business circles is highly esteemed.
+1 CONT
+1 CONT Unto Mr.Tice by his first marriage were born four children: Russell, now the wife of E. Brown; Rose, the wife of William Cabbart; Clarence, at home and Maude, at Saint Jo.  On the 16th of March, 1905, Mr. Tice was again married, his 
+2 CONC second union being with Miss Lee Brooks, a daughter of William Brooks, who was born and reared in Texas and is a farmer and stock raiser residing in Montague county.  He votes with the Democracy and is a member of the Baptist chur
+2 CONC ch.  His children were: Lee, now Mrs. Tice; and Pearl, the wife of G. Watson.  The mother died March 9, 1900 and the father afterward married Betty Tryce and resides upon a farm in this county.  In presenting the personal history 
+2 CONC of Samuel C. Tice we give to our readers the history of one of the well known citizens of this part of the state, whose labors have proved the basis of his success and whose record is proof of the fact that gratifying business adv
+2 CONC ancement can be gained through determined and honorable effort.  B. B. Paddock, A Twentieth Century History and Biographical Record of North and West Texas, (1906) Vol. II, p. 674-676
+1 CONT
+1 CONT Carolyn Smith
+0 @N00471@ NOTE LDS microfisch of Ohio, page 54, 189
+0 @N00489@ NOTE Ludlow Township
+1 CONT
+1 CONT As is everywhere the case, the first settlements were along the streams, usually in the order of the size of these streams.  All the early settlements in Ludlow were along the Little Muskingum, and generally, at the mouths of its tri
+2 CONC butaries.  The oldest in Ludlow is the Tice run.  The first ones to make a home here, and, consequently, the pioneers of the township, was the family of Solomon Tice.
+1 CONT Solomon Tice, sr., was known as "Governor" Tice.  He was a blacksmith, farmer, and hunter, and came from New York city.  He settled in Ludlow in 1797, on the east side of the Little Muskingum, about two miles below Bloomfield, where 
+2 CONC he died about 1838, at the age of ninety-three. [Tombstone gives 88 years old]
+1 CONT At one time he was in Virginia, and while there, received one vote for governor of that state.  This gave him the cognomen of governor which stuck to him until the day of his death.  He was a man of remarkable energy, which did not d
+2 CONC esert him even in his old age.  One of his ruling passions was the desire to amass wealth suddenly.  In 1833 he dug for silver on "Silver Mine run" known afterwards as Campbell's run, in the upper part of the township.  He found s
+2 CONC hining metal which he took to be silver, probably thinking that the saying "All that glitters is not gold," did not apply to silver.  He took a half bushel of it to Wheeling as a test, and there learned his mistake.  This was not 
+2 CONC his only attempt.  The hills of Independence and other places were the scene of his prospecting expeditions.  In 1825 he bored for salt on Fifteen Mile creek opposite the mouth of Mill fork, penetrating the earth three hundred fee
+2 CONC t.  Petroleum, of whose value he was then ignorant, calling it the "Devil's grease," stopped his enterprise.  Throughout his long life, he boasted he never attended church.  His family was remarkable for longevity.  He had seventy
+2 CONC  grandchildren, eighteen great-grandchildren and a few great-great-grandchildren before he died.  He was noted for his wit and sociability.  He related as his own experience the well known story of the capture of seven Indians by 
+2 CONC knocking the wedge from a partially split log, which they had been induced to try to pull apart.
+1 CONT His parents were Martin and Mary; his wife was Mary Collier.  He had six sons and two daughters.  Martin died young.  James was born in 1775, and owned six hundred acres of land.  His mania was the acquisition of land.  He owned a sa
+2 CONC w-mill on the Little Muskingum above the mouth of Hendershot's run.  He died on the way to Oregon in 1851.  His wife was Sarah Strimback.
+1 CONT The first death in his family was that of a daughter.  The longevity of the Tices has been remarked.  James and family had not been in the habit of attending funerals.  They therefore were at a loss to know the customary way in which
+2 CONC  funerals were conducted, and had to seek their neighbors to learn how.  John, another son of Solomon, was born in 1780, and settled near his father in Ludlow.  His two wives were sisters: Catharine and Christina Cline.  Another s
+2 CONC on, Solomon, jr., was born in 1782, and settled on Archer's fork in Independence.  He married another of the Cline sisters, Rosanna.  The next son, Jacob, shot himself at a sugar camp in trying to kindle a fire with a loaded gun. 
+2 CONC  Mary died in infancy.  David settled in Virginia, from whence he went to Missouri in 1850.  Sarah was born in 1798, and is the only one still living.  She is the wife of Jacob Newlin, who was a soldier of the War of 1812.  Sarah 
+2 CONC was probably the first white child born in Ludlow township.("History of Washington County Ohio" p. 700-701)
+1 CONT The oldest of the graveyards in Ludlow is what is known as the Tice cemetery.  This dates from the year 1815, at which time Cynthia, a daughter of Jacob Wright, was buried - the first one in the yard. ...Here Solomon Tice was buried;
+2 CONC ...("History of Washington County Ohio" p. 704)
+1 CONT
+1 CONT Lawrence Township
+1 CONT
+1 CONT Solomon Tice, an early settler of Ludlow township, pushed into Lawrence township in the pursuit of his ambition to suddenly make a great fortune.  at the mouth of a small stream emptying into the Little Muskingum, the "Governor," as 
+2 CONC he was nicknamed, discovered a composite rock which he supposed to contain silver.  This circumstance gave the stream its present name, Silver Mine run.  As early as 1825 he bored a well on Fifteen creek, opposite the mouth of Mil
+2 CONC l fork, to the depth of three hundred feet, in search of salt.  His tools were inadequate to the further progress of the work, and the attempt was abandoned.  It is said that his confidence of obtaining a productive salt well was 
+2 CONC broken by the appearance, at the depth of two hundred feet, of a black greasy liquid, which later investigations prove to have been oil.
+0 @N00497@ NOTE --------------------------------
+1 CONT From: [email removed]
+1 CONT Re: TICE, Soloman - Washington Co, Ohio
+1 CONT Posted by: A. Latella
+1 CONT Date: September 01, 1999 at 20:23:11
+1 CONT In Reply to: Re: TICE, Soloman - Washington Co, Ohio by D. Steele
+1 CONT
+1 CONT I am also descendent of Tice Family. Have information dating back to Martin Tice. He was Revolutionary Soldier....married Mary Tice. Children were Joseph Tice: b. About 1748, New York.....Solomon Tice Sr. (Governor) .. b. abt.1750; N
+2 CONC ew York.. d.Nov. 14, Ludlow Twp., Washington County., Ohio. If you need more information please let me know. Have a lot of blanks to fill in on family tree.
+1 CONT Thanks
+1 CONT A. Latella
+1 CONT --------------------------------
+1 CONT From: [email removed]
+1 CONT Re: TICE, Soloman - Washington Co, Ohio
+1 CONT Posted by: D. Steele
+1 CONT Date: September 02, 1999 at 20:57:11
+1 CONT In Reply to: Re: TICE, Soloman - Washington Co, Ohio by A. Latella
+1 CONT
+1 CONT Hello A. Latella... As info, we have more than 150 Tice names in our index(plus several spouses and children). Would be glad to help you if I can and would be interested in trading info.
+1 CONT
+1 CONT Don
+1 CONT --------------------------------
+1 CONT From: [email removed]
+1 CONT Re: TICE, Soloman - Washington Co, Ohio
+1 CONT Posted by: A. Latella
+1 CONT Date: September 17, 1999 at 19:43:39
+1 CONT In Reply to: Re: TICE, Soloman - Washington Co, Ohio by D. Steele
+1 CONT
+1 CONT Hello Don...I am very interested in finding more information on the Tice Family History. I am trying to find origin of Martin Tice. I know he was Ulster County, New York...married Mary Tice (have no date on marriage). They had two ch
+2 CONC ildren Joseph Tice b. Abt 1748, New York....Solomon (Sr) Governor Tice, b Abt 1750, d November 14, 1838, Ludlow Twp, Washington Co., Ohio. I do have info. from that point on. Need info on mainly on Martin Tice. Thanks for any help
+2 CONC  you can give... Will share what I have.
+1 CONT --------------------------------
+1 CONT From: [email removed]
+1 CONT Re: Julia Tice b.1853, Washington Co. OH
+1 CONT Posted by: D. Steele
+1 CONT Date: July 25, 1999 at 10:03:20
+1 CONT In Reply to: Julia Tice b.1853, Washington Co. OH by Dan Durbin
+1 CONT
+1 CONT Additional info I should have given you is that Solomon Tice, Sr.'s father was Martin Tice, B. 1730 in Ulster, NY and mother Mary Tice (no additional info on her.) Father of Martin was Solomon Tice and mother unknown (no other info o
+2 CONC n them.) Source is LDS birth records - Batch/Film #8715404 - Serial Sheet 28.
+1 CONT
+1 CONT Also, I have a copy of the Last Will and Testament of Solomon Tice, Sr., along with some other printed info you would probably like. If you want to give me your address, will be happy to send you a copy of all of it.
+1 CONT
+1 CONT By the way, and you are probably wondering, my mother originated from the James Hamlin/Mary Tice connection whose parents were Solomon, Jr. and Roseanna Cline.
+1 CONT
+1 CONT Take care and God bless.
+1 CONT
+1 CONT Don
+0 @N00517@ NOTE Independence Township
+1 CONT
+1 CONT About this time [1825] Solomon Tice [jr] moved into the neighborhood, and located at the mouth of Road run, a stream entering Arher's fork in section eleven, on the farm now owned by R.O. Hanlon.  Solomon and his wife had eleven chil
+2 CONC dren: David, Catharine, Susan, John, Mary, Solomon, Lavina, Louis, Amaziah, George, and Cynthia. ("History of Washington County Ohio" p. 697)
+0 @N00518@ NOTE I doubt the accuracy of this information.  Solomon did not go to Ohio until 1797, so if Mary was born in 1795, he probably was born in New York or New Jersey.  If she was born in Ohio, it had to be after 1797.
+0 @N00519@ NOTE From Carol Smith:
+1 CONT Listed in the 1860 census only.  Descendants of Martin say this child didn't exist, but they haven't seen the census.
+0 @N00520@ NOTE From Carol Smith:
+1 CONT In 1890 her parents could no longer care for her and she was admitted to a home.  There is court records for this.  She was probably retarded, but I haven't seen the records.
+0 @N00522@ NOTE Re: Lydia Josephine Tice
+1 CONT Posted by: Melody Tice Nabors [email removed]
+1 CONT Date: April 21, 1999 at 10:09:58
+1 CONT In Reply to: Lydia Josephine Tice by Teresa Davis
+1 CONT
+1 CONT I have Lydia Tice married to a Pierce. She was born about 1865 in Missouri, married probably in 1882 in Howell Co., Missouri, and is listed in her father's will in 1925 in Hollis, Harmon Co., Oklahoma. Her father was Reuben Tice and 
+2 CONC mother was Mary (Molly) Elizabeth Black. I would be glad to share information with you on this family. How do you connect to it? Mel
+0 @N00529@ NOTE -----Original Message-----
+1 CONT From:	Warren Boling [SMTP:[email removed]]
+1 CONT Sent:	Saturday, August 26, 2000 8:48 PM
+1 CONT Subject:	Tice Family
+1 CONT
+1 CONT I am replying to a post you have on familyhistory.com from January. I am intrested in your Mary Ellen Tice because my line runs through her brother Jacob Hardy Tice. If you would like to share info I can send you what I have on the T
+2 CONC ices. Let me know.
+1 CONT Warren Boling
+0 @N00530@ NOTE Database: :1555965
+1 CONT Individual: I11342
+1 CONT Name: Susan Wallace
+1 CONT Email: [email removed]
+1 CONT URL:
+1 CONT URL title:
+1 CONT Note:
+1 CONT Solomon Tice B. About 1815 died abt 1868 in Ludlow twp. Washington Co. Ohio married Henreitta Pain (Payne) 24 Sept. 1835. He married Nancy Smith (Adamson) 21 Sept. 1865. They had one child. John Solomon Tice b. 23 Jan. 1866 Ludlow tw
+2 CONC p Washinton Co. Ohio D. 16 Feb. 1926 buried Little Muskingdom Cemetary. He married Henreitta Hearn He married Emma Steed
+0 @N00590@ NOTE --- Kathryn Gazaway [email removed] wrote:
+1 CONT From: "Kathryn Gazaway" [email removed]
+1 CONT Subject: Re: Louie Taylor
+1 CONT Date: Sun, 5 Mar 2000 21:33:01 -0600
+1 CONT
+1 CONT Hi drew,
+1 CONT
+1 CONT I was happy to hear from you. I looked and I only have the one picture of Louie.
+1 CONT
+1 CONT Do you know if Mildred knows anything about Elsie's and Archie's three children? They were Edith the Raymond and Rossetta. Raymond came to a DeWitt family reunion a few years back that was held at Atoka, Our grandson is here with his
+2 CONC  computer and he will scan the picture for me so I can send it to you.
+1 CONT
+1 CONT Have you ever written the the Library in Texas Co, MO. asking if they have anything on the Taylor family that lived there? I have received a lot of information by doing this. Just address the letter to Texas Co. Library.  tell them t
+2 CONC o let you know how much the copies will be.  You can get the 1880 & 1900 census on Soundex which will give names and they place they lived. Have you found any connections to the Poston or Duncan families? I was thinking that there
+2 CONC  might be a connection. I will write more later.
+1 CONT
+1 CONT Kathryn
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: Karen Dewitt [email removed]
+1 CONT Sent: Tuesday, August 20, 2002 11:05 PM
+1 CONT Subject: Zachari Taylor
+1 CONT
+1 CONT [submitter] - I saw your message on Zachari Taylor on the genealogy.com forum.  According to your list of descendents, Zachari was my g-g-g-grandfather.  My father is Leon Dewitt, a descendent of Elsie Taylor and Archie Dewitt.  He was born
+2 CONC  in 1937 and raised in Boggy Depot.  I'll ask him if he has any information to add to your search.
+1 CONT
+1 CONT If you have any more information, would you mind passing it along?  By the way, how are you related to Zachari?
+1 CONT
+1 CONT Karen Dewitt
+0 @N00704@ NOTE ----- Original Message -----
+1 CONT From: [email removed]
+1 CONT Sent: Monday, June 17, 2002 12:43 AM
+1 CONT Subject: (no subject)
+1 CONT
+1 CONT DREW, SENT THIS A COUPLE OF TIME, FILES TOO BIG FOR YOUR SERVER, PLEASE ADVISE.
+1 CONT
+1 CONT A few notes;
+1 CONT
+1 CONT 1) besides an older William Taylor, who seems to be itinerant, there are no other Taylor's in Shelby County, Illinois, 1850 or 1860.
+1 CONT
+1 CONT 2) Handwriting is awful in 1850 census, but it is them.
+1 CONT
+1 CONT 3) Clearly, the ages are wrong for the parents in the 1860 census, my guess is they asked a neighbor.
+1 CONT
+1 CONT Did you let Larry Don know this? I didn't see him on your list, I am going to forward your email to him, and also send you a copy of the two I sent him last week.
+1 CONT
+1 CONT MAC
+1 CONT
+1 CONT ps will have to send the attachments one at a time, here is 1850
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: (*..*) Nanny
+1 CONT Sent: Friday, June 14, 2002 12:40 PM
+1 CONT Subject: Family Tree Mary Ellen (Tice) Taylor
+1 CONT
+1 CONT Hello, My name is Anita Thomas and I live in Tishomingo, Okla.  I was doing so family tree tracing for my nephews wife on my husbands side and decided to look and see if I could find anything on my family side.  I typed in Ellen Tice
+2 CONC  and her husband was Zachariah Taylor.  Their daughter was Manda Taylor born Oct. 18, 1884 and died July 4, 1961.  She was born in Mo., who married John Phillips who was my grandparents.  Mary Ellen ( Tice ) Taylor who is listed i
+2 CONC n my mothers bible, also has Perry Tice listed as father and Elizabeth Terry as mother.   Also she has Bill Taylor listed as Zachariah's father..... I believe I am related to the same person who you have listed.  I would like more
+2 CONC  information and how you are related if you would not mind.  Thank you so much.  This is about 3 days old new to me on doing this tracing so I am very lost and new.  Thanks,   Anita
+1 CONT Love Jesus   Live 4 Jesus   &   Live 4 Ever
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: "bud watkins" [email removed]
+1 CONT Sent: Tuesday, December 24, 2002 12:14 PM
+1 CONT Subject: william taylor
+1 CONT
+1 CONT william taylor was my great grandmothers father in 1870 he was in macon co.ill. in 1876 he was texas co. in 1880 he was in texas co. that is where i lost him i have his entire family i would be happy to share it with you or any other
+2 CONC  info. i have. my great grandmother name margret taylor she married george brown in wright co. mo. she died in monette ark.in 1944 two brothers were in ark. william d and zack william d died about 1930 zack i cant find e mail bud 
+2 CONC [email removed] [phone removed] [phone removed] bud.
+1 CONT
+1 CONT ----- Original Message -----
+1 CONT From: "bud watkins" [email removed]
+1 CONT Sent: Thursday, December 26, 2002 12:37 PM
+1 CONT
+1 CONT this is the same william all i can add is that his father was born in ky. his mother was born in sc. you can fwd to the other person he will find zack in 1876 on a special ag. census in texas co. mo. with him is william D and margret
+2 CONC  my great grandmother and zack was in jackson co. ark sometime between 1920 and 1930 i have a cousin that remembers him she cant remember the excat year.she also told me that about 1930 william D died of plagery in ark. he was nev
+2 CONC er married.also in 1850 census in ill taylor was spelled tailor i hope this helps what i got from you was terrific thanks BUD
+0 @N00705@ NOTE ----- Original Message -----
+1 CONT From: "bud watkins" [email removed]
+1 CONT Sent: Sunday, December 29, 2002 11:20 AM
+1 CONT Subject: william taylor
+1 CONT
+1 CONT no i do not know william mother or father name in 1880 census it has father born in ky mother born sc. my great grandmother told this story he was from england. went back to sell holdings pirates hit the ship on the way back never he
+2 CONC ard from again. i went with that until the 1880 census. the best i can come up with is SW TAYLOR in that area in 1830 from ky. BUD
+0 @N00706@ NOTE ----- Original Message -----
+1 CONT From: "bud watkins" [email removed]
+1 CONT Sent: Tuesday, December 31, 2002 11:56 AM
+1 CONT Subject: margret E taylor
+1 CONT
+1 CONT margret taylor married george washington brown in wright co. mo. between 1876-1880 no records. children were william richard brown charles monroe brown) (james brown) (edward franklin brown my granddad (blanch brown) (beulah brown) (
+2 CONC gw brown) BUD
+0 @N00722@ NOTE I suspect that Calip's nickname was "Bow". "Bow" may have played fiddle for Bob Will's band The Texas Playboys.
+0 @N00739@ NOTE Washington Co., Ohio Marriages 1789-1840 by Bernice Graham & Elizabeth S. Cottle, Genealogical Publishing Co., Inc. 1876
+0 @N28410@ NOTE Mildred L Taylor was born on January 18, 1919 and died on November 11, 2007 at the age of 88. This person last resided in Atoka, Oklahoma in Atoka County. Mildred L Taylor was assigned the social security number (SSN) of: 44
+1 CONC 5-70-7155.
+0 @N28413@ NOTE Sally L (Taylor) Wafford-Parker Obituary
+1 CONT August 7, 1926 - April 20, 2012
+1 CONT
+1 CONT Born: August 7, 1926
+1 CONT Death: April 20, 2012
+1 CONT
+1 CONT Sally L. Wafford-Parker, age 85, an Atoka, OK resident, was born on Saturday, August 07, 1926, to Melton and Gertrude (Smith) Taylor, at Wilson Community, OK. Sally passed away on Friday, April 20, 2012 at the Baylor Specialty Hospit
+2 CONC al Dallas, TX.
+1 CONT
+1 CONT She attended the Wilson Community School and played Basketball. Sally was a Homemaker and Housewife, she worked several years at the Blue Bell Factory in Coalgate. She married Nem Wafford, on June 15, 1940, he preceded her in death o
+2 CONC n April 19, 1973. Sally later married Larry Parker. She Was a member of Church Of God. Sally loved music, playing dominoes, and visiting with family and friends.
+1 CONT
+1 CONT Sally is survived by her children, Betty Cosgrove and Keith of Coalgate, OK., Bill Wafford of Wapanucka, OK., Nem Dewayne Wafford of Wapanucka, OK.; grandchildren, Sondi Taylor and husband Kevin of Wichita, KS., Chris Carter and husb
+2 CONC and Chad of Durant, OK., Kenny Pitts of Clarksville, AR., Michael Wafford and wife Marty of Clarita, OK., Sabrina Vaughn and husband Adam of Coalgate, OK.; 13 great grandchildren and 8 great great grandchildren; very good friend, 
+2 CONC Joyce Adams of Atoka, OK.; along with numerous nieces, nephews, other relatives, and dear friends.
+1 CONT
+1 CONT Sally was preceded in death by her husbands, Nem Wafford and Larry Parker; parents, Melton and Gertrude (Smith) Taylor; siblings, Ora Plumbly, Cora Dewberry, Elsie Jones, Ruby Woods, Ruthie Johnson, Melton Taylor, Alvie Taylor, Louie
+2 CONC  Taylor, Luther "Buck" Taylor; granddaughter, Lori Ann Cosgrove; daughters, Nadine Ennis and an Infant Daughter.
+1 CONT
+1 CONT Date of Service: 2:00 PM Monday, April 23rd, 2012
+1 CONT Place of Service: Brown's Funeral Chapel
+1 CONT Officiating: Bro. Arvel Hall
+1 CONT Interment: Rosehill Cemetery, Wapanucka, Oklahoma
+1 CONT Casket Bearers: Kenny Pitts, Adam Vaughn, Michael Wafford, Trever Wood, Ty Wood, Zachary Vaughn
+1 CONT Honorary Casket Bearers: Raymond Taylor, John Jones , Haskell Cook, Ellis Couch
+0 @S09009@ SOUR
+1 TITL SAR Patriot Index - Solomon Tice (application, via Donald Louis Brown)
+1 PUBL Online: https://sarpatriots.sar.org/application/display/253358
+1 NOTE Cited during the Nov 2026 clean-up and research pass.
+0 @I12911@ INDI
+1 NAME Amanda //
+1 SEX F
+1 BIRT
+2 PLAC Tennessee, USA
+2 SOUR @S09031@
+1 NOTE [Claude AI research 15 Nov 2026] PARENTAGE ~75% CONFIDENCE (best lead, not proven): wife of William "Bill" Taylor, 1860 census Shelby Co., Illinois (born Tennessee). Surname unknown. Presumed mother of Zachariah Taylor (b. 1860).
+1 FAMS @F04715@
+0 @I12912@ INDI
+1 NAME Martha Jane /Taylor/
+1 SEX F
+1 BIRT
+2 DATE ABT 1848
+2 PLAC Illinois, USA
+2 SOUR @S09031@
+1 NOTE [Claude AI research 15 Nov 2026] PARENTAGE ~75% CONFIDENCE (best lead, not proven): listed in the 1860 census household of Wm. Taylor, Shelby Co., IL (age implies birth year; ages in that census are unreliable). Presumed sibling of Z
+2 CONC achariah Taylor.
+1 FAMC @F04715@
+0 @I12913@ INDI
+1 NAME Mary Jane /Taylor/
+1 SEX F
+1 BIRT
+2 DATE ABT 1851
+2 PLAC Illinois, USA
+2 SOUR @S09031@
+1 NOTE [Claude AI research 15 Nov 2026] PARENTAGE ~75% CONFIDENCE (best lead, not proven): listed in the 1860 census household of Wm. Taylor, Shelby Co., IL (age implies birth year; ages in that census are unreliable). Presumed sibling of Z
+2 CONC achariah Taylor.
+1 FAMC @F04715@
+0 @I12914@ INDI
+1 NAME Louisa /Taylor/
+1 SEX F
+1 BIRT
+2 DATE ABT 1853
+2 PLAC Illinois, USA
+2 SOUR @S09031@
+1 NOTE [Claude AI research 15 Nov 2026] PARENTAGE ~75% CONFIDENCE (best lead, not proven): listed in the 1860 census household of Wm. Taylor, Shelby Co., IL (age implies birth year; ages in that census are unreliable). Presumed sibling of Z
+2 CONC achariah Taylor.
+1 FAMC @F04715@
+0 @I12915@ INDI
+1 NAME Andrew Jackson /Taylor/
+1 SEX M
+1 BIRT
+2 DATE ABT 1857
+2 PLAC Illinois, USA
+2 SOUR @S09031@
+1 NOTE [Claude AI research 15 Nov 2026] PARENTAGE ~75% CONFIDENCE (best lead, not proven): listed in the 1860 census household of Wm. Taylor, Shelby Co., IL (age implies birth year; ages in that census are unreliable). Presumed sibling of Z
+2 CONC achariah Taylor.
+1 FAMC @F04715@
+0 @S09031@ SOUR
+1 TITL 1860 U.S. Census, Shelby County, Illinois, South District, family 194 (Wm. Taylor household); Amanda Taylor Phillips family Bible pages; Lonnie McCoy Taylor Genealogy Report 8 May 2008
+1 NOTE Cited via K. A. Spencer book "Taylor: The Boggy Bottom" (Author's Note). Zacariah, 5/12, born Illinois, in household of Wm. Taylor with Amanda (b. Tennessee), Martha J., Mary Jane, Louisa, And. J.
+0 TRLR
